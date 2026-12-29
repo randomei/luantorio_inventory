@@ -206,3 +206,54 @@ msgstr "Готово"
 
 msgid "@1 @2"
 msgstr "@1 @2"
+
+msgid "Digging"
+msgstr "Добыча"
+
+msgid "Digging (1 in @1)"
+msgstr "Добыча (шанс 1 из @1)"
+
+msgid "Digging (possible drop)"
+msgstr "Добыча (возможный дроп)"
+
+msgid "Digging (tool dependent)"
+msgstr "Добыча (зависит от инструмента)"
+
+msgid "Minimum tool"
+msgstr "Мин. инструмент"
+
+msgid "Suitable pickaxes"
+msgstr "Подходящие кирки"
+
+msgid "Unknown"
+msgstr "Неизвестно"
+
+msgid "Y @1 to @2"
+msgstr "Y от @1 до @2"
+
+msgid "@1 ores per @2³ cluster, scarcity 1 in @3"
+msgstr "@1 блоков руды в объёме @2³, частота 1 из @3"
+
+msgid "Found in"
+msgstr "Порода"
+
+msgid "Depth (Y)"
+msgstr "Высота (Y)"
+
+msgid "@1 to @2"
+msgstr "от @1 до @2"
+
+msgid "Also generates at Y @1 to @2."
+msgstr "Также встречается на высоте от @1 до @2."
+
+msgid "Hover over depth for all generation ranges."
+msgstr "Наведите курсор на высоту, чтобы увидеть все диапазоны."
+
+msgid "Drops"
+msgstr "Добыча"
+
+msgid "No known drops"
+msgstr "Добыча неизвестна"
+
+msgid "Natural generation"
+msgstr "Генерация в мире"

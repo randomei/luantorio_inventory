@@ -2,7 +2,7 @@
 
 [Player guide](README.md) · Luanti 5.18.1 · Minetest Game with SFINV
 
-Inventory indexes native crafting and cooking automatically. The functions below describe other ways to obtain and use items in the Crafting tab. Your mod owns machine operation, resource checks and player permissions. Guide registrations never enable Place Recipe, Max, manual replenishment or the Craftable filter.
+Inventory indexes native crafting, cooking and node drops automatically. The functions below describe other ways to obtain and use items in the Crafting tab. Your mod owns machine operation, resource checks and player permissions. Guide registrations never enable Place Recipe, Max, manual replenishment or the Craftable filter.
 
 ## Getting started
 
@@ -35,11 +35,55 @@ guide.register_craft({
 })
 ```
 
+## Info pages
+
+Info pages appear above Uses in the Crafting tab. Natural generation comes first, then other Info pages in registration order, then recipes. Existing links to a specific recipe open it directly. Info pages have their own index and never qualify for Craftable, Place Recipe or Max.
+
+Declare a dependency on `luantorio_inventory` and register during initialization. The inventory copies the definitions and resolves item references when it builds the recipe index. Duplicate IDs, invalid definitions, missing items and late registrations raise errors. Use the provider's translator for all displayed text.
+
+### `register_info_page(item_name, def)`
+
+```lua
+local S = core.get_translator("my_mod")
+luantorio_inventory.register_info_page("my_mod:crystal", {
+    id = "my_mod:crystal_harvest",
+    title = S("Harvesting"),
+    image = "my_mod:crystal",
+    rows = {
+        {label = S("Source"), item = "my_mod:crystal_cluster"},
+        {label = S("Season"), text = S("Winter"), tooltip = S("Collect after snowfall.")},
+    },
+    note = S("Look for fully grown clusters."),
+})
+```
+
+Use a globally unique `id` with letters, digits, underscores, colons or hyphens, a translated `title` and one to four consecutive `rows`. Each row has a short `label`, either a linked `item` name or a short `text` value, and an optional `tooltip`. The optional `image` is a registered item name and defaults to the subject. Keep the optional `note` to one line.
+
+### `register_ore_info(node_name[, options])`
+
+```lua
+luantorio_inventory.register_ore_info("my_mod:stone_with_copper")
+```
+
+The node name is the default page ID. Optional fields are `id`, a translated `note` and `minimum_tool` (a registered item name). Use the tool override for custom digging rules. Otherwise the inventory checks the registered wooden, stone, bronze, steel, Mese and diamond pickaxes in that order using `core.get_dig_params`. The drop row links to the first indexed drop and lists the others on hover. Nodes that drop themselves show their own item.
+
+The inventory reads the ore definitions active in this world after mods load. It omits automatic pages for absent deposits, disabled ore generation, singlenode and ranges outside the world's mapgen limit. Overlapping and adjacent Y bands merge for display. Underground bands read from shallow to deep. The tooltip retains individual bands and scatter parameters. These are configured generation ranges. Host rock, biome and terrain still determine actual placement. Providers using their own mapgen callbacks can register a generic Info page for the applicable world instead.
+
+### `get_info_pages(item_name)`
+
+After `luantorio_inventory.recipes.ready()`, returns copies of the resolved pages in display order, or an empty array. Each has an ID, title, image, rows and optional note.
+
+## Node drops
+
+Set the normal Luanti `drop` field on a diggable node visible in the item catalog. For example, `drop = "my_mod:copper_lump 2"` shows two lumps in the book and links back from the ore’s Uses list. The inventory reads registered definitions after mods load. It skips empty drops, unregistered outputs and single copies of the source node. Callback-only rewards are outside this index.
+
+A `digging` record has one source node in `inputs` and one declared stack in `outputs`. Each stack in a drop table has its own entry. The count applies to that entry. Multiple entries may succeed together. The pickaxe icon represents digging. Read `possible` for conditional drops, `requires_tool` for tool restrictions and optional `rarity` for a one-in-N roll reached regardless of earlier rolls. The book respects ordered `max_items` limits and omits entries past a guaranteed cutoff. Tool-dependent and fallback entries use a conditional label because their overall odds depend on the tool or earlier rolls.
+
 ## Registration
 
 ### `register_craft_type(id, def)`
 
-Use a unique ID such as `my_mod:press`. The built-in types `manual` and `cooking` are reserved. Type, fluid and provider IDs accept letters, digits, underscore, colon and hyphen. Prefer a mod prefix to avoid conflicts.
+Use a unique ID such as `my_mod:press`. The built-in types `manual`, `cooking` and `digging` are reserved. Type, fluid and provider IDs accept letters, digits, underscore, colon and hyphen. Prefer a mod prefix to avoid conflicts.
 
 | Field | Meaning |
 | --- | --- |

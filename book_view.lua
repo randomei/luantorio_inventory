@@ -3,6 +3,7 @@ local F = core.formspec_escape
 local path = core.get_modpath("luantorio_inventory")
 local glyph = dofile(path .. "/glyph.lua")
 local display = dofile(path .. "/recipe_display.lua")
+local draw_info = dofile(path .. "/info_view.lua")
 local view = {}
 local per_page = 18
 
@@ -110,15 +111,21 @@ style_type[button:hovered;bgcolor=#455b6b]
         end
     end
 
-    if current.recipe then
-        local d = display.recipe(current.recipe, current.preferred)
-        local pos = table.indexof(alternatives, current.recipe)
+    local info_pages = current.fluid and {} or luantorio_inventory.get_info_pages(current.name)
+    if current.info or current.recipe then
+        local info = info_pages[current.info]
+        local d = current.recipe and display.recipe(current.recipe, current.preferred)
+        local pos = current.info or (#info_pages + table.indexof(alternatives, current.recipe))
         local function alternative(n)
-            if alternatives[n] then return target(selected, false, alternatives[n]) end
+            if info_pages[n] then return {name=current.name, info=n, focus=false} end
+            local id = alternatives[n - #info_pages]
+            if id then return target(selected, false, id) end
         end
-        section(1.93, d.title, not current.focus, pos, #alternatives, "recipe",
+        section(1.93, info and info.title or d.title, not current.focus, pos, #info_pages + #alternatives, "recipe",
             alternative(pos - 1), alternative(pos + 1))
-        if d.manual then
+        if info then
+            draw_info(info, add, panel, label, picture, button, bind)
+        elseif d.manual then
             local pitch = math.min(3.54 / d.rows, 4.5 / (d.cols * 1.3))
             for slot = 1, d.cols * d.rows do
                 local x = .68 + (slot - 1) % d.cols * pitch * 1.3

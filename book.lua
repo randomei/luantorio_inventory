@@ -37,14 +37,23 @@ local function visit(context, target)
     end
 
     local same = current and current.name == target.name and current.fluid == target.fluid
-    local alternatives = ids(target.name, target.fluid)
+    local recipe, info = target.recipe or target.initial, target.info
+    if same and target.focus and not recipe and not info then
+        recipe, info = current.recipe, current.info
+    elseif not recipe and not info then
+        if not target.fluid and luantorio_inventory.get_info_pages(target.name)[1] then
+            info = 1
+        else
+            local alternatives = ids(target.name, target.fluid)
+            recipe = alternatives[1]
+        end
+    end
     local entry = {
-        name = target.name, fluid = target.fluid,
-        recipe = target.recipe or target.initial or (same and target.focus and current.recipe) or alternatives[1],
+        name = target.name, fluid = target.fluid, recipe = recipe, info = info,
         page = same and current.page or 1, focus = target.focus or false,
         preferred = same and current.preferred or (target.recipe and current and current.name),
     }
-    if same and entry.recipe == current.recipe and entry.focus == current.focus then return end
+    if same and info == current.info and recipe == current.recipe and entry.focus == current.focus then return end
     if current then push(state.back, current) end
     state.current, state.forward = entry, {}
 end

@@ -34,11 +34,15 @@ On **Inventory**, if you have the `give` or `creative` privilege, left-click a c
 
 Without either privilege, click a catalog item on Inventory to prepare one craft with the ingredients you have. Pink slots show what’s missing. Click the small book to look up an ingredient or place a stack anywhere else in its slot. Remove items outlined in red. Collect the result once the pink preview disappears.
 
-Use the arrows below the grid to change recipes. Cooking and machine recipes open in Crafting. If your inventory cannot hold all the ingredients from the previous recipe, the new recipe opens in Crafting and your grid stays intact. Ordinary recipes automatically replenish one craft after collection. If you run short, the grid shows the missing ingredients.
+Use the arrows below the grid to change recipes. Digging, cooking and machine recipes open in Crafting. If your inventory cannot hold all the ingredients from the previous recipe, the new recipe opens in Crafting and your grid stays intact. Ordinary recipes automatically replenish one craft after collection. If you run short, the grid shows the missing ingredients.
 
 Choose an item from the catalog on Crafting or Settings to open the recipe book. The top diagram shows how to obtain the item. The arrows beside its heading switch recipes. The lower tiles show what you can make with it. Hover a tile for its recipe preview or click to open that exact recipe.
 
 Hover the item name at the top of **Crafting** to see its English name and registered ID, such as **Stone** and `default:stone`. This works in the Russian interface too.
+
+Select an ore in **Crafting** to open its **Info page**. Natural generation shows the host rock, Y range, minimum pickaxe and drops for the current world. Underground ranges read from shallow to deep. Hover over the depth for individual bands and cluster details, or over the pickaxe for suitable tools. Click an item in the page to open its entry. The arrows cycle through Info pages and recipes.
+
+Select a lump to see which ore drops it. The pickaxe marks a **Digging** recipe. The heading shows known drop chances, such as a 1 in 16 chance of flint from gravel. Click the ore to explore its other uses.
 
 Click an ingredient, machine or product to see how to get it. The branching arrows beside the icons show uses. The **Uses** button does this for the item in the title. Back and Forward at the upper left restore earlier diagrams and usage pages. Browsing leaves the Inventory grid untouched.
 

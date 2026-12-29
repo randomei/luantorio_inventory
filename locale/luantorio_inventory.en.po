@@ -206,3 +206,54 @@ msgstr "Done"
 
 msgid "@1 @2"
 msgstr "@1 @2"
+
+msgid "Digging"
+msgstr "Digging"
+
+msgid "Digging (1 in @1)"
+msgstr "Digging (1 in @1)"
+
+msgid "Digging (possible drop)"
+msgstr "Digging (possible drop)"
+
+msgid "Digging (tool dependent)"
+msgstr "Digging (tool dependent)"
+
+msgid "Minimum tool"
+msgstr "Minimum tool"
+
+msgid "Suitable pickaxes"
+msgstr "Suitable pickaxes"
+
+msgid "Unknown"
+msgstr "Unknown"
+
+msgid "Y @1 to @2"
+msgstr "Y @1 to @2"
+
+msgid "@1 ores per @2³ cluster, scarcity 1 in @3"
+msgstr "@1 ores per @2³ cluster, scarcity 1 in @3"
+
+msgid "Found in"
+msgstr "Found in"
+
+msgid "Depth (Y)"
+msgstr "Depth (Y)"
+
+msgid "@1 to @2"
+msgstr "@1 to @2"
+
+msgid "Also generates at Y @1 to @2."
+msgstr "Also generates at Y @1 to @2."
+
+msgid "Hover over depth for all generation ranges."
+msgstr "Hover over depth for all generation ranges."
+
+msgid "Drops"
+msgstr "Drops"
+
+msgid "No known drops"
+msgstr "No known drops"
+
+msgid "Natural generation"
+msgstr "Natural generation"

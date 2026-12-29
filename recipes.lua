@@ -1,4 +1,8 @@
 local api, build_custom, get_fluid = dofile(core.get_modpath("luantorio_inventory") .. "/api_recipes.lua")
+local digging = dofile(core.get_modpath("luantorio_inventory") .. "/digging.lua")
+local path = core.get_modpath("luantorio_inventory")
+local build_info = dofile(path .. "/api_info.lua")(api)
+dofile(path .. "/mtg.lua")(api)
 local records, ids, groups = {}, {}, {}
 local acquisitions, uses, fluid_acquisitions, fluid_uses = {}, {}, {}, {}
 local ready = false
@@ -17,6 +21,9 @@ local function identity(row)
         row.replacements or false, fluid(row.fluid_input), fluid(row.fluid_output),
         row.time or 0, row.energy or 0, row.allow_custom_input or false, row.allow_worn_input or false,
     }
+    if row.family == "digging" then
+        fields[#fields + 1] = {row.possible, row.rarity or 0, row.requires_tool}
+    end
     if row.energy_unit and row.energy_unit ~= "FE" then fields[#fields + 1] = row.energy_unit end
     return row.family .. ":" .. core.sha256(core.write_json(fields))
 end
@@ -101,7 +108,12 @@ local function build()
             if def.method == "normal" or def.method == "cooking" then add(native(def)) end
         end
     end
+    for _, name in ipairs(names) do
+        local def = core.registered_nodes[name]
+        if def then digging(name, def, add, product) end
+    end
     build_custom(add, product, function(selector) return members(selector, names) end)
+    build_info()
     ready = true
     core.log("action", ("[luantorio_inventory] Indexed %d recipes in %d us"):
         format(#ids, core.get_us_time() - started))

@@ -219,6 +219,11 @@ return function(book, catalog)
                 return sfinv.set_player_inventory_formspec(player, view.context)
             end
         end
+        -- Privileged give and Inventory's manual preparation retain priority.
+        if luantorio_inventory.get_info_pages(name)[1] and
+                (view.page ~= inventory or #luantorio_inventory.recipes.acquisitions(name) == 0) then
+            return book.pick(player, view.context, name)
+        end
         local id = preferred_recipe(player, view.context, name, catalog)
         if view.page ~= inventory then return book.pick(player, view.context, name, id) end
         choose(player, view.context, name, id)

@@ -3,6 +3,7 @@
 local types, fluids, providers, pending = {}, {}, {}, {}
 local owner, sealed
 local api = {}
+local reserved = {manual=true, cooking=true, digging=true}
 
 local function source()
     return owner or core.get_current_modname() or "unknown mod"
@@ -28,7 +29,7 @@ end
 
 function api.register_craft_type(id, def)
     registration(id, types)
-    check(id ~= "manual" and id ~= "cooking", "reserved type " .. id)
+    check(not reserved[id], "reserved type " .. id)
     check(type(def) == "table" and (text(def.machine) or (text(def.icon) and text(def.description))),
         id .. " needs a machine or an icon and description")
     for _, key in ipairs({"machine", "icon", "description", "energy_unit"}) do
@@ -74,7 +75,7 @@ end
 
 function api.register_craft(def)
     check(not sealed, "recipe registration is closed")
-    check(type(def) == "table" and text(def.type) and def.type ~= "manual" and def.type ~= "cooking",
+    check(type(def) == "table" and text(def.type) and not reserved[def.type],
         "expected a custom craft type")
     check(def.id == nil or text(def.id), "invalid recipe source ID")
     check(def.label == nil or text(def.label), "invalid recipe label")
