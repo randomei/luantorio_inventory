@@ -1,0 +1,208 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Luantorio Inventory\n"
+"PO-Revision-Date: 2026-12-27 00:00+0000\n"
+"Last-Translator: Luantorio contributors\n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "luantorio_inventory conflicts with @1. Enable only one inventory replacement."
+msgstr "Мод luantorio_inventory несовместим с @1. Включите только один мод замены инвентаря."
+
+msgid "Inventory"
+msgstr "Инвентарь"
+
+msgid "Trash · Items placed here are permanently deleted"
+msgstr "Корзина · Предметы удаляются безвозвратно"
+
+msgid "Crafting"
+msgstr "Крафт"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "Requires @1"
+msgstr "Требуется @1"
+
+msgid "Max"
+msgstr "Макс."
+
+msgid "Clear"
+msgstr "Очистить"
+
+msgid "Quick access"
+msgstr "Быстрый доступ"
+
+msgid "No settings available"
+msgstr "Нет доступных настроек"
+
+msgid "All"
+msgstr "Все"
+
+msgid "Blocks"
+msgstr "Блоки"
+
+msgid "Resources"
+msgstr "Ресурсы"
+
+msgid "Logistics"
+msgstr "Логистика"
+
+msgid "Tools"
+msgstr "Инструменты"
+
+msgid "Equipment"
+msgstr "Снаряжение"
+
+msgid "Food"
+msgstr "Еда"
+
+msgid "Other"
+msgstr "Прочее"
+
+msgid "More categories"
+msgstr "Другие категории"
+
+msgid "Search items"
+msgstr "Поиск предметов"
+
+msgid "Clear search"
+msgstr "Очистить поиск"
+
+msgid "@1 (@2)"
+msgstr "@1 (@2)"
+
+msgid "No matches"
+msgstr "Ничего не найдено"
+
+msgid "Choose an item from the catalog"
+msgstr "Выберите предмет в каталоге"
+
+msgid "Uses"
+msgstr "Применение"
+
+msgid "Uses (@1)"
+msgstr "Применение (@1)"
+
+msgid "Back"
+msgstr "Назад"
+
+msgid "Forward"
+msgstr "Вперёд"
+
+msgid "Previous"
+msgstr "Предыдущая"
+
+msgid "Next"
+msgstr "Следующая"
+
+msgid "Acquisition"
+msgstr "Получение"
+
+msgid "No known acquisition recipe"
+msgstr "Рецепт получения неизвестен"
+
+msgid "No known uses"
+msgstr "Применение неизвестно"
+
+msgid "Shapeless crafting"
+msgstr "Крафт без формы"
+
+msgid "Shaped crafting"
+msgstr "Крафт по схеме"
+
+msgid "@1 FE"
+msgstr "@1 FE"
+
+msgid "@1 s"
+msgstr "@1 с"
+
+msgid "@1 L"
+msgstr "@1 л"
+
+msgid "View recipe"
+msgstr "Показать рецепт"
+
+msgid "Missing @1 × @2"
+msgstr "Не хватает @1 × @2"
+
+msgid "Unavailable result · @1 × @2"
+msgstr "Результат недоступен · @1 × @2"
+
+msgid "Cannot prepare this recipe"
+msgstr "Не удалось подготовить рецепт"
+
+msgid "Place Recipe"
+msgstr "Выложить рецепт"
+
+msgid "Clear the crafting grid on Inventory"
+msgstr "Освободите сетку крафта во вкладке «Инвентарь»"
+
+msgid "Select a manual recipe first"
+msgstr "Сначала выберите рецепт ручного крафта"
+
+msgid "Prepare one craft and replenish"
+msgstr "Подготовить один крафт с автопополнением"
+
+msgid "Batch size · @1"
+msgstr "Размер партии · @1"
+
+msgid "Armor slot"
+msgstr "Слот брони"
+
+msgid "Offhand"
+msgstr "Левая рука"
+
+msgid "Mod"
+msgstr "Мод"
+
+msgid "Pages"
+msgstr "Страницы"
+
+msgid "Return"
+msgstr "Вернуться"
+
+msgid "Not enough room for a full stack"
+msgstr "Недостаточно места для полного стака"
+
+msgid "Added @1 of @2"
+msgstr "Добавлено @1 из @2"
+
+msgid "Filter & Sort"
+msgstr "Фильтр и сортировка"
+
+msgid "Availability"
+msgstr "Доступность крафта"
+
+msgid "All items"
+msgstr "Все предметы"
+
+msgid "Craftable first"
+msgstr "Сначала доступные"
+
+msgid "Craftable only"
+msgstr "Только доступные"
+
+msgid "Sort by"
+msgstr "Сортировка"
+
+msgid "Name"
+msgstr "Название"
+
+msgid "Category"
+msgstr "Категория"
+
+msgid "Reverse order"
+msgstr "Обратный порядок"
+
+msgid "Reset"
+msgstr "Сбросить"
+
+msgid "Done"
+msgstr "Готово"
+
+msgid "@1 @2"
+msgstr "@1 @2"

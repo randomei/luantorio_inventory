@@ -1,0 +1,208 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Luantorio Inventory\n"
+"PO-Revision-Date: 2026-12-27 00:00+0000\n"
+"Last-Translator: Luantorio contributors\n"
+"Language-Team: English\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "luantorio_inventory conflicts with @1. Enable only one inventory replacement."
+msgstr "luantorio_inventory conflicts with @1. Enable only one inventory replacement."
+
+msgid "Inventory"
+msgstr "Inventory"
+
+msgid "Trash · Items placed here are permanently deleted"
+msgstr "Trash · Items placed here are permanently deleted"
+
+msgid "Crafting"
+msgstr "Crafting"
+
+msgid "Settings"
+msgstr "Settings"
+
+msgid "Requires @1"
+msgstr "Requires @1"
+
+msgid "Max"
+msgstr "Max"
+
+msgid "Clear"
+msgstr "Clear"
+
+msgid "Quick access"
+msgstr "Quick access"
+
+msgid "No settings available"
+msgstr "No settings available"
+
+msgid "All"
+msgstr "All"
+
+msgid "Blocks"
+msgstr "Blocks"
+
+msgid "Resources"
+msgstr "Resources"
+
+msgid "Logistics"
+msgstr "Logistics"
+
+msgid "Tools"
+msgstr "Tools"
+
+msgid "Equipment"
+msgstr "Equipment"
+
+msgid "Food"
+msgstr "Food"
+
+msgid "Other"
+msgstr "Other"
+
+msgid "More categories"
+msgstr "More categories"
+
+msgid "Search items"
+msgstr "Search items"
+
+msgid "Clear search"
+msgstr "Clear search"
+
+msgid "@1 (@2)"
+msgstr "@1 (@2)"
+
+msgid "No matches"
+msgstr "No matches"
+
+msgid "Choose an item from the catalog"
+msgstr "Choose an item from the catalog"
+
+msgid "Uses"
+msgstr "Uses"
+
+msgid "Uses (@1)"
+msgstr "Uses (@1)"
+
+msgid "Back"
+msgstr "Back"
+
+msgid "Forward"
+msgstr "Forward"
+
+msgid "Previous"
+msgstr "Previous"
+
+msgid "Next"
+msgstr "Next"
+
+msgid "Acquisition"
+msgstr "Acquisition"
+
+msgid "No known acquisition recipe"
+msgstr "No known acquisition recipe"
+
+msgid "No known uses"
+msgstr "No known uses"
+
+msgid "Shapeless crafting"
+msgstr "Shapeless crafting"
+
+msgid "Shaped crafting"
+msgstr "Shaped crafting"
+
+msgid "@1 FE"
+msgstr "@1 FE"
+
+msgid "@1 s"
+msgstr "@1 s"
+
+msgid "@1 L"
+msgstr "@1 L"
+
+msgid "View recipe"
+msgstr "View recipe"
+
+msgid "Missing @1 × @2"
+msgstr "Missing @1 × @2"
+
+msgid "Unavailable result · @1 × @2"
+msgstr "Unavailable result · @1 × @2"
+
+msgid "Cannot prepare this recipe"
+msgstr "Cannot prepare this recipe"
+
+msgid "Place Recipe"
+msgstr "Place Recipe"
+
+msgid "Clear the crafting grid on Inventory"
+msgstr "Clear the crafting grid on Inventory"
+
+msgid "Select a manual recipe first"
+msgstr "Select a manual recipe first"
+
+msgid "Prepare one craft and replenish"
+msgstr "Prepare one craft and replenish"
+
+msgid "Batch size · @1"
+msgstr "Batch size · @1"
+
+msgid "Armor slot"
+msgstr "Armor slot"
+
+msgid "Offhand"
+msgstr "Offhand"
+
+msgid "Mod"
+msgstr "Mod"
+
+msgid "Pages"
+msgstr "Pages"
+
+msgid "Return"
+msgstr "Return"
+
+msgid "Not enough room for a full stack"
+msgstr "Not enough room for a full stack"
+
+msgid "Added @1 of @2"
+msgstr "Added @1 of @2"
+
+msgid "Filter & Sort"
+msgstr "Filter & Sort"
+
+msgid "Availability"
+msgstr "Availability"
+
+msgid "All items"
+msgstr "All items"
+
+msgid "Craftable first"
+msgstr "Craftable first"
+
+msgid "Craftable only"
+msgstr "Craftable only"
+
+msgid "Sort by"
+msgstr "Sort by"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Category"
+msgstr "Category"
+
+msgid "Reverse order"
+msgstr "Reverse order"
+
+msgid "Reset"
+msgstr "Reset"
+
+msgid "Done"
+msgstr "Done"
+
+msgid "@1 @2"
+msgstr "@1 @2"
