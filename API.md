@@ -182,6 +182,38 @@ Use `local index = luantorio_inventory.recipes` once `index.ready()` is true. Re
 
 List queries return empty arrays when there is no match. A record appears once per lookup even when a slot repeats. Treat the generated ID as opaque. It identifies the indexed recipe, independently of its translated title.
 
+## Quick access
+
+Call `luantorio_inventory.register_quick_access(id, def)` during mod initialization. Each visible action adds an icon under the Inventory hotbar. The toolbar follows registration order and provides a More button when needed. Use a unique lowercase ID with letters, digits, underscores or colons.
+
+```lua
+local S = core.get_translator("my_mod")
+luantorio_inventory.register_quick_access("my_mod:markers", {
+    icon = "my_mod_markers.png",
+    privs = {interact=true},
+    active = function(player)
+        return player:get_meta():get_int("my_mod:markers") == 1
+    end,
+    tooltip = function(player, active)
+        return active and S("Hide markers") or S("Show markers")
+    end,
+    on_click = function(player, active)
+        player:get_meta():set_int("my_mod:markers", active and 0 or 1)
+    end,
+})
+```
+
+| Field | Contract |
+| --- | --- |
+| `icon` | Required transparent silhouette texture. Inventory applies the normal or amber tint. |
+| `tooltip` | Required translated string or function of `(player, active)` returning a translated string. |
+| `privs` | Optional table of required privileges, each set to true. |
+| `visible(player)` | Optional additional condition for displaying and using the button. |
+| `active(player)` | Optional Boolean state for highlighting a toggle. Defaults to false. |
+| `on_click(player, active)` | Required callback. Receives the checked state before the click. The provider owns any changes and authorization for its operation. |
+
+Keep visibility, state and tooltip callbacks read-only. The inventory rechecks privileges, visibility and toggle state before dispatching one action. It refreshes after a click or a privilege change affecting the toolbar. For other external changes call `sfinv.set_player_inventory_formspec(player)`.
+
 ## Settings pages
 
 Use `sfinv.register_page` with a namespaced page ID. Use `sfinv.make_formspec(player, context, content, false)` for controls only and pass true to include the player inventory. Handle provider fields through the page’s own callback, validate input and refresh with `sfinv.set_player_inventory_formspec`. Avoid the reserved `luantorio_inventory_` field prefix. Compatible pages embed in Settings. Custom-size forms open separately with Return.

@@ -18,6 +18,12 @@ Equip armor in the four slots to the left of the character or the two armor slot
 
 The preview shows your skin and supported armor, including shields. Items attached separately in the world, such as a torch in your left hand, appear in their slot only.
 
+## Quick access
+
+Look below the hotbar on Inventory. With `privs`, click the gift to grant yourself the `give` privilege. An amber gift means you have it. Click again to revoke it. This changes your actual privilege and persists across reconnects. Players with `creative` can still take catalog stacks independently.
+
+With `settime`, click the sun to set the world clock to 06:00 (6000) for everyone. Hover over each icon to see its action.
+
 ## Catalog and search
 
 The catalog is shared across all three tabs. Hover a category icon for its name. Search for part of an English or Russian item name and press Enter or click the magnifier. The × button clears the search. Use the arrows to change pages. Left-click an item to highlight it. Your category, submitted search, page and selection last until disconnect.
@@ -56,7 +62,7 @@ Open **Settings** to find inventory pages grouped by mod. Use the arrows to swit
 
 Choose **Character** to show or hide your body in first person. This uses the same saved preference as `/mtgbodyfp on` and `/mtgbodyfp off`. Enable Character Tools (`luantorio_character_luantorio`) and the MTG reference pack (`luantorio_character_mtg`) alongside Character Core for this page. Choose **Offhand** to change the swap shortcut when that add-on is enabled.
 
-Settings omits MTG’s Recipes and Creative All, Nodes, Tools and Items pages. Quick-access actions are reserved for a later task.
+Settings omits MTG’s Recipes and Creative All, Nodes, Tools and Items pages.
 
 ## For mod authors
 

@@ -49,6 +49,7 @@ local function publish(session, context, form, links, framed)
         links = links, catalog = framed and context.luantorio_inventory_catalog,
         book = context.page == workspace.book.page and context.luantorio_inventory_book_actions,
         equipment = context.page == "sfinv:crafting" and context.luantorio_inventory_equipment,
+        quick = context.page == "sfinv:crafting" and context.luantorio_inventory_quick,
         guide = context.page == "sfinv:crafting" and context.luantorio_inventory_guide,
         preparation = (context.page == "sfinv:crafting" or context.page == workspace.book.page)
             and context.luantorio_inventory_preparation,
@@ -105,7 +106,7 @@ local function receive(player, formname, fields)
     local control
     for key in pairs(fields) do
         if key == "luantorio_inventory_clear" or key:match("^luantorio_inventory_grid_")
-            or key:match("^luantorio_inventory_prepare_") then
+            or key:match("^luantorio_inventory_prepare_") or key:match("^luantorio_inventory_quick_") then
             if control then return true end
             control = key
         end
@@ -114,6 +115,13 @@ local function receive(player, formname, fields)
         if view.grid_revision ~= session.grid_revision or session.grid_busy then return true end
         for key in pairs(fields) do
             if key ~= control and key ~= "luantorio_inventory_catalog_query" then return true end
+        end
+        if control:match("^luantorio_inventory_quick_") then
+            if workspace.quick.receive(player, view, control) and current(player) == session
+                    and session.view == view and context.page == view.page then
+                sfinv.set_player_inventory_formspec(player, context)
+            end
+            return true
         end
         if control:match("^luantorio_inventory_prepare_") then
             workspace.preparation.receive(player, view, control)
@@ -183,6 +191,17 @@ core.register_on_player_inventory_action(function(player, action, inv, info)
     end
 end)
 
+-- Privilege callbacks can run twice and during an auth update. Refresh once
+-- after the callbacks finish, respecting the native crafting cursor guard.
+local function privileges_changed(name)
+    local session = sessions[name]
+    if session and session.view and session.view.quick then
+        session.view.quick_dirty = true
+    end
+end
+core.register_on_priv_grant(privileges_changed)
+core.register_on_priv_revoke(privileges_changed)
+
 -- A main-only change from another mod's set_stack triggers neither player
 -- actions nor prediction. Check those snapshots periodically as a fallback.
 local elapsed = 0
@@ -195,7 +214,7 @@ core.register_globalstep(function(dt)
         if view and view.settle and view.settle > 0 then
             view.settle = view.settle - dt
         elseif view and (view.preparation or (view.catalog and view.catalog.mode ~= "all"))
-            and (poll or view.context.luantorio_inventory_check)
+            and (poll or view.context.luantorio_inventory_check or view.quick_dirty)
             and not session.grid_busy and view.page == view.context.page then
             view.context.luantorio_inventory_check = nil
             local player = session.player
@@ -204,7 +223,8 @@ core.register_globalstep(function(dt)
             -- Rebuilding the form with a native result on the cursor can
             -- swallow the first placement click on Luanti 5.18.1.
             if (not view.guide or inv:is_empty("craftresult")) and
-                (view.grid_revision ~= session.grid_revision or workspace.preparation.changed(player, view)
+                (workspace.quick.changed(player, view) or view.grid_revision ~= session.grid_revision
+                or workspace.preparation.changed(player, view)
                 or workspace.catalog.changed(inv, view)
                 or (view.equipment and workspace.equipment.changed(player, view.equipment))
                 or (preview and not preview:equals(inv:get_stack("craftpreview", 1)))) then
@@ -216,6 +236,7 @@ end)
 
 local path = core.get_modpath("luantorio_inventory")
 luantorio_inventory = dofile(path .. "/recipes.lua")
+luantorio_inventory.register_quick_access = workspace.quick.register
 luantorio_inventory.register_filter = workspace.catalog.register_filter
 luantorio_inventory.register_category = workspace.catalog.register_filter
 luantorio_inventory.register_classifier = workspace.catalog.register_classifier

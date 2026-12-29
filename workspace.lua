@@ -7,6 +7,7 @@ local book = dofile(path .. "/book.lua")
 local catalog = dofile(path .. "/catalog.lua")
 local guided = dofile(path .. "/guided.lua")(book, catalog)
 local preparation = dofile(path .. "/preparation.lua")
+local quick = dofile(path .. "/quick_access.lua")
 local crafting = book.page
 -- Retain the existing SFINV directory ID for provider links and Return.
 local settings = "luantorio_inventory:mods"
@@ -48,7 +49,7 @@ listring[current_player;main]
 listring[current_player;craft]
 ]] .. rings .. [[
 image[0,10.95;10.35,0.7;luantorio_inventory_bg_footer.png]
-label[0,10.95;10.35,0.7;]] .. F(context.luantorio_inventory_notice or S("Quick access")) .. "]"
+]] .. quick.render(player, context)
 end
 
 local providers = dofile(path .. "/providers.lua")
@@ -140,4 +141,4 @@ local function navigation(player, view, fields)
 end
 
 return {navigation = navigation, wrap = wrap, pages = titles, catalog = catalog, book = book, guided = guided,
-    preparation = preparation, equipment = equipment}
+    preparation = preparation, equipment = equipment, quick = quick}

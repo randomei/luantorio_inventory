@@ -33,8 +33,6 @@ msgstr "Max"
 msgid "Clear"
 msgstr "Clear"
 
-msgid "Quick access"
-msgstr "Quick access"
 
 msgid "No settings available"
 msgstr "No settings available"
@@ -257,3 +255,15 @@ msgstr "No known drops"
 
 msgid "Natural generation"
 msgstr "Natural generation"
+
+msgid "Grant yourself the give privilege"
+msgstr "Grant yourself the give privilege"
+
+msgid "Revoke your give privilege"
+msgstr "Revoke your give privilege"
+
+msgid "Set world time to 06:00 (6000)"
+msgstr "Set world time to 06:00 (6000)"
+
+msgid "More shortcuts"
+msgstr "More shortcuts"

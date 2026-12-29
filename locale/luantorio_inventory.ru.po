@@ -33,8 +33,6 @@ msgstr "Макс."
 msgid "Clear"
 msgstr "Очистить"
 
-msgid "Quick access"
-msgstr "Быстрый доступ"
 
 msgid "No settings available"
 msgstr "Нет доступных настроек"
@@ -257,3 +255,15 @@ msgstr "Добыча неизвестна"
 
 msgid "Natural generation"
 msgstr "Генерация в мире"
+
+msgid "Grant yourself the give privilege"
+msgstr "Выдать себе привилегию give"
+
+msgid "Revoke your give privilege"
+msgstr "Отозвать у себя привилегию give"
+
+msgid "Set world time to 06:00 (6000)"
+msgstr "Установить время в мире на 06:00 (6000)"
+
+msgid "More shortcuts"
+msgstr "Другие действия"
