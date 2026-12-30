@@ -43,18 +43,20 @@ function preparation.render(player, context, page)
     local inv = player:get_inventory()
     local t, shortage = {}, nil
     local function button(action, x, y, w, text)
+        local operation = action == "place" and "select" or action
         local plan, tooltip
         if manual then
             -- If even one craft lacks ingredients, Max has the same
             -- shortage. Never reuse this render-time result for a commit.
             plan = shortage or luantorio_inventory.plan(inv, {
-                action = action, recipe = recipe, selected = working and working.recipe,
+                action = operation, recipe = recipe, selected = working and working.recipe,
             })
-            if action == "place" and plan.reason == "missing" then shortage = plan end
+            if action == "place" and plan.ok and next(plan.missing) then shortage = plan end
             state.before = plan.before
         end
-        local enabled = plan and plan.ok and plan.crafts > 0
-        if enabled then
+        local partial = operation == "select" and plan and plan.ok and next(plan.missing) ~= nil
+        local enabled = plan and plan.ok and (partial or plan.crafts > 0)
+        if enabled and not partial then
             local result = core.get_craft_result({method = "normal", width = 3, items = plan.after.craft})
             enabled = result.item:equals(ItemStack(row.outputs[1].stack))
         end
@@ -62,11 +64,12 @@ function preparation.render(player, context, page)
         local color = enabled and (action == "max" and "#654d30" or "#365852") or "#2a3845"
         t[#t + 1] = ("image[%g,%g;%g,0.67;luantorio_inventory_bg_%s.png^[multiply:%s]"):format(x, y, w, action, color)
         if enabled then
-            state.actions[key] = action
+            state.actions[key] = operation
             local ink = action == "max" and "#ffca72" or "#a1efdb"
             t[#t + 1] = ("style[%s;font=normal;font_size=*1;textcolor=%s]button[%g,%g;%g,0.67;%s;%s]"):
                 format(key, ink, x, y, w, key, F(text))
             tooltip = action == "max" and S("Batch size · @1", plan.crafts) or S("Prepare one craft and replenish")
+            if partial then tooltip = tooltip .. "\n" .. reason(plan) end
             t[#t + 1] = ("tooltip[%s;%s]"):format(key, F(tooltip))
         else
             tooltip = plan and reason(plan) or S("Select a manual recipe first")

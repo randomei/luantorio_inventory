@@ -52,7 +52,7 @@ Select a lump to see which ore drops it. The pickaxe marks a **Digging** recipe.
 
 Click an ingredient, machine or product to see how to get it. The branching arrows beside the icons show uses. The **Uses** button does this for the item in the title. Back and Forward at the upper left restore earlier diagrams and usage pages. Browsing leaves the Inventory grid untouched.
 
-In Crafting, **Place Recipe** prepares the displayed manual recipe and opens Inventory. **Max** on either tab prepares the largest complete batch your ingredients and stack limits allow. Hover a disabled button to see what’s missing or blocking the grid. Collect the results normally or Shift-click to craft several at once. Batches never refill automatically. Finishing the batch returns you to free crafting and leaves any extra items in their slots.
+In Crafting, **Place Recipe** prepares the displayed manual recipe and opens Inventory. Available ingredients move into the grid. Missing ingredients appear as virtual hints, even when you have none of the ingredients. **Max** on either tab prepares the largest complete batch your ingredients and stack limits allow. Hover a disabled button to see what’s missing or blocking the grid. Collect the results normally or Shift-click to craft several at once. Batches never refill automatically. Finishing the batch returns you to free crafting and leaves any extra items in their slots.
 
 Closing and reopening Inventory keeps the current recipe and batch. Reconnecting or restarting the server returns you to free crafting with the real stacks still in place.
 
