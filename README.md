@@ -10,7 +10,7 @@ When Luantorio is enabled it adds its machine recipes and three filters, **Compo
 
 ## Inventory and equipment
 
-Open Inventory to move stacks and craft manually using the native grid. The bottom row is the hotbar. Shift-click moves stacks between the main inventory and the grid. Switching tabs and closing the form leave the grid in place. Click **Clear** beside the grid to cancel the selected recipe and return ingredients to your main inventory. If space runs out, the rest stays in the grid.
+Open Inventory to move stacks and craft manually using the native grid. The first row is the hotbar. Shift-click moves stacks between the main inventory and the grid. Switching tabs and closing the form leave the grid in place. Click **Clear** beside the grid to cancel the selected recipe and return ingredients to your main inventory. If space runs out, the rest stays in the grid.
 
 Drop a stack or a split portion onto **Trash** below the crafting result to delete it permanently. There is no confirmation or undo. Shift-click never sends items to Trash.
 
@@ -20,7 +20,7 @@ The preview shows your skin and supported armor, including shields. Items attach
 
 ## Quick access
 
-Look below the hotbar on Inventory. With `privs`, click the gift to grant yourself the `give` privilege. An amber gift means you have it. Click again to revoke it. This changes your actual privilege and persists across reconnects. Players with `creative` can still take catalog stacks independently.
+Look below the four inventory rows on Inventory. With `privs`, click the gift to grant yourself the `give` privilege. An amber gift means you have it. Click again to revoke it. This changes your actual privilege and persists across reconnects. Players with `creative` can still take catalog stacks independently.
 
 With `settime`, click the sun to set the world clock to 06:00 (6000) for everyone. Hover over each icon to see its action.
 
