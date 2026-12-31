@@ -1,0 +1,7 @@
+click (2501, 487) LMB
+2160-ru unit 166.0 tab heights [18, 19, 18, 19] Clear 14 search 23 category 19 pager 15
+PASS 2160-ru
+click (2501, 487) LMB
+2160-en unit 166.0 tab heights [18, 19, 15, 19] Clear 15 search 23 category 19 pager 15
+PASS 2160-en
+COMPLETE

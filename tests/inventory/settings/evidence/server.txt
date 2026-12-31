@@ -1,0 +1,56 @@
+2026-12-29 09:34:21: ACTION[Server]: INV14 ready Body
+2026-12-29 09:34:22: ACTION[Server]: INV14 sample {"enabled":true,"saved":"","tab":"sfinv:crafting","user":"Body","visible":false}
+2026-12-29 09:34:24: ACTION[Server]: INV14 sample {"enabled":true,"saved":"","tab":"luantorio:character","user":"Body","visible":false}
+2026-12-29 09:34:24: ACTION[Server]: INV14 sample {"enabled":true,"saved":"on","tab":"luantorio:character","user":"Body","visible":true}
+2026-12-29 09:34:25: ACTION[Server]: INV14 PASS /mtgbodyfp off and invalid, mixed and stale fields
+2026-12-29 09:34:25: ACTION[Server]: INV14 sample {"enabled":true,"saved":"off","tab":"luantorio:character","user":"Body","visible":false}
+2026-12-29 09:34:26: ACTION[Server]: INV14 PASS /mtgbodyfp on and invalid, mixed and stale fields
+2026-12-29 09:34:26: ACTION[Server]: INV14 sample {"enabled":true,"saved":"on","tab":"luantorio:character","user":"Body","visible":true}
+2026-12-29 09:34:27: ACTION[Server]: INV14 sample {"enabled":true,"saved":"off","tab":"luantorio:character","user":"Body","visible":false}
+2026-12-29 09:34:28: ACTION[Server]: INV14 sample {"enabled":true,"saved":"on","tab":"luantorio:character","user":"Body","visible":true}
+2026-12-29 09:34:29: ACTION[Server]: INV14 ready Body
+2026-12-29 09:34:31: ACTION[Server]: INV14 sample {"enabled":true,"saved":"on","tab":"sfinv:crafting","user":"Body","visible":true}
+2026-12-29 09:34:32: ACTION[Server]: INV14 sample {"enabled":true,"saved":"on","tab":"luantorio:character","user":"Body","visible":true}
+2026-12-29 09:34:34: ACTION[Server]: INV14 ready Body
+2026-12-29 09:34:35: ACTION[Server]: INV14 sample {"enabled":true,"query":"","saved":"","shortcut":"","tab":"sfinv:crafting","user":"Body","visible":false}
+2026-12-29 09:34:36: ACTION[Server]: INV14 sample {"enabled":true,"hand":0,"query":"","row":1,"saved":"","shortcut":"","tab":"luantorio_inventory:mods","user":"Body","visible":false}
+2026-12-29 09:34:37: ACTION[Server]: INV14 PASS six Offhand choices
+2026-12-29 09:34:37: ACTION[Server]: INV14 sample {"enabled":true,"query":"","saved":"","shortcut":"disabled","tab":"luantorio_offhand:settings","user":"Body","visible":false}
+2026-12-29 09:34:38: ACTION[Server]: INV14 sample {"enabled":true,"hand":0,"query":"","row":1,"saved":"","shortcut":"disabled","tab":"luantorio_inventory:mods","user":"Body","visible":false}
+2026-12-29 09:34:40: ACTION[Server]: INV14 sample {"enabled":true,"query":"","saved":"","shortcut":"disabled","tab":"luantorio:character","user":"Body","visible":false}
+2026-12-29 09:34:40: ACTION[Server]: INV14 sample {"enabled":true,"query":"","saved":"on","shortcut":"disabled","tab":"luantorio:character","user":"Body","visible":true}
+2026-12-29 09:34:42: ACTION[Server]: INV14 PASS /mtgbodyfp off and invalid, mixed and stale fields
+2026-12-29 09:34:43: ACTION[Server]: INV14 sample {"enabled":true,"query":"","saved":"off","shortcut":"disabled","tab":"luantorio:character","user":"Body","visible":false}
+2026-12-29 09:34:45: ACTION[Server]: INV14 PASS /mtgbodyfp on and invalid, mixed and stale fields
+2026-12-29 09:34:45: ACTION[Server]: INV14 sample {"enabled":true,"query":"","saved":"on","shortcut":"disabled","tab":"luantorio:character","user":"Body","visible":true}
+2026-12-29 09:34:46: ACTION[Server]: INV14 sample {"enabled":true,"query":"","saved":"off","shortcut":"disabled","tab":"luantorio:character","user":"Body","visible":false}
+2026-12-29 09:34:47: ACTION[Server]: INV14 sample {"enabled":true,"query":"","saved":"on","shortcut":"disabled","tab":"luantorio:character","user":"Body","visible":true}
+2026-12-29 09:34:48: ACTION[Server]: INV14 sample {"enabled":true,"query":"torch","saved":"on","shortcut":"disabled","tab":"luantorio:character","user":"Body","visible":true}
+2026-12-29 09:34:49: ACTION[Server]: INV14 sample {"enabled":true,"hand":0,"query":"torch","row":1,"saved":"on","shortcut":"disabled","tab":"luantorio_inventory:mods","user":"Body","visible":true}
+2026-12-29 09:34:49: ACTION[Server]: INV14 sample {"enabled":true,"query":"torch","saved":"on","shortcut":"disabled","tab":"sfinv:crafting","user":"Body","visible":true}
+2026-12-29 09:34:51: ACTION[Server]: INV14 ready Body
+2026-12-29 09:34:53: ACTION[Server]: INV14 sample {"enabled":true,"query":"","saved":"on","shortcut":"disabled","tab":"sfinv:crafting","user":"Body","visible":true}
+2026-12-29 09:34:54: ACTION[Server]: INV14 sample {"enabled":true,"hand":0,"query":"","row":1,"saved":"on","shortcut":"disabled","tab":"luantorio_inventory:mods","user":"Body","visible":true}
+2026-12-29 09:34:55: ACTION[Server]: INV14 sample {"enabled":true,"query":"","saved":"on","shortcut":"disabled","tab":"luantorio_offhand:settings","user":"Body","visible":true}
+2026-12-29 09:34:56: ACTION[Server]: INV14 sample {"enabled":true,"hand":0,"query":"","row":1,"saved":"on","shortcut":"disabled","tab":"luantorio_inventory:mods","user":"Body","visible":true}
+2026-12-29 09:34:57: ACTION[Server]: INV14 sample {"enabled":true,"query":"","saved":"on","shortcut":"disabled","tab":"luantorio:character","user":"Body","visible":true}
+2026-12-29 09:34:58: ACTION[Server]: INV14 ready Russian
+2026-12-29 09:35:00: ACTION[Server]: INV14 sample {"enabled":true,"query":"","saved":"","shortcut":"","tab":"sfinv:crafting","user":"Russian","visible":false}
+2026-12-29 09:35:01: ACTION[Server]: INV14 sample {"enabled":true,"hand":0,"query":"","row":1,"saved":"","shortcut":"","tab":"luantorio_inventory:mods","user":"Russian","visible":false}
+2026-12-29 09:35:02: ACTION[Server]: INV14 sample {"enabled":true,"query":"","saved":"","shortcut":"","tab":"luantorio:character","user":"Russian","visible":false}
+2026-12-29 09:35:03: ACTION[Server]: INV14 sample {"enabled":true,"query":"","saved":"on","shortcut":"","tab":"luantorio:character","user":"Russian","visible":true}
+2026-12-29 09:35:04: ACTION[Server]: INV14 PASS /mtgbodyfp off and invalid, mixed and stale fields
+2026-12-29 09:35:04: ACTION[Server]: INV14 sample {"enabled":true,"query":"","saved":"off","shortcut":"","tab":"luantorio:character","user":"Russian","visible":false}
+2026-12-29 09:35:05: ACTION[Server]: INV14 PASS /mtgbodyfp on and invalid, mixed and stale fields
+2026-12-29 09:35:05: ACTION[Server]: INV14 sample {"enabled":true,"query":"","saved":"on","shortcut":"","tab":"luantorio:character","user":"Russian","visible":true}
+2026-12-29 09:35:06: ACTION[Server]: INV14 sample {"enabled":true,"query":"","saved":"off","shortcut":"","tab":"luantorio:character","user":"Russian","visible":false}
+2026-12-29 09:35:06: ACTION[Server]: INV14 sample {"enabled":true,"query":"","saved":"on","shortcut":"","tab":"luantorio:character","user":"Russian","visible":true}
+2026-12-29 09:35:08: ACTION[Server]: INV14 sample {"enabled":true,"query":"torch","saved":"on","shortcut":"","tab":"luantorio:character","user":"Russian","visible":true}
+2026-12-29 09:35:09: ACTION[Server]: INV14 sample {"enabled":true,"hand":0,"query":"torch","row":1,"saved":"on","shortcut":"","tab":"luantorio_inventory:mods","user":"Russian","visible":true}
+2026-12-29 09:35:09: ACTION[Server]: INV14 sample {"enabled":true,"query":"torch","saved":"on","shortcut":"","tab":"sfinv:crafting","user":"Russian","visible":true}
+2026-12-29 09:35:12: ACTION[Server]: INV14 ready Body
+2026-12-29 09:35:13: ACTION[Server]: INV14 sample {"enabled":false,"query":"","saved":"","shortcut":"","tab":"sfinv:crafting","user":"Body"}
+2026-12-29 09:35:14: ACTION[Server]: INV14 sample {"enabled":false,"hand":0,"query":"","saved":"","shortcut":"","tab":"luantorio_inventory:mods","user":"Body"}
+2026-12-29 09:35:16: ACTION[Server]: INV14 ready Body
+2026-12-29 09:35:18: ACTION[Server]: INV14 sample {"enabled":false,"query":"","saved":"","shortcut":"","tab":"sfinv:crafting","user":"Body"}
+2026-12-29 09:35:19: ACTION[Server]: INV14 sample {"enabled":false,"hand":0,"query":"","saved":"","shortcut":"","tab":"luantorio_inventory:mods","user":"Body"}

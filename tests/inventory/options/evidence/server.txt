@@ -1,0 +1,11 @@
+2026-12-29 10:00:06: ACTION[Server]: Options [127.0.0.1] joins game. List of players: Options
+2026-12-29 10:00:09: ACTION[Server]: Peer [127.0.0.1] joins game. List of players: Options Peer
+2026-12-29 10:00:10: ACTION[Server]: INV16 PASS two players, 775 recipes, mean per player 54.3 us rebuild / 10.0 us cached
+2026-12-29 10:00:10: ACTION[Server]: INV16 PASS complete alternative 2/2, 192.7 us scanning / 137.8 us hint and exact plan
+2026-12-29 10:00:11: ACTION[Server]: INV16 PASS missing ingredients, 147.8 us independent plans / 106.4 us shared shortage
+2026-12-29 10:00:11: ACTION[Server]: INV16 PASS menu rejects hidden item, pager, invalid and hidden choices
+2026-12-29 10:00:24: ACTION[Server]: INV16 PASS old grid blocked by full main
+2026-12-29 10:00:35: ACTION[Server]: player Options crafts default:torch 4
+2026-12-29 10:00:44: ACTION[Server]: Options [127.0.0.1] joins game. List of players: Peer Options
+2026-12-29 10:00:47: ACTION[Server]: Russian [127.0.0.1] joins game. List of players: Peer Russian
+2026-12-29 10:01:00: ACTION[Server]: [luantorio_inventory] Russian took inv16_probe:gamma 99 from the catalog

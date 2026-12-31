@@ -1,0 +1,13 @@
+2026-12-29 14:11:14: ACTION[Server]: [luantorio_inventory] Indexed 446 recipes in 14709 us
+2026-12-29 14:11:15: ACTION[Server]: [luantorio_inventory] Catalog ready with 432 items in 5381 us
+2026-12-29 14:11:15: ACTION[Server]: INV17 PASS no Luantorio, families {"cooking":15,"manual":431}
+2026-12-29 14:11:20: ACTION[Server]: player Standalone crafts default:torch 4
+2026-12-29 14:11:20: ACTION[Server]: player Standalone crafts default:torch 4
+2026-12-29 14:11:21: ACTION[Server]: [luantorio_inventory] Indexed 448 recipes in 16879 us
+2026-12-29 14:11:22: ACTION[Server]: [luantorio_inventory] Catalog ready with 433 items in 5678 us
+2026-12-29 14:11:22: ACTION[Server]: INV17 PASS invalid machine, craft type, input, output and fluid identify provider and missing reference
+2026-12-29 14:11:22: ACTION[Server]: INV17 PASS direct and deferred providers, frozen definitions, groups, co-products, fluid-only, 9x9 links, display only
+2026-12-29 14:11:22: ACTION[Server]: INV17 PASS no Luantorio, families {"cooking":15,"inv17_demo:press":1,"inv17_demo:wash":1,"manual":431}
+2026-12-29 14:09:30: ACTION[Server]: [luantorio_inventory] Indexed 789 recipes in 27865 us
+2026-12-29 14:09:31: ACTION[Server]: [luantorio_inventory] Catalog ready with 630 items in 15187 us
+2026-12-29 14:11:52: ACTION[Server]: INV20 PASS Unified Inventory alone with Luantorio, alloying, assembling, coking, constructing, crushing, draining, fermenting, filling, forging, refractory, sawing, sieving, smelting

@@ -1,0 +1,107 @@
+free valid 0 sfinv:crafting False hidden disabled False False 0 {'1': 'default:copper_ingot'} inv10_probe:gear 2
+click (878, 507) LMB
+free disabled 0 sfinv:crafting False hidden disabled False False 0 {'1': 'default:copper_ingot'} inv10_probe:gear 2
+click (664, 196) LMB
+click (1184, 311) LMB
+click (1192, 410) LMB
+click (860, 317) LMB
+click (860, 317) LMB
+choose 0 luantorio_inventory:crafting cooking hidden hidden False False 0 {'1': 'default:copper_ingot'} inv10_probe:gear 2
+click (1039, 317) LMB
+click (1039, 317) LMB
+click (1039, 317) LMB
+choose 0 luantorio_inventory:crafting constructing hidden hidden False False 0 {'1': 'default:copper_ingot'} inv10_probe:gear 2
+click (860, 317) LMB
+click (860, 317) LMB
+choose 0 luantorio_inventory:crafting triple disabled disabled False False 0 {'1': 'default:copper_ingot'} inv10_probe:gear 2
+missing 0 luantorio_inventory:crafting triple disabled disabled False False 0 {'1': 'default:copper_ingot'} inv10_probe:gear 2
+click (866, 553) LMB
+click (1013, 553) LMB
+disabled 0 luantorio_inventory:crafting triple disabled disabled False False 0 {'1': 'default:copper_ingot'} inv10_probe:gear 2
+click (986, 259) LMB
+uses 0 luantorio_inventory:crafting triple disabled disabled False False 0 {'1': 'default:copper_ingot'} inv10_probe:gear 2
+phase 1 luantorio_inventory:crafting triple disabled disabled False False 0 {'1': 'default:copper_ingot'} inv10_probe:gear 2
+phase 2 luantorio_inventory:crafting triple disabled disabled False False 0 {'1': 'default:copper_ingot'} inv10_probe:gear 2
+phase 3 luantorio_inventory:crafting triple enabled enabled False False 0 {'1': 'default:copper_ingot'} inv10_probe:gear 2
+phase 4 luantorio_inventory:crafting triple disabled disabled False False 0 {'1': 'default:copper_ingot'} inv10_probe:gear 2
+phase 5 luantorio_inventory:crafting triple enabled enabled False False 0 {'1': 'default:copper_ingot'} inv10_probe:gear 2
+click (866, 553) LMB
+place 5 sfinv:crafting triple hidden enabled ordinary False 0 {'1': 'default:gold_ingot', '2': 'default:stick', '3': 'default:stick'} inv10_probe:gear 2
+click (1027, 359) LMB
+native result 5 sfinv:crafting triple hidden enabled ordinary False 1 {'1': 'default:gold_ingot', '2': 'default:stick', '3': 'default:stick'} inv10_probe:gear 2 inv10_probe:gear 2
+click (547, 586) LMB
+deposited 5 sfinv:crafting triple hidden enabled ordinary False 1 {'1': 'default:gold_ingot', '2': 'default:stick', '3': 'default:stick'} inv10_probe:gear 2
+replenished 5 sfinv:crafting triple hidden enabled ordinary False 1 {'1': 'default:gold_ingot', '2': 'default:stick', '3': 'default:stick'} inv10_probe:gear 2
+phase 6 sfinv:crafting triple hidden disabled ordinary False 1 {'1': 'default:gold_ingot', '2': 'default:stick', '3': 'default:stick', '4': 'default:copper_ingot'}
+phase 7 sfinv:crafting triple hidden disabled ordinary False 1 {'1': 'default:gold_ingot'}
+phase 8 sfinv:crafting triple hidden enabled ordinary False 1 {'1': 'default:gold_ingot'}
+phase 9 sfinv:crafting triple hidden disabled ordinary False 1 {'1': 'default:gold_ingot'}
+phase 10 sfinv:crafting triple hidden enabled ordinary False 1 {'1': 'default:gold_ingot'}
+click (878, 507) LMB
+inventory max 10 sfinv:crafting triple hidden enabled max 3 1 {'1': 'default:gold_ingot 3', '2': 'default:stick 3', '3': 'default:stick 3'} inv10_probe:gear 2
+click (1027, 359) LMB
+native result 10 sfinv:crafting triple hidden enabled max 2 2 {'1': 'default:gold_ingot 2', '2': 'default:stick 2', '3': 'default:stick 2'} inv10_probe:gear 2 inv10_probe:gear 2
+click (547, 586) LMB
+deposited 10 sfinv:crafting triple hidden enabled max 2 2 {'1': 'default:gold_ingot 2', '2': 'default:stick 2', '3': 'default:stick 2'} inv10_probe:gear 2
+phase 11 sfinv:crafting triple hidden enabled max 2 2 {'1': 'default:gold_ingot 2', '2': 'default:stick 2', '3': 'default:stick 2'} inv10_probe:gear 2
+phase 12 sfinv:crafting triple hidden enabled max 2 2 {'1': 'default:gold_ingot 3', '2': 'default:stick 3', '3': 'default:stick 3'} inv10_probe:gear 2
+click (1027, 359) LMB
+bounded shift 12 sfinv:crafting triple hidden disabled False False 4 {'1': 'default:gold_ingot', '2': 'default:stick', '3': 'default:stick'} inv10_probe:gear 2
+phase 13 sfinv:crafting triple hidden disabled False False 4 False
+click (664, 196) LMB
+book retained 13 luantorio_inventory:crafting triple enabled enabled False False 4 False
+click (1013, 553) LMB
+book max 13 sfinv:crafting triple hidden enabled max 3 4 {'1': 'default:gold_ingot 3', '2': 'default:stick 3', '3': 'default:stick 3'} inv10_probe:gear 2
+click (1027, 359) LMB
+shift all 13 sfinv:crafting triple hidden disabled False False 7 False
+phase 14 sfinv:crafting triple hidden disabled False False 7 False
+click (664, 196) LMB
+click (1039, 317) LMB
+choose 14 luantorio_inventory:crafting single enabled enabled False False 7 False
+click (1013, 553) LMB
+one 14 sfinv:crafting single hidden enabled max 1 7 {'1': 'default:copper_ingot'} inv10_probe:gear 2
+click (1027, 359) LMB
+native result 14 sfinv:crafting single hidden enabled False False 8 False  inv10_probe:gear 2
+click (547, 586) LMB
+deposited 14 sfinv:crafting single hidden disabled False False 8 False
+finished one 14 sfinv:crafting single hidden disabled False False 8 False
+phase 15 sfinv:crafting single hidden enabled ordinary False 8 {'1': 'default:gold_ingot 3', '2': 'default:stick 3', '3': 'default:stick 3'} inv10_probe:gear 2
+click (1027, 359) LMB
+multiple then partial 15 sfinv:crafting single hidden disabled ordinary False 11 {'1': 'default:gold_ingot', '2': 'default:stick'}
+phase 16 sfinv:crafting single hidden enabled ordinary False 11 {'1': 'bucket:bucket_water', '2': 'default:sand'} inv10_probe:blank
+click (1027, 359) LMB
+native result 16 sfinv:crafting single hidden enabled ordinary False 12 {'1': 'bucket:bucket_water', '2': 'default:sand'} inv10_probe:blank inv10_probe:blank
+click (547, 586) LMB
+deposited 16 sfinv:crafting single hidden enabled ordinary False 12 {'1': 'bucket:bucket_water', '2': 'default:sand'} inv10_probe:blank
+bucket returned 16 sfinv:crafting single hidden enabled ordinary False 12 {'1': 'bucket:bucket_water', '2': 'default:sand'} inv10_probe:blank
+phase 17 sfinv:crafting single hidden enabled max 3 12 {'1': 'default:gold_ingot 3', '2': 'default:stick 3', '3': 'default:stick 3'} inv10_probe:gear 2
+click (1027, 359) LMB
+native result 17 sfinv:crafting single hidden enabled max 2 13 {'1': 'default:gold_ingot 2', '2': 'default:stick 2', '3': 'default:stick 2'} inv10_probe:gear 2 inv10_probe:gear 2
+click (547, 586) LMB
+deposited 17 sfinv:crafting single hidden enabled max 2 13 {'1': 'default:gold_ingot 2', '2': 'default:stick 2', '3': 'default:stick 2'} inv10_probe:gear 2
+reopen 17 sfinv:crafting single hidden enabled max 2 13 {'1': 'default:gold_ingot 2', '2': 'default:stick 2', '3': 'default:stick 2'} inv10_probe:gear 2
+phase 18 luantorio_inventory:crafting single disabled disabled max 2 13 {'1': 'default:gold_ingot 2', '2': 'default:stick 2', '3': 'default:stick 2'} inv10_probe:gear 2
+PASS controls, stale clicks, replenishment, replacement, repeated native crafts and finite batches
+PASS first
+reconnect 18 sfinv:crafting False hidden disabled False False 13 {'1': 'default:gold_ingot 2', '2': 'default:stick 2', '3': 'default:stick 2'} inv10_probe:gear 2
+phase 19 luantorio_inventory:crafting False hidden hidden max 2 13 {'1': 'default:gold_ingot 2', '2': 'default:stick 2', '3': 'default:stick 2'} inv10_probe:gear 2
+PASS reconnect
+COMPLETE
+restart 19 sfinv:crafting False hidden disabled False False 0 {'1': 'default:gold_ingot 2', '2': 'default:stick 2', '3': 'default:stick 2'} inv10_probe:gear 2
+phase 20 sfinv:crafting False hidden enabled ordinary False 0 {'1': 'default:gold_ingot', '2': 'default:stick', '3': 'default:stick'} inv10_probe:gear 2
+click (1027, 359) LMB
+interrupt 20 sfinv:crafting False hidden disabled False False 1 False
+phase 21 sfinv:crafting False hidden enabled ordinary False 1 {'1': 'default:gold_ingot', '2': 'default:stick', '3': 'default:stick'} inv10_probe:gear 2
+click (1027, 359) LMB
+interrupt 21 sfinv:crafting False hidden enabled ordinary False 2 {'1': 'default:copper_ingot'} inv10_probe:gear 2
+phase 22 sfinv:crafting False hidden enabled ordinary False 2 {'1': 'default:gold_ingot', '2': 'default:stick', '3': 'default:stick'} inv10_probe:gear 2
+click (1027, 359) LMB
+interrupt 22 sfinv:crafting False hidden enabled max 1 3 {'1': 'default:gold_ingot', '2': 'default:stick', '3': 'default:stick'} inv10_probe:gear 2
+phase 23 sfinv:crafting False hidden enabled ordinary False 3 {'1': 'default:gold_ingot', '2': 'default:stick', '3': 'default:stick'} inv10_probe:gear 2
+click (1027, 359) LMB
+interrupt 23 sfinv:crafting False hidden enabled ordinary False 4 False
+PASS restart
+disconnect cancelled queued refill 23 sfinv:crafting False hidden disabled False False 4 False
+phase 24 sfinv:crafting False hidden disabled ordinary False 4 {'1': 'default:copper_ingot'}
+PASS cancelled
+COMPLETE

@@ -1,0 +1,27 @@
+2160-ru 4K icon color counts [155, 181, 206, 200, 164, 180, 184, 154, 165, 198, 148, 42] [314, 366, 329, 150] [287, 78, 54, 266]
+click (2501, 487) LMB
+2160-ru unit 166.0 tab heights [25, 26, 25, 27] Clear 18 search 24 category 24 pager 19
+PASS 2160-ru
+2160-en 4K icon color counts [155, 181, 206, 200, 164, 180, 184, 154, 165, 198, 148, 42] [314, 366, 329, 150] [287, 78, 54, 266]
+click (2501, 487) LMB
+2160-en unit 166.0 tab heights [25, 26, 20, 26] Clear 19 search 24 category 24 pager 19
+PASS 2160-en
+click (1654, 338) LMB
+1440-ru unit 106.9 tab heights [18, 19, 18, 19] Clear 14 search 19 category 19 pager 15
+PASS 1440-ru
+click (1654, 338) LMB
+1440-en unit 106.9 tab heights [18, 19, 15, 19] Clear 15 search 19 category 19 pager 15
+PASS 1440-en
+click (1184, 311) LMB
+1080-ru unit 64.0 tab heights [15, 15, 15, 16] Clear 12 search 15 category 15 pager 12
+PASS 1080-ru
+click (1184, 311) LMB
+1080-en unit 64.0 tab heights [15, 15, 12, 15] Clear 12 search 15 category 15 pager 12
+PASS 1080-en
+click (614, 152) LMB
+640-ru unit 46.9 tab heights [18, 19, 18, 19] Clear 14 search 19 category 19 pager 15
+PASS 640-ru
+click (614, 152) LMB
+640-en unit 46.9 tab heights [18, 19, 15, 19] Clear 15 search 19 category 19 pager 15
+PASS 640-en
+COMPLETE

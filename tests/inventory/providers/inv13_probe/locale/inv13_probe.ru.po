@@ -1,0 +1,28 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Luantorio INV-13 pages\n"
+"PO-Revision-Date: 2026-12-27 00:00+0000\n"
+"Last-Translator: Luantorio contributors\n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Count @1"
+msgstr "Счётчик @1"
+
+msgid "Test [A;B]"
+msgstr "Тест [A;B]"
+
+msgid "Counter"
+msgstr "Счётчик"
+
+msgid "Details"
+msgstr "Подробности"
+
+msgid "Wide view"
+msgstr "Широкое окно"
+
+msgid "Hidden"
+msgstr "Скрыто"

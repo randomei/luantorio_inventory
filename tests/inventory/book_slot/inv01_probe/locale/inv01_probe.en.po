@@ -1,0 +1,43 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Luantorio INV-01 probe\n"
+"PO-Revision-Date: 2026-12-27 00:00+0000\n"
+"Last-Translator: Luantorio contributors\n"
+"Language-Team: English\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Inventory"
+msgstr "Inventory"
+
+msgid "Crafting grid"
+msgstr "Crafting grid"
+
+msgid "Torch"
+msgstr "Torch"
+
+msgid "Missing 1 Stick"
+msgstr "Missing 1 Stick"
+
+msgid "Ready to craft"
+msgstr "Ready to craft"
+
+msgid "Hotbar"
+msgstr "Hotbar"
+
+msgid "Unavailable result"
+msgstr "Unavailable result"
+
+msgid "View recipe"
+msgstr "View recipe"
+
+msgid "Crafting"
+msgstr "Crafting"
+
+msgid "Stick"
+msgstr "Stick"
+
+msgid "Back"
+msgstr "Back"

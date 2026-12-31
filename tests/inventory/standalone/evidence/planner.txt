@@ -1,0 +1,26 @@
+PASS 501 live manual layouts and per-cell shortages with empty supplies
+PASS Factory Wrench 2 crafts, slots 2/4/5/8 each 2, surplus 2 rods and 1 gear, detached snapshots
+PASS Wrench zero, exactly one, repeated-slot redistribution and stack limit 99
+PASS partial select/refill, all-or-nothing place/Max and stale refill
+PASS width-two shaped slots, unordered noncanonical cells, broad + conjunctive groups and exact ingredient
+PASS 343 supply combinations for each shape match independent maximum and missing quantities
+PASS conflicts, invalid IDs, partial Clear, simultaneous shortage and blocked return, reuse and full replacement
+PASS wear and metadata preserved, exact merges only, nonstacking tools stay limited to one
+PASS full main, group substitution, reduced Max for surplus return and blocked surplus
+PASS armor, virtual and offhand excluded, wrapped room_for_item reports false
+PASS 1910 plans, no live inventory or selection changes
+PASS base
+COMPLETE
+PASS 502 live manual layouts and per-cell shortages with empty supplies
+PASS Factory Wrench 2 crafts, slots 2/4/5/8 each 2, surplus 2 rods and 1 gear, detached snapshots
+PASS Wrench zero, exactly one, repeated-slot redistribution and stack limit 99
+PASS partial select/refill, all-or-nothing place/Max and stale refill
+PASS width-two shaped slots, unordered noncanonical cells, broad + conjunctive groups and exact ingredient
+PASS 343 supply combinations for each shape match independent maximum and missing quantities
+PASS conflicts, invalid IDs, partial Clear, simultaneous shortage and blocked return, reuse and full replacement
+PASS wear and metadata preserved, exact merges only, nonstacking tools stay limited to one
+PASS full main, group substitution, reduced Max for surplus return and blocked surplus
+PASS armor, virtual and offhand excluded, wrapped room_for_item reports true
+PASS 1911 plans, no live inventory or selection changes
+PASS offhand
+COMPLETE

@@ -1,0 +1,263 @@
+43 distinct bordered slots, unit 64.0
+initial sfinv:crafting moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+main {'1': 'default:pick_steel', '10': 'default:copper_ingot 32', '11': 'default:gold_ingot 9', '12': 'luantorio:iron_gear 4', '13': 'luantorio:copper_wire 24', '14': 'luantorio:induction_coil 3', '15': 'luantorio:iron_rod 10', '16': 'luantorio:brass_tube 6', '17': 'default:coal_lump 14', '18': 'default:diamond 3', '19': 'default:mese_crystal 5', '2': 'default:axe_steel', '20': 'default:sand', '3': 'default:shovel_steel', '4': 'default:torch 20', '5': 'default:cobble 36', '6': 'default:wood 12', '7': 'bucket:bucket_water', '8': 'default:apple 6', '9': 'default:steel_ingot 18'}
+click (747, 196) LMB
+crafting luantorio_inventory:crafting moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+click (968, 196) LMB
+settings luantorio_inventory:mods moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+click (526, 196) LMB
+back sfinv:crafting moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+click (1027, 586) LMB
+click (664, 196) LMB
+held luantorio_inventory:crafting moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+click (498, 196) LMB
+held return sfinv:crafting moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+reopened sfinv:crafting moves 0 crafts 0 wield 8 default:apple 6 {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+click (1027, 359) LMB
+click (1027, 826) LMB
+collected pick sfinv:crafting moves 1 crafts 1 wield 8 default:apple 6 {} {}
+click (1027, 586) LMB
+click (467, 826) LMB
+move out of wield slot sfinv:crafting moves 2 crafts 1 wield 8  {} {}
+drag (467, 826) (1027, 586)
+drag back to wield slot sfinv:crafting moves 3 crafts 1 wield 8 default:apple 6 {} {}
+click (1027, 586) RMB
+click (547, 826) LMB
+split sfinv:crafting moves 4 crafts 1 wield 8 default:apple 3 {} {}
+click (467, 746) LMB
+shift to grid sfinv:crafting moves 5 crafts 1 wield 8 default:apple 3 {'1': 'default:coal_lump 14'} {'1': 'dye:black 4'}
+click (746, 279) LMB
+shift back sfinv:crafting moves 6 crafts 1 wield 8 default:apple 3 {} {}
+click (947, 586) LMB
+click (746, 279) LMB
+click (707, 746) LMB
+click (826, 279) LMB
+manual recipe sfinv:crafting moves 8 crafts 1 wield 8 default:apple 3 {'1': 'bucket:bucket_water', '2': 'default:sand'} {'1': 'default:clay'}
+click (1027, 359) LMB
+click (947, 826) LMB
+replacement sfinv:crafting moves 9 crafts 2 wield 8 default:apple 3 {'1': 'bucket:bucket_empty'} {}
+drag (787, 586) (1027, 439)
+discard 36 cobble sfinv:crafting moves 9 crafts 2 wield 8 default:apple 3 {'1': 'bucket:bucket_empty'} {}
+click (547, 826) RMB
+click (1027, 439) LMB
+discard split stack sfinv:crafting moves 9 crafts 2 wield 8 default:apple 3 {'1': 'bucket:bucket_empty'} {}
+click (746, 279) LMB
+click (1027, 439) LMB
+discard from grid sfinv:crafting moves 9 crafts 2 wield 8 default:apple 3 {} {}
+drag (467, 586) (1027, 439)
+veto protected tool sfinv:crafting moves 9 crafts 2 wield 8 default:apple 3 {} {}
+final main {'1': 'default:pick_steel', '10': 'default:copper_ingot 32', '11': 'default:gold_ingot 9', '12': 'luantorio:iron_gear 4', '13': 'luantorio:copper_wire 24', '14': 'luantorio:induction_coil 3', '15': 'luantorio:iron_rod 10', '16': 'luantorio:brass_tube 6', '18': 'default:diamond 3', '19': 'default:mese_crystal 5', '2': 'default:axe_steel', '3': 'default:shovel_steel', '4': 'default:torch 20', '6': 'default:wood 12', '9': 'default:steel_ingot 18', '32': 'default:pick_diamond', '8': 'default:apple 3', '26': 'default:apple', '17': 'default:coal_lump 14', '31': 'default:clay'}
+PASS Inv1920x1080s100
+43 distinct bordered slots, unit 46.94
+initial sfinv:crafting moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+main {'1': 'default:pick_steel', '10': 'default:copper_ingot 32', '11': 'default:gold_ingot 9', '12': 'luantorio:iron_gear 4', '13': 'luantorio:copper_wire 24', '14': 'luantorio:induction_coil 3', '15': 'luantorio:iron_rod 10', '16': 'luantorio:brass_tube 6', '17': 'default:coal_lump 14', '18': 'default:diamond 3', '19': 'default:mese_crystal 5', '2': 'default:axe_steel', '20': 'default:sand', '3': 'default:shovel_steel', '4': 'default:torch 20', '5': 'default:cobble 36', '6': 'default:wood 12', '7': 'bucket:bucket_water', '8': 'default:apple 6', '9': 'default:steel_ingot 18'}
+click (294, 68) LMB
+crafting luantorio_inventory:crafting moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+click (456, 68) LMB
+settings luantorio_inventory:mods moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+click (132, 68) LMB
+back sfinv:crafting moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+drag (265, 354) (499, 246)
+creative trash sfinv:crafting moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+PASS InvRU
+43 distinct bordered slots, unit 46.94
+initial sfinv:crafting moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+main {'1': 'default:pick_steel', '10': 'default:copper_ingot 32', '11': 'default:gold_ingot 9', '12': 'luantorio:iron_gear 4', '13': 'luantorio:copper_wire 24', '14': 'luantorio:induction_coil 3', '15': 'luantorio:iron_rod 10', '16': 'luantorio:brass_tube 6', '17': 'default:coal_lump 14', '18': 'default:diamond 3', '19': 'default:mese_crystal 5', '2': 'default:axe_steel', '20': 'default:sand', '3': 'default:shovel_steel', '4': 'default:torch 20', '5': 'default:cobble 36', '6': 'default:wood 12', '7': 'bucket:bucket_water', '8': 'default:apple 6', '9': 'default:steel_ingot 18'}
+click (294, 68) LMB
+crafting luantorio_inventory:crafting moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+click (456, 68) LMB
+settings luantorio_inventory:mods moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+click (132, 68) LMB
+back sfinv:crafting moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+click (499, 354) LMB
+click (233, 68) LMB
+held luantorio_inventory:crafting moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+click (111, 68) LMB
+held return sfinv:crafting moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+reopened sfinv:crafting moves 0 crafts 0 wield 8 default:apple 6 {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+click (499, 187) LMB
+click (499, 530) LMB
+collected pick sfinv:crafting moves 1 crafts 1 wield 8 default:apple 6 {} {}
+click (499, 354) LMB
+click (89, 530) LMB
+move out of wield slot sfinv:crafting moves 2 crafts 1 wield 8  {} {}
+drag (89, 530) (499, 354)
+drag back to wield slot sfinv:crafting moves 3 crafts 1 wield 8 default:apple 6 {} {}
+click (499, 354) RMB
+click (147, 530) LMB
+split sfinv:crafting moves 4 crafts 1 wield 8 default:apple 3 {} {}
+click (89, 471) LMB
+shift to grid sfinv:crafting moves 5 crafts 1 wield 8 default:apple 3 {'1': 'default:coal_lump 14'} {'1': 'dye:black 4'}
+click (293, 129) LMB
+shift back sfinv:crafting moves 6 crafts 1 wield 8 default:apple 3 {} {}
+click (441, 354) LMB
+click (293, 129) LMB
+click (265, 471) LMB
+click (351, 129) LMB
+manual recipe sfinv:crafting moves 8 crafts 1 wield 8 default:apple 3 {'1': 'bucket:bucket_water', '2': 'default:sand'} {'1': 'default:clay'}
+click (499, 187) LMB
+click (441, 530) LMB
+replacement sfinv:crafting moves 9 crafts 2 wield 8 default:apple 3 {'1': 'bucket:bucket_empty'} {}
+drag (323, 354) (499, 246)
+discard 36 cobble sfinv:crafting moves 9 crafts 2 wield 8 default:apple 3 {'1': 'bucket:bucket_empty'} {}
+click (147, 530) RMB
+click (499, 246) LMB
+discard split stack sfinv:crafting moves 9 crafts 2 wield 8 default:apple 3 {'1': 'bucket:bucket_empty'} {}
+click (293, 129) LMB
+click (499, 246) LMB
+discard from grid sfinv:crafting moves 9 crafts 2 wield 8 default:apple 3 {} {}
+drag (89, 354) (499, 246)
+veto protected tool sfinv:crafting moves 9 crafts 2 wield 8 default:apple 3 {} {}
+final main {'1': 'default:pick_steel', '10': 'default:copper_ingot 32', '11': 'default:gold_ingot 9', '12': 'luantorio:iron_gear 4', '13': 'luantorio:copper_wire 24', '14': 'luantorio:induction_coil 3', '15': 'luantorio:iron_rod 10', '16': 'luantorio:brass_tube 6', '18': 'default:diamond 3', '19': 'default:mese_crystal 5', '2': 'default:axe_steel', '3': 'default:shovel_steel', '4': 'default:torch 20', '6': 'default:wood 12', '9': 'default:steel_ingot 18', '32': 'default:pick_diamond', '8': 'default:apple 3', '26': 'default:apple', '17': 'default:coal_lump 14', '31': 'default:clay'}
+PASS Inv900x640s100
+43 distinct bordered slots, unit 46.94
+initial sfinv:crafting moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+main {'1': 'default:pick_steel', '10': 'default:copper_ingot 32', '11': 'default:gold_ingot 9', '12': 'luantorio:iron_gear 4', '13': 'luantorio:copper_wire 24', '14': 'luantorio:induction_coil 3', '15': 'luantorio:iron_rod 10', '16': 'luantorio:brass_tube 6', '17': 'default:coal_lump 14', '18': 'default:diamond 3', '19': 'default:mese_crystal 5', '2': 'default:axe_steel', '20': 'default:sand', '3': 'default:shovel_steel', '4': 'default:torch 20', '5': 'default:cobble 36', '6': 'default:wood 12', '7': 'bucket:bucket_water', '8': 'default:apple 6', '9': 'default:steel_ingot 18'}
+click (294, 68) LMB
+crafting luantorio_inventory:crafting moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+click (456, 68) LMB
+settings luantorio_inventory:mods moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+click (132, 68) LMB
+back sfinv:crafting moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+click (499, 354) LMB
+click (233, 68) LMB
+held luantorio_inventory:crafting moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+click (111, 68) LMB
+held return sfinv:crafting moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+reopened sfinv:crafting moves 0 crafts 0 wield 8 default:apple 6 {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+click (499, 187) LMB
+click (499, 530) LMB
+collected pick sfinv:crafting moves 1 crafts 1 wield 8 default:apple 6 {} {}
+click (499, 354) LMB
+click (89, 530) LMB
+move out of wield slot sfinv:crafting moves 2 crafts 1 wield 8  {} {}
+drag (89, 530) (499, 354)
+drag back to wield slot sfinv:crafting moves 3 crafts 1 wield 8 default:apple 6 {} {}
+click (499, 354) RMB
+click (147, 530) LMB
+split sfinv:crafting moves 4 crafts 1 wield 8 default:apple 3 {} {}
+click (89, 471) LMB
+shift to grid sfinv:crafting moves 5 crafts 1 wield 8 default:apple 3 {'1': 'default:coal_lump 14'} {'1': 'dye:black 4'}
+click (293, 129) LMB
+shift back sfinv:crafting moves 6 crafts 1 wield 8 default:apple 3 {} {}
+click (441, 354) LMB
+click (293, 129) LMB
+click (265, 471) LMB
+click (351, 129) LMB
+manual recipe sfinv:crafting moves 8 crafts 1 wield 8 default:apple 3 {'1': 'bucket:bucket_water', '2': 'default:sand'} {'1': 'default:clay'}
+click (499, 187) LMB
+click (441, 530) LMB
+replacement sfinv:crafting moves 9 crafts 2 wield 8 default:apple 3 {'1': 'bucket:bucket_empty'} {}
+drag (323, 354) (499, 246)
+discard 36 cobble sfinv:crafting moves 9 crafts 2 wield 8 default:apple 3 {'1': 'bucket:bucket_empty'} {}
+click (147, 530) RMB
+click (499, 246) LMB
+discard split stack sfinv:crafting moves 9 crafts 2 wield 8 default:apple 3 {'1': 'bucket:bucket_empty'} {}
+click (293, 129) LMB
+click (499, 246) LMB
+discard from grid sfinv:crafting moves 9 crafts 2 wield 8 default:apple 3 {} {}
+drag (89, 354) (499, 246)
+veto protected tool sfinv:crafting moves 9 crafts 2 wield 8 default:apple 3 {} {}
+final main {'1': 'default:pick_steel', '10': 'default:copper_ingot 32', '11': 'default:gold_ingot 9', '12': 'luantorio:iron_gear 4', '13': 'luantorio:copper_wire 24', '14': 'luantorio:induction_coil 3', '15': 'luantorio:iron_rod 10', '16': 'luantorio:brass_tube 6', '18': 'default:diamond 3', '19': 'default:mese_crystal 5', '2': 'default:axe_steel', '3': 'default:shovel_steel', '4': 'default:torch 20', '6': 'default:wood 12', '9': 'default:steel_ingot 18', '32': 'default:pick_diamond', '8': 'default:apple 3', '26': 'default:apple', '17': 'default:coal_lump 14', '31': 'default:clay'}
+PASS Inv900x640s125
+43 distinct bordered slots, unit 52.94
+initial sfinv:crafting moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+main {'1': 'default:pick_steel', '10': 'default:copper_ingot 32', '11': 'default:gold_ingot 9', '12': 'luantorio:iron_gear 4', '13': 'luantorio:copper_wire 24', '14': 'luantorio:induction_coil 3', '15': 'luantorio:iron_rod 10', '16': 'luantorio:brass_tube 6', '17': 'default:coal_lump 14', '18': 'default:diamond 3', '19': 'default:mese_crystal 5', '2': 'default:axe_steel', '20': 'default:sand', '3': 'default:shovel_steel', '4': 'default:torch 20', '5': 'default:cobble 36', '6': 'default:wood 12', '7': 'bucket:bucket_water', '8': 'default:apple 6', '9': 'default:steel_ingot 18'}
+click (424, 125) LMB
+crafting luantorio_inventory:crafting moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+click (607, 125) LMB
+settings luantorio_inventory:mods moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+click (241, 125) LMB
+back sfinv:crafting moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+click (656, 448) LMB
+click (355, 125) LMB
+held luantorio_inventory:crafting moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+click (218, 125) LMB
+held return sfinv:crafting moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+reopened sfinv:crafting moves 0 crafts 0 wield 8 default:apple 6 {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+click (656, 260) LMB
+click (656, 647) LMB
+collected pick sfinv:crafting moves 1 crafts 1 wield 8 default:apple 6 {} {}
+click (656, 448) LMB
+click (192, 647) LMB
+move out of wield slot sfinv:crafting moves 2 crafts 1 wield 8  {} {}
+drag (192, 647) (656, 448)
+drag back to wield slot sfinv:crafting moves 3 crafts 1 wield 8 default:apple 6 {} {}
+click (656, 448) RMB
+click (259, 647) LMB
+split sfinv:crafting moves 4 crafts 1 wield 8 default:apple 3 {} {}
+click (192, 581) LMB
+shift to grid sfinv:crafting moves 5 crafts 1 wield 8 default:apple 3 {'1': 'default:coal_lump 14'} {'1': 'dye:black 4'}
+click (423, 194) LMB
+shift back sfinv:crafting moves 6 crafts 1 wield 8 default:apple 3 {} {}
+click (589, 448) LMB
+click (423, 194) LMB
+click (391, 581) LMB
+click (489, 194) LMB
+manual recipe sfinv:crafting moves 8 crafts 1 wield 8 default:apple 3 {'1': 'bucket:bucket_water', '2': 'default:sand'} {'1': 'default:clay'}
+click (656, 260) LMB
+click (589, 647) LMB
+replacement sfinv:crafting moves 9 crafts 2 wield 8 default:apple 3 {'1': 'bucket:bucket_empty'} {}
+drag (457, 448) (656, 327)
+discard 36 cobble sfinv:crafting moves 9 crafts 2 wield 8 default:apple 3 {'1': 'bucket:bucket_empty'} {}
+click (259, 647) RMB
+click (656, 327) LMB
+discard split stack sfinv:crafting moves 9 crafts 2 wield 8 default:apple 3 {'1': 'bucket:bucket_empty'} {}
+click (423, 194) LMB
+click (656, 327) LMB
+discard from grid sfinv:crafting moves 9 crafts 2 wield 8 default:apple 3 {} {}
+drag (192, 448) (656, 327)
+veto protected tool sfinv:crafting moves 9 crafts 2 wield 8 default:apple 3 {} {}
+final main {'1': 'default:pick_steel', '10': 'default:copper_ingot 32', '11': 'default:gold_ingot 9', '12': 'luantorio:iron_gear 4', '13': 'luantorio:copper_wire 24', '14': 'luantorio:induction_coil 3', '15': 'luantorio:iron_rod 10', '16': 'luantorio:brass_tube 6', '18': 'default:diamond 3', '19': 'default:mese_crystal 5', '2': 'default:axe_steel', '3': 'default:shovel_steel', '4': 'default:torch 20', '6': 'default:wood 12', '9': 'default:steel_ingot 18', '32': 'default:pick_diamond', '8': 'default:apple 3', '26': 'default:apple', '17': 'default:coal_lump 14', '31': 'default:clay'}
+PASS Inv1200x820s100
+43 distinct bordered slots, unit 62.94
+initial sfinv:crafting moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+main {'1': 'default:pick_steel', '10': 'default:copper_ingot 32', '11': 'default:gold_ingot 9', '12': 'luantorio:iron_gear 4', '13': 'luantorio:copper_wire 24', '14': 'luantorio:induction_coil 3', '15': 'luantorio:iron_rod 10', '16': 'luantorio:brass_tube 6', '17': 'default:coal_lump 14', '18': 'default:diamond 3', '19': 'default:mese_crystal 5', '2': 'default:axe_steel', '20': 'default:sand', '3': 'default:shovel_steel', '4': 'default:torch 20', '5': 'default:cobble 36', '6': 'default:wood 12', '7': 'bucket:bucket_water', '8': 'default:apple 6', '9': 'default:steel_ingot 18'}
+click (391, 72) LMB
+crafting luantorio_inventory:crafting moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+click (608, 72) LMB
+settings luantorio_inventory:mods moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+click (174, 72) LMB
+back sfinv:crafting moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+click (666, 456) LMB
+click (309, 72) LMB
+held luantorio_inventory:crafting moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+click (145, 72) LMB
+held return sfinv:crafting moves 0 crafts 0 wield 1 default:pick_steel {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+reopened sfinv:crafting moves 0 crafts 0 wield 8 default:apple 6 {'1': 'default:diamond', '2': 'default:diamond', '3': 'default:diamond', '5': 'default:stick', '8': 'default:stick'} {'1': 'default:pick_diamond'}
+click (666, 232) LMB
+click (666, 692) LMB
+collected pick sfinv:crafting moves 1 crafts 1 wield 8 default:apple 6 {} {}
+click (666, 456) LMB
+click (115, 692) LMB
+move out of wield slot sfinv:crafting moves 2 crafts 1 wield 8  {} {}
+drag (115, 692) (666, 456)
+drag back to wield slot sfinv:crafting moves 3 crafts 1 wield 8 default:apple 6 {} {}
+click (666, 456) RMB
+click (194, 692) LMB
+split sfinv:crafting moves 4 crafts 1 wield 8 default:apple 3 {} {}
+click (115, 613) LMB
+shift to grid sfinv:crafting moves 5 crafts 1 wield 8 default:apple 3 {'1': 'default:coal_lump 14'} {'1': 'dye:black 4'}
+click (389, 154) LMB
+shift back sfinv:crafting moves 6 crafts 1 wield 8 default:apple 3 {} {}
+click (587, 456) LMB
+click (389, 154) LMB
+click (351, 613) LMB
+click (468, 154) LMB
+manual recipe sfinv:crafting moves 8 crafts 1 wield 8 default:apple 3 {'1': 'bucket:bucket_water', '2': 'default:sand'} {'1': 'default:clay'}
+click (666, 232) LMB
+click (587, 692) LMB
+replacement sfinv:crafting moves 9 crafts 2 wield 8 default:apple 3 {'1': 'bucket:bucket_empty'} {}
+drag (430, 456) (666, 311)
+discard 36 cobble sfinv:crafting moves 9 crafts 2 wield 8 default:apple 3 {'1': 'bucket:bucket_empty'} {}
+click (194, 692) RMB
+click (666, 311) LMB
+discard split stack sfinv:crafting moves 9 crafts 2 wield 8 default:apple 3 {'1': 'bucket:bucket_empty'} {}
+click (389, 154) LMB
+click (666, 311) LMB
+discard from grid sfinv:crafting moves 9 crafts 2 wield 8 default:apple 3 {} {}
+drag (115, 456) (666, 311)
+veto protected tool sfinv:crafting moves 9 crafts 2 wield 8 default:apple 3 {} {}
+final main {'1': 'default:pick_steel', '10': 'default:copper_ingot 32', '11': 'default:gold_ingot 9', '12': 'luantorio:iron_gear 4', '13': 'luantorio:copper_wire 24', '14': 'luantorio:induction_coil 3', '15': 'luantorio:iron_rod 10', '16': 'luantorio:brass_tube 6', '18': 'default:diamond 3', '19': 'default:mese_crystal 5', '2': 'default:axe_steel', '3': 'default:shovel_steel', '4': 'default:torch 20', '6': 'default:wood 12', '9': 'default:steel_ingot 18', '32': 'default:pick_diamond', '8': 'default:apple 3', '26': 'default:apple', '17': 'default:coal_lump 14', '31': 'default:clay'}
+PASS Inv1200x820s125
+COMPLETE

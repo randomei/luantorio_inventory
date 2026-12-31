@@ -1,0 +1,59 @@
+2026-12-29 10:10:55: ACTION[Server]: INV02 Owner ready sfinv:crafting,mtg_craftguide:craftguide,inv02_pages:A,inv02_pages:B stacks intact
+2026-12-29 10:10:55: ACTION[Server]: INV02 Owner live callback
+2026-12-29 10:11:00: ACTION[Server]: INV02 Guest ready sfinv:crafting,mtg_craftguide:craftguide,inv02_pages:A,inv02_pages:B stacks intact
+2026-12-29 10:11:00: ACTION[Server]: INV02 Guest cross-player catalog click rejected
+2026-12-29 10:11:00: ACTION[Server]: INV02 Guest live callback
+2026-12-29 10:11:02: ACTION[Server]: INV02 Guest cross-player events and context rejected
+2026-12-29 10:11:04: ACTION[Server]: INV02 Owner left
+2026-12-29 10:11:05: ACTION[Server]: INV02 Owner ready sfinv:crafting,mtg_craftguide:craftguide,inv02_pages:A,inv02_pages:B stacks intact
+2026-12-29 10:11:05: ACTION[Server]: INV02 Owner live callback
+2026-12-29 10:11:10: ACTION[Server]: INV02 Owner old callback cancelled
+2026-12-29 10:11:11: ACTION[Server]: INV02 Guest left
+2026-12-29 10:11:11: ACTION[Server]: INV02 Owner left
+2026-12-29 10:11:12: ACTION[Server]: INV02 Owner ready sfinv:crafting,mtg_craftguide:craftguide,inv02_pages:A,inv02_pages:B stacks intact
+2026-12-29 10:11:14: ACTION[Server]: INV02 Owner native move with wear and metadata
+2026-12-29 10:11:16: ACTION[Server]: INV02 Owner left
+2026-12-29 10:14:08: ACTION[Server]: INV06 rendered 773 recipes {"alloying":19,"assembling":14,"coking":1,"constructing":37,"cooking":27,"crushing":97,"draining":4,"fermenting":3,"filling":3,"forging":9,"manual":500,"refractory":6,"sawing":10,"sieving":11,"smelting":32}
+2026-12-29 10:14:09: ACTION[Server]: INV06 baseline {"craft1":"default:coal_lump","craft4":"default:stick","craftpreview1":"default:torch 4","main1":"default:pick_steel","main2":"default:wood 12","main3":"default:apple 6","main4":"default:steel_ingot 18"}
+2026-12-29 10:14:30: ACTION[Server]: INV06 stale, mixed and off-page book actions rejected
+2026-12-29 10:14:47: ACTION[Server]: INV06 baseline {"craft1":"default:coal_lump","craft4":"default:stick","craftpreview1":"default:torch 4","main1":"default:pick_steel","main2":"default:wood 12","main3":"default:apple 6","main4":"default:steel_ingot 18"}
+2026-12-29 10:14:59: ACTION[Server]: INV06 baseline {"craft1":"default:coal_lump","craft4":"default:stick","craftpreview1":"default:torch 4","main1":"default:pick_steel","main2":"default:wood 12","main3":"default:apple 6","main4":"default:steel_ingot 18"}
+2026-12-29 10:11:42: ACTION[Server]: INV08 PASS partial permission and thrown permission reject the entire batch without observers
+2026-12-29 10:11:42: ACTION[Server]: INV08 PASS changed metadata, retired render and permission-time edits invalidate the plan without overwriting edits
+2026-12-29 10:11:42: ACTION[Server]: INV08 PASS a competing native recipe cannot substitute a different result
+2026-12-29 10:11:42: ACTION[Server]: INV08 PASS four verified Max moves, isolated observers after commit, nested calls, replay, changed mode and recipe
+2026-12-29 10:11:42: ACTION[Server]: INV08 PASS second write threw before and after storing or silently skipped, exact rollback and successful retry
+2026-12-29 10:11:42: ACTION[Server]: INV08 PASS worn tool and two custom serials conserved, no output, same recipe retains compatible stacks
+2026-12-29 10:11:42: ACTION[Server]: INV08 PASS one unit short blocks replacement, preserving partial selection, then veto and successful replacement
+2026-12-29 10:11:44: ACTION[Server]: INV08 PASS full Clear cancelled selection, retained five coal and restored the native dye preview
+2026-12-29 10:11:45: ACTION[Server]: INV08 PASS partial Clear merged two, left three, no drops, no offhand routing, rejected click replay
+2026-12-29 10:11:47: ACTION[Server]: INV08 PASS ordinary native collection after Clear consumed one coal and delivered four dye
+2026-12-29 10:11:50: ACTION[Server]: INV08 PASS free-mode Clear honoured veto, retired the form and moved the whole stack on a fresh click
+2026-12-29 10:11:51: ACTION[Server]: INV08 PASS same-name reconnect preserved real stacks, discarded selection and rejected the previous commit and form
+2026-12-29 10:11:06: ACTION[Server]: INV09 PASS mixed, stale and absent book actions rejected
+2026-12-29 10:12:03: ACTION[Server]: INV09 PASS mixed, stale and absent book actions rejected
+2026-12-29 10:12:30: ACTION[Server]: INV09 PASS mixed, stale and absent book actions rejected
+2026-12-29 10:12:57: ACTION[Server]: INV09 PASS mixed, stale and absent book actions rejected
+2026-12-29 10:13:00: ACTION[Server]: INV10 PASS mixed, stale supplies and replay luantorio_inventory:crafting place
+2026-12-29 10:13:00: ACTION[Server]: INV10 PASS mixed, stale supplies and replay luantorio_inventory:crafting max
+2026-12-29 10:13:10: ACTION[Server]: INV10 PASS mixed, stale supplies and replay sfinv:crafting max
+2026-12-29 10:13:39: ACTION[Server]: INV10 PASS reconnect reset with exact stacks
+2026-12-29 10:13:43: ACTION[Server]: INV10 PASS restart reset with exact stacks
+2026-12-29 10:13:47: ACTION[Server]: INV10 PASS interrupted refill 20
+2026-12-29 10:13:50: ACTION[Server]: INV10 PASS interrupted refill 21
+2026-12-29 10:13:53: ACTION[Server]: INV10 PASS interrupted refill 22
+2026-12-29 10:13:57: ACTION[Server]: INV10 PASS reconnect reset with exact stacks
+2026-12-29 10:11:17: ACTION[Server]: INV13 PASS hidden, remapped and mixed targets rejected
+2026-12-29 10:11:19: ACTION[Server]: INV13 PASS catalog isolated provider fields and retired marker luantorio_offhand:settings
+2026-12-29 10:11:29: ACTION[Server]: INV13 PASS catalog isolated provider fields and retired marker inv13_probe:first
+2026-12-29 10:11:36: ACTION[Server]: INV13 PASS standalone rejected unrendered catalog action
+2026-12-29 10:13:33: ACTION[Server]: INV14 PASS six Offhand choices
+2026-12-29 10:13:39: ACTION[Server]: INV14 PASS /mtgbodyfp off and invalid, mixed and stale fields
+2026-12-29 10:13:41: ACTION[Server]: INV14 PASS /mtgbodyfp on and invalid, mixed and stale fields
+2026-12-29 10:14:00: ACTION[Server]: INV14 PASS /mtgbodyfp off and invalid, mixed and stale fields
+2026-12-29 10:14:01: ACTION[Server]: INV14 PASS /mtgbodyfp on and invalid, mixed and stale fields
+2026-12-29 10:16:09: ACTION[Server]: INV16 PASS two players, 775 recipes, mean per player 57.6 us rebuild / 14.2 us cached
+2026-12-29 10:16:09: ACTION[Server]: INV16 PASS complete alternative 2/2, 182.0 us scanning / 130.5 us hint and exact plan
+2026-12-29 10:16:09: ACTION[Server]: INV16 PASS missing ingredients, 134.0 us independent plans / 108.1 us shared shortage
+2026-12-29 10:16:09: ACTION[Server]: INV16 PASS menu rejects hidden item, pager, invalid and hidden choices
+2026-12-29 10:16:23: ACTION[Server]: INV16 PASS old grid blocked by full main

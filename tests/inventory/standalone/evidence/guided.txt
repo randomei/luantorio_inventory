@@ -1,0 +1,378 @@
+click (984, 188) LMB
+click (820, 185) LMB
+click (762, 282) LMB
+partial sfinv:crafting moves 1 crafts 0 opens 0 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+large unit 62.94 book bounds (396, 202, 419, 225)
+click (666, 232) LMB
+unavailable sfinv:crafting moves 1 crafts 0 opens 0 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (407, 213) LMB
+book center held=False luantorio_inventory:crafting moves 1 crafts 0 opens 1 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons None main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (145, 72) LMB
+returned sfinv:crafting moves 1 crafts 0 opens 1 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (115, 692) LMB
+click (407, 213) LMB
+book center held=True luantorio_inventory:crafting moves 1 crafts 0 opens 2 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons None main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (145, 72) LMB
+returned sfinv:crafting moves 1 crafts 0 opens 2 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+reopened sfinv:crafting moves 1 crafts 0 opens 2 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (397, 213) LMB
+book left held=False luantorio_inventory:crafting moves 1 crafts 0 opens 3 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons None main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (145, 72) LMB
+returned sfinv:crafting moves 1 crafts 0 opens 3 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (115, 692) LMB
+click (397, 213) LMB
+book left held=True luantorio_inventory:crafting moves 1 crafts 0 opens 4 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons None main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (145, 72) LMB
+returned sfinv:crafting moves 1 crafts 0 opens 4 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+reopened sfinv:crafting moves 1 crafts 0 opens 4 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (407, 224) LMB
+book bottom held=False luantorio_inventory:crafting moves 1 crafts 0 opens 5 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons None main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (145, 72) LMB
+returned sfinv:crafting moves 1 crafts 0 opens 5 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (115, 692) LMB
+click (407, 224) LMB
+book bottom held=True luantorio_inventory:crafting moves 1 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons None main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (145, 72) LMB
+returned sfinv:crafting moves 1 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+reopened sfinv:crafting moves 1 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (389, 232) LMB
+empty stack sfinv:crafting moves 1 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (115, 692) LMB
+click (389, 232) LMB
+placed stack sfinv:crafting moves 2 crafts 0 opens 6 grid {'1': 'default:coal_lump', '4': 'default:stick 5'} raw default:torch 4 preview default:torch 4 icons None main {'2': 'default:gold_ingot 2'}
+click (389, 232) LMB
+click (115, 692) LMB
+removed stack sfinv:crafting moves 3 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (394, 213) LMB
+empty left sfinv:crafting moves 3 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (115, 692) LMB
+click (394, 213) LMB
+placed left sfinv:crafting moves 4 crafts 0 opens 6 grid {'1': 'default:coal_lump', '4': 'default:stick 5'} raw default:torch 4 preview default:torch 4 icons None main {'2': 'default:gold_ingot 2'}
+click (389, 232) LMB
+click (115, 692) LMB
+removed left sfinv:crafting moves 5 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (407, 227) LMB
+empty below sfinv:crafting moves 5 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (115, 692) LMB
+click (407, 227) LMB
+placed below sfinv:crafting moves 6 crafts 0 opens 6 grid {'1': 'default:coal_lump', '4': 'default:stick 5'} raw default:torch 4 preview default:torch 4 icons None main {'2': 'default:gold_ingot 2'}
+click (389, 232) LMB
+click (115, 692) LMB
+removed below sfinv:crafting moves 7 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (389, 232) LMB
+empty single sfinv:crafting moves 7 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (115, 692) LMB
+click (389, 232) RMB
+click (115, 692) LMB
+placed single sfinv:crafting moves 8 crafts 0 opens 6 grid {'1': 'default:coal_lump', '4': 'default:stick'} raw default:torch 4 preview default:torch 4 icons None main {'1': 'default:stick 4', '2': 'default:gold_ingot 2'}
+click (389, 232) LMB
+click (115, 692) LMB
+removed single sfinv:crafting moves 9 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (666, 232) LMB
+final unavailable sfinv:crafting moves 9 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+PASS boundaries large 6 opens 8 native moves
+click (194, 692) LMB
+click (389, 232) LMB
+incompatible sfinv:crafting moves 10 crafts 0 opens 6 grid {'1': 'default:coal_lump', '4': 'default:gold_ingot 2'} raw  preview  icons None main {'1': 'default:stick 5'}
+click (389, 232) LMB
+click (194, 692) LMB
+click (115, 692) LMB
+click (389, 232) LMB
+click (194, 692) LMB
+click (468, 154) LMB
+extra sfinv:crafting moves 13 crafts 0 opens 6 grid {'1': 'default:coal_lump', '2': 'default:gold_ingot 2', '4': 'default:stick 5'} raw  preview  icons None main False
+click (468, 154) LMB
+click (194, 692) LMB
+corrected sfinv:crafting moves 14 crafts 0 opens 6 grid {'1': 'default:coal_lump', '4': 'default:stick 5'} raw default:torch 4 preview default:torch 4 icons None main {'2': 'default:gold_ingot 2'}
+click (389, 232) LMB
+click (115, 692) LMB
+click (984, 188) LMB
+click (820, 185) LMB
+click (828, 282) LMB
+unknown sfinv:crafting moves 15 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (893, 282) LMB
+casing luantorio_inventory:crafting moves 15 crafts 0 opens 7 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons None main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (145, 72) LMB
+click (762, 282) LMB
+baked luantorio_inventory:crafting moves 15 crafts 0 opens 8 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons None main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (145, 72) LMB
+full sfinv:crafting moves 15 crafts 0 opens 8 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stone 99', '10': 'default:stone 99', '11': 'default:stone 99', '12': 'default:stone 99', '13': 'default:stone 99', '14': 'default:stone 99', '15': 'default:stone 99', '16': 'default:stone 99', '17': 'default:stone 99', '18': 'default:stone 99', '19': 'default:stone 99', '2': 'default:stone 99', '20': 'default:stone 99', '21': 'default:stone 99', '22': 'default:stone 99', '23': 'default:stone 99', '24': 'default:stone 99', '25': 'default:stone 99', '26': 'default:stone 99', '27': 'default:stone 99', '28': 'default:stone 99', '29': 'default:stone 99', '3': 'default:stone 99', '30': 'default:stone 99', '31': 'default:stone 99', '32': 'default:stone 99', '4': 'default:stone 99', '5': 'default:stone 99', '6': 'default:stone 99', '7': 'default:stone 99', '8': 'default:stone 99', '9': 'default:stone 99'}
+click (959, 282) LMB
+blocked replacement luantorio_inventory:crafting moves 15 crafts 0 opens 9 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons None main {'1': 'default:stone 99', '10': 'default:stone 99', '11': 'default:stone 99', '12': 'default:stone 99', '13': 'default:stone 99', '14': 'default:stone 99', '15': 'default:stone 99', '16': 'default:stone 99', '17': 'default:stone 99', '18': 'default:stone 99', '19': 'default:stone 99', '2': 'default:stone 99', '20': 'default:stone 99', '21': 'default:stone 99', '22': 'default:stone 99', '23': 'default:stone 99', '24': 'default:stone 99', '25': 'default:stone 99', '26': 'default:stone 99', '27': 'default:stone 99', '28': 'default:stone 99', '29': 'default:stone 99', '3': 'default:stone 99', '30': 'default:stone 99', '31': 'default:stone 99', '32': 'default:stone 99', '4': 'default:stone 99', '5': 'default:stone 99', '6': 'default:stone 99', '7': 'default:stone 99', '8': 'default:stone 99', '9': 'default:stone 99'}
+click (145, 72) LMB
+blocked return sfinv:crafting moves 15 crafts 0 opens 9 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stone 99', '10': 'default:stone 99', '11': 'default:stone 99', '12': 'default:stone 99', '13': 'default:stone 99', '14': 'default:stone 99', '15': 'default:stone 99', '16': 'default:stone 99', '17': 'default:stone 99', '18': 'default:stone 99', '19': 'default:stone 99', '2': 'default:stone 99', '20': 'default:stone 99', '21': 'default:stone 99', '22': 'default:stone 99', '23': 'default:stone 99', '24': 'default:stone 99', '25': 'default:stone 99', '26': 'default:stone 99', '27': 'default:stone 99', '28': 'default:stone 99', '29': 'default:stone 99', '3': 'default:stone 99', '30': 'default:stone 99', '31': 'default:stone 99', '32': 'default:stone 99', '4': 'default:stone 99', '5': 'default:stone 99', '6': 'default:stone 99', '7': 'default:stone 99', '8': 'default:stone 99', '9': 'default:stone 99'}
+click (959, 282) LMB
+alternative 0 sfinv:crafting moves 18 crafts 0 opens 9 grid {'1': 'default:gold_ingot', '2': 'default:stick'} raw inv09_probe:gear 2 preview inv09_probe:gear 2 icons None main {'1': 'default:stick 4', '2': 'default:gold_ingot', '3': 'default:coal_lump'}
+click (441, 378) LMB
+alternative 1 sfinv:crafting moves 19 crafts 0 opens 9 grid {'1': 'default:gold_ingot'} raw inv09_probe:gear 2 preview inv09_probe:gear 2 icons None main {'1': 'default:stick 5', '2': 'default:gold_ingot', '3': 'default:coal_lump'}
+click (383, 378) LMB
+alternative 0 sfinv:crafting moves 20 crafts 0 opens 9 grid {'1': 'default:gold_ingot', '2': 'default:stick'} raw inv09_probe:gear 2 preview inv09_probe:gear 2 icons None main {'1': 'default:stick 4', '2': 'default:gold_ingot', '3': 'default:coal_lump'}
+click (441, 378) LMB
+alternative 1 sfinv:crafting moves 21 crafts 0 opens 9 grid {'1': 'default:gold_ingot'} raw inv09_probe:gear 2 preview inv09_probe:gear 2 icons None main {'1': 'default:stick 5', '2': 'default:gold_ingot', '3': 'default:coal_lump'}
+click (441, 378) LMB
+machine alternative luantorio_inventory:crafting moves 21 crafts 0 opens 10 grid {'1': 'default:gold_ingot'} raw inv09_probe:gear 2 preview inv09_probe:gear 2 icons None main {'1': 'default:stick 5', '2': 'default:gold_ingot', '3': 'default:coal_lump'}
+click (145, 72) LMB
+click (383, 378) LMB
+alternative 0 sfinv:crafting moves 22 crafts 0 opens 10 grid {'1': 'default:gold_ingot', '2': 'default:stick'} raw inv09_probe:gear 2 preview inv09_probe:gear 2 icons None main {'1': 'default:stick 4', '2': 'default:gold_ingot', '3': 'default:coal_lump'}
+click (468, 154) LMB
+click (351, 692) LMB
+click (666, 232) LMB
+same output different recipe sfinv:crafting moves 23 crafts 0 opens 10 grid {'1': 'default:gold_ingot'} raw inv09_probe:gear 2 preview  icons [2] main {'1': 'default:stick 4', '2': 'default:gold_ingot', '3': 'default:coal_lump', '4': 'default:stick'}
+click (351, 692) LMB
+click (468, 154) LMB
+restored alternative sfinv:crafting moves 24 crafts 0 opens 10 grid {'1': 'default:gold_ingot', '2': 'default:stick'} raw inv09_probe:gear 2 preview inv09_probe:gear 2 icons None main {'1': 'default:stick 4', '2': 'default:gold_ingot', '3': 'default:coal_lump'}
+click (666, 232) LMB
+native craftresult {'1': 'inv09_probe:gear 2'} crafts 1
+click (194, 456) LMB
+guided collection sfinv:crafting moves 27 crafts 1 opens 10 grid {'1': 'default:gold_ingot', '2': 'default:stick'} raw inv09_probe:gear 2 preview inv09_probe:gear 2 icons None main {'1': 'default:stick 3', '10': 'inv09_probe:gear 2', '3': 'default:coal_lump'}
+click (635, 378) LMB
+clear sfinv:crafting moves 29 crafts 1 opens 10 grid False raw  preview  icons None main {'1': 'default:stick 4', '10': 'inv09_probe:gear 2', '2': 'default:gold_ingot', '3': 'default:coal_lump'}
+click (194, 692) LMB
+click (389, 154) LMB
+free recipe sfinv:crafting moves 30 crafts 1 opens 10 grid {'1': 'default:gold_ingot'} raw inv09_probe:gear 2 preview inv09_probe:gear 2 icons None main {'1': 'default:stick 4', '10': 'inv09_probe:gear 2', '3': 'default:coal_lump'}
+click (666, 232) LMB
+native craftresult {'1': 'inv09_probe:gear 2'} crafts 2
+click (115, 456) LMB
+free collection sfinv:crafting moves 31 crafts 2 opens 10 grid False raw  preview  icons None main {'1': 'default:stick 4', '10': 'inv09_probe:gear 2', '3': 'default:coal_lump', '9': 'inv09_probe:gear 2'}
+PASS conflicts, routes, exact alternatives, same-output guard and free crafting
+click (984, 188) LMB
+click (820, 185) LMB
+click (1090, 347) LMB
+available wood sfinv:crafting moves 32 crafts 2 opens 10 grid {'1': 'default:tree'} raw default:wood 4 preview default:wood 4 icons None main {'2': 'inv09_probe:blank', '3': 'default:stick'}
+click (383, 378) LMB
+explicit unavailable alternative sfinv:crafting moves 33 crafts 2 opens 10 grid False raw  preview  icons [1] main {'1': 'default:tree', '2': 'inv09_probe:blank', '3': 'default:stick'}
+click (1090, 347) LMB
+reselect available wood sfinv:crafting moves 34 crafts 2 opens 10 grid {'1': 'default:tree'} raw default:wood 4 preview default:wood 4 icons None main {'2': 'inv09_probe:blank', '3': 'default:stick'}
+click (309, 72) LMB
+click (1090, 347) LMB
+read-only preference luantorio_inventory:crafting moves 34 crafts 2 opens 11 grid {'1': 'default:tree'} raw default:wood 4 preview default:wood 4 icons None main {'2': 'inv09_probe:blank', '3': 'default:stick'}
+click (145, 72) LMB
+click (984, 188) LMB
+click (820, 185) LMB
+click (1024, 282) LMB
+best partial sfinv:crafting moves 37 crafts 2 opens 11 grid {'1': 'inv09_probe:blank', '2': 'default:stick'} raw  preview  icons [3] main {'1': 'default:tree'}
+PASS ready recipe, exact override, read-only grid supplies and best partial with repeated group
+PASS large
+click (923, 223) LMB
+click (785, 221) LMB
+click (737, 302) LMB
+partial sfinv:crafting moves 1 crafts 0 opens 0 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+wide unit 52.94 book bounds (429, 235, 448, 254)
+click (656, 260) LMB
+unavailable sfinv:crafting moves 1 crafts 0 opens 0 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (438, 244) LMB
+book center held=False luantorio_inventory:crafting moves 1 crafts 0 opens 1 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons None main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (218, 125) LMB
+returned sfinv:crafting moves 1 crafts 0 opens 1 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (192, 647) LMB
+click (438, 244) LMB
+book center held=True luantorio_inventory:crafting moves 1 crafts 0 opens 2 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons None main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (218, 125) LMB
+returned sfinv:crafting moves 1 crafts 0 opens 2 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+reopened sfinv:crafting moves 1 crafts 0 opens 2 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (430, 244) LMB
+book left held=False luantorio_inventory:crafting moves 1 crafts 0 opens 3 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons None main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (218, 125) LMB
+returned sfinv:crafting moves 1 crafts 0 opens 3 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (192, 647) LMB
+click (430, 244) LMB
+book left held=True luantorio_inventory:crafting moves 1 crafts 0 opens 4 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons None main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (218, 125) LMB
+returned sfinv:crafting moves 1 crafts 0 opens 4 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+reopened sfinv:crafting moves 1 crafts 0 opens 4 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (438, 253) LMB
+book bottom held=False luantorio_inventory:crafting moves 1 crafts 0 opens 5 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons None main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (218, 125) LMB
+returned sfinv:crafting moves 1 crafts 0 opens 5 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (192, 647) LMB
+click (438, 253) LMB
+book bottom held=True luantorio_inventory:crafting moves 1 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons None main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (218, 125) LMB
+returned sfinv:crafting moves 1 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+reopened sfinv:crafting moves 1 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (423, 260) LMB
+empty stack sfinv:crafting moves 1 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (192, 647) LMB
+click (423, 260) LMB
+placed stack sfinv:crafting moves 2 crafts 0 opens 6 grid {'1': 'default:coal_lump', '4': 'default:stick 5'} raw default:torch 4 preview default:torch 4 icons None main {'2': 'default:gold_ingot 2'}
+click (423, 260) LMB
+click (192, 647) LMB
+removed stack sfinv:crafting moves 3 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (427, 244) LMB
+empty left sfinv:crafting moves 3 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (192, 647) LMB
+click (427, 244) LMB
+placed left sfinv:crafting moves 4 crafts 0 opens 6 grid {'1': 'default:coal_lump', '4': 'default:stick 5'} raw default:torch 4 preview default:torch 4 icons None main {'2': 'default:gold_ingot 2'}
+click (423, 260) LMB
+click (192, 647) LMB
+removed left sfinv:crafting moves 5 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (438, 256) LMB
+empty below sfinv:crafting moves 5 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (192, 647) LMB
+click (438, 256) LMB
+placed below sfinv:crafting moves 6 crafts 0 opens 6 grid {'1': 'default:coal_lump', '4': 'default:stick 5'} raw default:torch 4 preview default:torch 4 icons None main {'2': 'default:gold_ingot 2'}
+click (423, 260) LMB
+click (192, 647) LMB
+removed below sfinv:crafting moves 7 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (423, 260) LMB
+empty single sfinv:crafting moves 7 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (192, 647) LMB
+click (423, 260) RMB
+click (192, 647) LMB
+placed single sfinv:crafting moves 8 crafts 0 opens 6 grid {'1': 'default:coal_lump', '4': 'default:stick'} raw default:torch 4 preview default:torch 4 icons None main {'1': 'default:stick 4', '2': 'default:gold_ingot 2'}
+click (423, 260) LMB
+click (192, 647) LMB
+removed single sfinv:crafting moves 9 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (656, 260) LMB
+final unavailable sfinv:crafting moves 9 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+PASS boundaries wide 6 opens 8 native moves
+PASS wide
+click (737, 154) LMB
+click (614, 152) LMB
+click (571, 224) LMB
+partial sfinv:crafting moves 1 crafts 0 opens 0 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+small125 unit 46.94 book bounds (298, 165, 314, 181)
+click (499, 187) LMB
+unavailable sfinv:crafting moves 1 crafts 0 opens 0 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (306, 173) LMB
+book center held=False luantorio_inventory:crafting moves 1 crafts 0 opens 1 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons None main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (111, 68) LMB
+returned sfinv:crafting moves 1 crafts 0 opens 1 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (89, 530) LMB
+click (306, 173) LMB
+book center held=True luantorio_inventory:crafting moves 1 crafts 0 opens 2 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons None main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (111, 68) LMB
+returned sfinv:crafting moves 1 crafts 0 opens 2 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+reopened sfinv:crafting moves 1 crafts 0 opens 2 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (299, 173) LMB
+book left held=False luantorio_inventory:crafting moves 1 crafts 0 opens 3 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons None main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (111, 68) LMB
+returned sfinv:crafting moves 1 crafts 0 opens 3 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (89, 530) LMB
+click (299, 173) LMB
+book left held=True luantorio_inventory:crafting moves 1 crafts 0 opens 4 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons None main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (111, 68) LMB
+returned sfinv:crafting moves 1 crafts 0 opens 4 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+reopened sfinv:crafting moves 1 crafts 0 opens 4 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (306, 180) LMB
+book bottom held=False luantorio_inventory:crafting moves 1 crafts 0 opens 5 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons None main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (111, 68) LMB
+returned sfinv:crafting moves 1 crafts 0 opens 5 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (89, 530) LMB
+click (306, 180) LMB
+book bottom held=True luantorio_inventory:crafting moves 1 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons None main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (111, 68) LMB
+returned sfinv:crafting moves 1 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+reopened sfinv:crafting moves 1 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (293, 187) LMB
+empty stack sfinv:crafting moves 1 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (89, 530) LMB
+click (293, 187) LMB
+placed stack sfinv:crafting moves 2 crafts 0 opens 6 grid {'1': 'default:coal_lump', '4': 'default:stick 5'} raw default:torch 4 preview default:torch 4 icons None main {'2': 'default:gold_ingot 2'}
+click (293, 187) LMB
+click (89, 530) LMB
+removed stack sfinv:crafting moves 3 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (296, 173) LMB
+empty left sfinv:crafting moves 3 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (89, 530) LMB
+click (296, 173) LMB
+placed left sfinv:crafting moves 4 crafts 0 opens 6 grid {'1': 'default:coal_lump', '4': 'default:stick 5'} raw default:torch 4 preview default:torch 4 icons None main {'2': 'default:gold_ingot 2'}
+click (293, 187) LMB
+click (89, 530) LMB
+removed left sfinv:crafting moves 5 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (306, 183) LMB
+empty below sfinv:crafting moves 5 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (89, 530) LMB
+click (306, 183) LMB
+placed below sfinv:crafting moves 6 crafts 0 opens 6 grid {'1': 'default:coal_lump', '4': 'default:stick 5'} raw default:torch 4 preview default:torch 4 icons None main {'2': 'default:gold_ingot 2'}
+click (293, 187) LMB
+click (89, 530) LMB
+removed below sfinv:crafting moves 7 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (293, 187) LMB
+empty single sfinv:crafting moves 7 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (89, 530) LMB
+click (293, 187) RMB
+click (89, 530) LMB
+placed single sfinv:crafting moves 8 crafts 0 opens 6 grid {'1': 'default:coal_lump', '4': 'default:stick'} raw default:torch 4 preview default:torch 4 icons None main {'1': 'default:stick 4', '2': 'default:gold_ingot 2'}
+click (293, 187) LMB
+click (89, 530) LMB
+removed single sfinv:crafting moves 9 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (499, 187) LMB
+final unavailable sfinv:crafting moves 9 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+PASS boundaries small125 6 opens 8 native moves
+PASS small125
+click (737, 154) LMB
+click (614, 152) LMB
+click (571, 224) LMB
+partial sfinv:crafting moves 1 crafts 0 opens 0 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+small unit 46.94 book bounds (298, 165, 314, 181)
+click (499, 187) LMB
+unavailable sfinv:crafting moves 1 crafts 0 opens 0 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (306, 173) LMB
+book center held=False luantorio_inventory:crafting moves 1 crafts 0 opens 1 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons None main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (111, 68) LMB
+returned sfinv:crafting moves 1 crafts 0 opens 1 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (89, 530) LMB
+click (306, 173) LMB
+book center held=True luantorio_inventory:crafting moves 1 crafts 0 opens 2 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons None main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (111, 68) LMB
+returned sfinv:crafting moves 1 crafts 0 opens 2 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+reopened sfinv:crafting moves 1 crafts 0 opens 2 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (299, 173) LMB
+book left held=False luantorio_inventory:crafting moves 1 crafts 0 opens 3 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons None main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (111, 68) LMB
+returned sfinv:crafting moves 1 crafts 0 opens 3 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (89, 530) LMB
+click (299, 173) LMB
+book left held=True luantorio_inventory:crafting moves 1 crafts 0 opens 4 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons None main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (111, 68) LMB
+returned sfinv:crafting moves 1 crafts 0 opens 4 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+reopened sfinv:crafting moves 1 crafts 0 opens 4 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (306, 180) LMB
+book bottom held=False luantorio_inventory:crafting moves 1 crafts 0 opens 5 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons None main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (111, 68) LMB
+returned sfinv:crafting moves 1 crafts 0 opens 5 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (89, 530) LMB
+click (306, 180) LMB
+book bottom held=True luantorio_inventory:crafting moves 1 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons None main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (111, 68) LMB
+returned sfinv:crafting moves 1 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+reopened sfinv:crafting moves 1 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (293, 187) LMB
+empty stack sfinv:crafting moves 1 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (89, 530) LMB
+click (293, 187) LMB
+placed stack sfinv:crafting moves 2 crafts 0 opens 6 grid {'1': 'default:coal_lump', '4': 'default:stick 5'} raw default:torch 4 preview default:torch 4 icons None main {'2': 'default:gold_ingot 2'}
+click (293, 187) LMB
+click (89, 530) LMB
+removed stack sfinv:crafting moves 3 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (296, 173) LMB
+empty left sfinv:crafting moves 3 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (89, 530) LMB
+click (296, 173) LMB
+placed left sfinv:crafting moves 4 crafts 0 opens 6 grid {'1': 'default:coal_lump', '4': 'default:stick 5'} raw default:torch 4 preview default:torch 4 icons None main {'2': 'default:gold_ingot 2'}
+click (293, 187) LMB
+click (89, 530) LMB
+removed left sfinv:crafting moves 5 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (306, 183) LMB
+empty below sfinv:crafting moves 5 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (89, 530) LMB
+click (306, 183) LMB
+placed below sfinv:crafting moves 6 crafts 0 opens 6 grid {'1': 'default:coal_lump', '4': 'default:stick 5'} raw default:torch 4 preview default:torch 4 icons None main {'2': 'default:gold_ingot 2'}
+click (293, 187) LMB
+click (89, 530) LMB
+removed below sfinv:crafting moves 7 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (293, 187) LMB
+empty single sfinv:crafting moves 7 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (89, 530) LMB
+click (293, 187) RMB
+click (89, 530) LMB
+placed single sfinv:crafting moves 8 crafts 0 opens 6 grid {'1': 'default:coal_lump', '4': 'default:stick'} raw default:torch 4 preview default:torch 4 icons None main {'1': 'default:stick 4', '2': 'default:gold_ingot 2'}
+click (293, 187) LMB
+click (89, 530) LMB
+removed single sfinv:crafting moves 9 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+click (499, 187) LMB
+final unavailable sfinv:crafting moves 9 crafts 0 opens 6 grid {'1': 'default:coal_lump'} raw dye:black 4 preview  icons [4] main {'1': 'default:stick 5', '2': 'default:gold_ingot 2'}
+PASS boundaries small 6 opens 8 native moves
+PASS small
+COMPLETE

@@ -1,0 +1,30 @@
+World base
+2026-12-28 08:54:53: ACTION[Server]: [luantorio_inventory] Indexed 770 recipes
+2026-12-28 08:54:54: ACTION[Server]: INV07 ready Planner
+2026-12-28 08:54:55: ACTION[Server]: INV07 PASS 501 live manual layouts and per-cell shortages with empty supplies
+2026-12-28 08:54:55: ACTION[Server]: INV07 PASS Factory Wrench 2 crafts, slots 2/4/5/8 each 2, surplus 2 rods and 1 gear, detached snapshots
+2026-12-28 08:54:55: ACTION[Server]: INV07 PASS Wrench zero, exactly one, repeated-slot redistribution and stack limit 99
+2026-12-28 08:54:55: ACTION[Server]: INV07 PASS partial select/refill, all-or-nothing place/Max and stale refill
+2026-12-28 08:54:55: ACTION[Server]: INV07 PASS width-two shaped slots, unordered noncanonical cells, broad + conjunctive groups and exact ingredient
+2026-12-28 08:54:55: ACTION[Server]: INV07 PASS 343 supply combinations for each shape match independent maximum and missing quantities
+2026-12-28 08:54:55: ACTION[Server]: INV07 PASS conflicts, invalid IDs, partial Clear, simultaneous shortage and blocked return, reuse and full replacement
+2026-12-28 08:54:55: ACTION[Server]: INV07 PASS wear and metadata preserved, exact merges only, nonstacking tools stay limited to one
+2026-12-28 08:54:55: ACTION[Server]: INV07 PASS full main, group substitution, reduced Max for surplus return and blocked surplus
+2026-12-28 08:54:55: ACTION[Server]: INV07 PASS armor, virtual and offhand excluded, wrapped room_for_item reports false
+2026-12-28 08:54:55: ACTION[Server]: INV07 PASS 1910 plans, no live inventory or selection changes
+2026-12-28 08:54:55: ACTION[Server]: INV07 sample {"crafts":2,"offhand":false,"user":"Planner"}
+World offhand
+2026-12-28 08:54:56: ACTION[Server]: [luantorio_inventory] Indexed 771 recipes
+2026-12-28 08:54:57: ACTION[Server]: INV07 ready Planner
+2026-12-28 08:54:58: ACTION[Server]: INV07 PASS 502 live manual layouts and per-cell shortages with empty supplies
+2026-12-28 08:54:58: ACTION[Server]: INV07 PASS Factory Wrench 2 crafts, slots 2/4/5/8 each 2, surplus 2 rods and 1 gear, detached snapshots
+2026-12-28 08:54:58: ACTION[Server]: INV07 PASS Wrench zero, exactly one, repeated-slot redistribution and stack limit 99
+2026-12-28 08:54:58: ACTION[Server]: INV07 PASS partial select/refill, all-or-nothing place/Max and stale refill
+2026-12-28 08:54:58: ACTION[Server]: INV07 PASS width-two shaped slots, unordered noncanonical cells, broad + conjunctive groups and exact ingredient
+2026-12-28 08:54:58: ACTION[Server]: INV07 PASS 343 supply combinations for each shape match independent maximum and missing quantities
+2026-12-28 08:54:58: ACTION[Server]: INV07 PASS conflicts, invalid IDs, partial Clear, simultaneous shortage and blocked return, reuse and full replacement
+2026-12-28 08:54:58: ACTION[Server]: INV07 PASS wear and metadata preserved, exact merges only, nonstacking tools stay limited to one
+2026-12-28 08:54:58: ACTION[Server]: INV07 PASS full main, group substitution, reduced Max for surplus return and blocked surplus
+2026-12-28 08:54:58: ACTION[Server]: INV07 PASS armor, virtual and offhand excluded, wrapped room_for_item reports true
+2026-12-28 08:54:58: ACTION[Server]: INV07 PASS 1911 plans, no live inventory or selection changes
+2026-12-28 08:54:58: ACTION[Server]: INV07 sample {"crafts":2,"offhand":true,"user":"Planner"}

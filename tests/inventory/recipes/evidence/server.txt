@@ -1,0 +1,36 @@
+Cold start 1
+2026-12-27 20:15:25: ACTION[Main]: [Luantorio] Crusher index: 1052 items examined, 4 group definitions, 97 resolved recipes, 1594 us
+2026-12-27 20:15:25: ACTION[Main]: [Luantorio] Sawing index: 1052 items examined, 2 group definitions, 10 resolved recipes, 3678 us
+2026-12-27 20:15:25: ACTION[Server]: [luantorio_inventory] Indexed 776 recipes
+2026-12-27 20:15:27: ACTION[Server]: INV05 PASS three alternatives, sparse slots, late shapeless, group intersection, alias, replacement, empty paths, copies
+2026-12-27 20:15:27: ACTION[Server]: INV05 PASS furnace API 4 s from 4.5 s registration, Electric Smelter fallback 160 FE, output count 3
+2026-12-27 20:15:27: ACTION[Server]: INV05 PASS live sawmill outputs, Warfare casing, fluid-only fermentation, container directions and work signatures
+2026-12-27 20:15:27: ACTION[Server]: INV05 PASS 776 records and both directions, counts match sources {"alloying":19,"assembling":14,"coking":1,"constructing":36,"cooking":28,"crushing":97,"draining":4,"fermenting":3,"filling":3,"forging":9,"manual":502,"refractory":6,"sawing":10,"sieving":11,"smelting":33}
+2026-12-27 20:15:27: ACTION[Server]: INV05 digest 66fed89951e8e226c841b032dc5ef0a66e4ac1cf05103fbe726465657ebfb9f7
+2026-12-27 20:15:27: ACTION[Server]: INV05 ready Recipes
+2026-12-27 20:15:28: ACTION[Server]: INV05 sample {"page":1,"total":776,"user":"Recipes","view":"sfinv:crafting"}
+2026-12-27 20:15:28: ACTION[Server]: INV05 sample {"page":2,"total":776,"user":"Recipes","view":"sfinv:crafting"}
+2026-12-27 20:15:29: ACTION[Server]: INV05 sample {"page":2,"total":776,"user":"Recipes","view":"luantorio_inventory:crafting"}
+2026-12-27 20:15:29: ACTION[Server]: INV05 sample {"page":3,"total":776,"user":"Recipes","view":"luantorio_inventory:crafting"}
+2026-12-27 20:15:30: ACTION[Server]: INV05 sample {"page":3,"total":776,"user":"Recipes","view":"luantorio_inventory:crafting"}
+2026-12-27 20:15:31: ACTION[Server]: INV05 ready Recipes
+2026-12-27 20:15:32: ACTION[Server]: INV05 sample {"page":1,"total":776,"user":"Recipes","view":"sfinv:crafting"}
+2026-12-27 20:15:33: ACTION[Server]: INV05 sample {"page":2,"total":776,"user":"Recipes","view":"sfinv:crafting"}
+2026-12-27 20:15:33: ACTION[Server]: INV05 sample {"page":2,"total":776,"user":"Recipes","view":"luantorio_inventory:crafting"}
+2026-12-27 20:15:34: ACTION[Server]: INV05 sample {"page":3,"total":776,"user":"Recipes","view":"luantorio_inventory:crafting"}
+2026-12-27 20:15:34: ACTION[Server]: INV05 sample {"page":3,"total":776,"user":"Recipes","view":"luantorio_inventory:crafting"}
+Cold start 2
+2026-12-27 20:15:36: ACTION[Main]: [Luantorio] Crusher index: 1052 items examined, 4 group definitions, 97 resolved recipes, 1834 us
+2026-12-27 20:15:36: ACTION[Main]: [Luantorio] Sawing index: 1052 items examined, 2 group definitions, 10 resolved recipes, 4108 us
+2026-12-27 20:15:36: ACTION[Server]: [luantorio_inventory] Indexed 776 recipes
+2026-12-27 20:15:36: ACTION[Server]: INV05 PASS three alternatives, sparse slots, late shapeless, group intersection, alias, replacement, empty paths, copies
+2026-12-27 20:15:36: ACTION[Server]: INV05 PASS furnace API 4 s from 4.5 s registration, Electric Smelter fallback 160 FE, output count 3
+2026-12-27 20:15:36: ACTION[Server]: INV05 PASS live sawmill outputs, Warfare casing, fluid-only fermentation, container directions and work signatures
+2026-12-27 20:15:36: ACTION[Server]: INV05 PASS 776 records and both directions, counts match sources {"alloying":19,"assembling":14,"coking":1,"constructing":36,"cooking":28,"crushing":97,"draining":4,"fermenting":3,"filling":3,"forging":9,"manual":502,"refractory":6,"sawing":10,"sieving":11,"smelting":33}
+2026-12-27 20:15:36: ACTION[Server]: INV05 digest 66fed89951e8e226c841b032dc5ef0a66e4ac1cf05103fbe726465657ebfb9f7
+2026-12-27 20:15:36: ACTION[Server]: INV05 ready Recipes
+2026-12-27 20:15:38: ACTION[Server]: INV05 sample {"page":1,"total":776,"user":"Recipes","view":"sfinv:crafting"}
+2026-12-27 20:15:38: ACTION[Server]: INV05 sample {"page":2,"total":776,"user":"Recipes","view":"sfinv:crafting"}
+2026-12-27 20:15:38: ACTION[Server]: INV05 sample {"page":2,"total":776,"user":"Recipes","view":"luantorio_inventory:crafting"}
+2026-12-27 20:15:39: ACTION[Server]: INV05 sample {"page":3,"total":776,"user":"Recipes","view":"luantorio_inventory:crafting"}
+2026-12-27 20:15:40: ACTION[Server]: INV05 sample {"page":3,"total":776,"user":"Recipes","view":"luantorio_inventory:crafting"}

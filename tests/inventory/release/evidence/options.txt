@@ -1,0 +1,94 @@
+en default {'category': 1, 'count': 616, 'drop': False, 'gamma': 0, 'language': 'en', 'marker': 'luantorio_inventory_view_2', 'menu': False, 'mode': 'all', 'names': ['blue', 'red', 'alpha', 'beta', 'delta', 'echo', 'fox', 'gamma', 'hotel'], 'page': 1, 'pages': 15, 'preview': '', 'query': '', 'rev': False, 'sort': 'name', 'tab': 'sfinv:crafting', 'torches': 0, 'user': 'Options'}
+click (1462, 314) LMB
+en opened {'category': 1, 'count': 616, 'drop': False, 'gamma': 0, 'language': 'en', 'marker': 'luantorio_inventory_view_8', 'menu': True, 'mode': 'all', 'names': ['blue', 'red', 'alpha', 'beta', 'delta', 'echo', 'fox', 'gamma', 'hotel'], 'page': 1, 'pages': 15, 'preview': '', 'query': '', 'rev': False, 'sort': 'name', 'tab': 'sfinv:crafting', 'torches': 0, 'user': 'Options'}
+click (1236, 541) LMB
+en available first {'category': 1, 'count': 616, 'drop': False, 'gamma': 0, 'language': 'en', 'marker': 'luantorio_inventory_view_9', 'menu': True, 'mode': 'first', 'names': ['alpha', 'beta', 'gamma', 'blue', 'red', 'delta', 'echo', 'fox', 'hotel'], 'page': 1, 'pages': 15, 'preview': '', 'query': '', 'rev': False, 'sort': 'name', 'tab': 'sfinv:crafting', 'torches': 0, 'user': 'Options'}
+click (1373, 653) LMB
+en open sort {'category': 1, 'count': 616, 'drop': True, 'gamma': 0, 'language': 'en', 'marker': 'luantorio_inventory_view_10', 'menu': True, 'mode': 'first', 'names': ['alpha', 'beta', 'gamma', 'blue', 'red', 'delta', 'echo', 'fox', 'hotel'], 'page': 1, 'pages': 15, 'preview': '', 'query': '', 'rev': False, 'sort': 'name', 'tab': 'sfinv:crafting', 'torches': 0, 'user': 'Options'}
+click (1373, 691) LMB
+en by mod {'category': 1, 'count': 616, 'drop': False, 'gamma': 0, 'language': 'en', 'marker': 'luantorio_inventory_view_11', 'menu': True, 'mode': 'first', 'names': ['alpha', 'beta', 'gamma', 'blue', 'red', 'delta', 'echo', 'fox', 'hotel'], 'page': 1, 'pages': 15, 'preview': '', 'query': '', 'rev': False, 'sort': 'mod', 'tab': 'sfinv:crafting', 'torches': 0, 'user': 'Options'}
+click (1223, 716) LMB
+en reverse {'category': 1, 'count': 616, 'drop': False, 'gamma': 0, 'language': 'en', 'marker': 'luantorio_inventory_view_12', 'menu': True, 'mode': 'first', 'names': ['gamma', 'beta', 'alpha', 'hotel', 'fox', 'echo', 'delta', 'red', 'blue'], 'page': 1, 'pages': 15, 'preview': '', 'query': '', 'rev': True, 'sort': 'mod', 'tab': 'sfinv:crafting', 'torches': 0, 'user': 'Options'}
+click (1373, 653) LMB
+click (1373, 736) LMB
+en category {'category': 1, 'count': 616, 'drop': False, 'gamma': 0, 'language': 'en', 'marker': 'luantorio_inventory_view_14', 'menu': True, 'mode': 'first', 'names': ['gamma', 'beta', 'alpha', 'hotel', 'fox', 'echo', 'delta', 'red', 'blue'], 'page': 1, 'pages': 15, 'preview': '', 'query': '', 'rev': True, 'sort': 'category', 'tab': 'sfinv:crafting', 'torches': 0, 'user': 'Options'}
+click (1197, 797) LMB
+en reset {'category': 1, 'count': 616, 'drop': False, 'gamma': 0, 'language': 'en', 'marker': 'luantorio_inventory_view_15', 'menu': True, 'mode': 'all', 'names': ['blue', 'red', 'alpha', 'beta', 'delta', 'echo', 'fox', 'gamma', 'hotel'], 'page': 1, 'pages': 15, 'preview': '', 'query': '', 'rev': False, 'sort': 'name', 'tab': 'sfinv:crafting', 'torches': 0, 'user': 'Options'}
+click (1236, 587) LMB
+en manual only {'category': 1, 'count': 17, 'drop': False, 'gamma': 0, 'language': 'en', 'marker': 'luantorio_inventory_view_16', 'menu': True, 'mode': 'only', 'names': ['alpha', 'beta', 'gamma'], 'page': 1, 'pages': 1, 'preview': '', 'query': '', 'rev': False, 'sort': 'name', 'tab': 'sfinv:crafting', 'torches': 0, 'user': 'Options'}
+click (1383, 797) LMB
+en closed {'category': 1, 'count': 17, 'drop': False, 'gamma': 0, 'language': 'en', 'marker': 'luantorio_inventory_view_17', 'menu': False, 'mode': 'only', 'names': ['alpha', 'beta', 'gamma'], 'page': 1, 'pages': 1, 'preview': '', 'query': '', 'rev': False, 'sort': 'name', 'tab': 'sfinv:crafting', 'torches': 0, 'user': 'Options'}
+click (1351, 314) LMB
+click (1184, 311) LMB
+en group matching {'category': 1, 'count': 3, 'drop': False, 'gamma': 0, 'language': 'en', 'marker': 'luantorio_inventory_view_19', 'menu': False, 'mode': 'only', 'names': ['alpha', 'beta', 'gamma'], 'page': 1, 'pages': 1, 'preview': '', 'query': 'sample', 'rev': False, 'sort': 'name', 'tab': 'sfinv:crafting', 'torches': 0, 'user': 'Options'}
+click (747, 196) LMB
+click (1258, 410) LMB
+en preferred alternative {'category': 1, 'count': 3, 'drop': False, 'gamma': 0, 'language': 'en', 'marker': 'luantorio_inventory_view_21', 'menu': False, 'mode': 'only', 'names': ['alpha', 'beta', 'gamma'], 'page': 1, 'pages': 1, 'preview': '', 'query': 'sample', 'rev': False, 'selected': 'inv16_probe:gamma', 'sort': 'name', 'tab': 'luantorio_inventory:crafting', 'torches': 0, 'user': 'Options'}
+click (1192, 198) LMB
+en empty category {'category': 2, 'count': 0, 'drop': False, 'gamma': 0, 'language': 'en', 'marker': 'luantorio_inventory_view_22', 'menu': False, 'mode': 'only', 'names': None, 'page': 1, 'pages': 1, 'preview': '', 'query': 'sample', 'rev': False, 'selected': 'inv16_probe:gamma', 'sort': 'name', 'tab': 'luantorio_inventory:crafting', 'torches': 0, 'user': 'Options'}
+click (1125, 198) LMB
+click (968, 196) LMB
+en direct change on Settings {'category': 1, 'count': 4, 'drop': False, 'gamma': 0, 'language': 'en', 'marker': 'luantorio_inventory_view_25', 'menu': False, 'mode': 'only', 'names': ['alpha', 'beta', 'fox', 'gamma'], 'page': 1, 'pages': 1, 'preview': '', 'query': 'sample', 'rev': False, 'selected': 'inv16_probe:gamma', 'sort': 'name', 'tab': 'luantorio_inventory:mods', 'torches': 0, 'user': 'Options'}
+click (747, 196) LMB
+click (1125, 410) LMB
+en book {'category': 1, 'count': 4, 'drop': False, 'gamma': 0, 'language': 'en', 'marker': 'luantorio_inventory_view_27', 'menu': False, 'mode': 'only', 'names': ['alpha', 'beta', 'fox', 'gamma'], 'page': 1, 'pages': 1, 'preview': '', 'query': 'sample', 'rev': False, 'selected': 'inv16_probe:alpha', 'sort': 'name', 'tab': 'luantorio_inventory:crafting', 'torches': 0, 'user': 'Options'}
+click (1351, 314) LMB
+en rich supplies {'category': 1, 'count': 129, 'drop': False, 'gamma': 0, 'language': 'en', 'marker': 'luantorio_inventory_view_29', 'menu': False, 'mode': 'only', 'names': ['alpha', 'beta', 'gamma'], 'page': 1, 'pages': 4, 'preview': '', 'query': '', 'rev': False, 'selected': 'inv16_probe:alpha', 'sort': 'name', 'tab': 'luantorio_inventory:crafting', 'torches': 60, 'user': 'Options'}
+click (1449, 882) LMB
+en second {'category': 1, 'count': 129, 'drop': False, 'gamma': 0, 'language': 'en', 'marker': 'luantorio_inventory_view_30', 'menu': False, 'mode': 'only', 'names': ['alpha', 'beta', 'gamma'], 'page': 2, 'pages': 4, 'preview': '', 'query': '', 'rev': False, 'selected': 'inv16_probe:alpha', 'sort': 'name', 'tab': 'luantorio_inventory:crafting', 'torches': 60, 'user': 'Options'}
+en clamped {'category': 1, 'count': 17, 'drop': False, 'gamma': 0, 'language': 'en', 'marker': 'luantorio_inventory_view_31', 'menu': False, 'mode': 'only', 'names': ['alpha', 'beta', 'gamma'], 'page': 1, 'pages': 1, 'preview': '', 'query': '', 'rev': False, 'selected': 'inv16_probe:alpha', 'sort': 'name', 'tab': 'luantorio_inventory:crafting', 'torches': 0, 'user': 'Options'}
+click (526, 196) LMB
+click (1351, 314) LMB
+click (1184, 311) LMB
+drag (467, 826) (1027, 439)
+en trash {'category': 1, 'count': 1, 'drop': False, 'gamma': 0, 'language': 'en', 'marker': 'luantorio_inventory_view_35', 'menu': False, 'mode': 'only', 'names': ['gamma'], 'page': 1, 'pages': 1, 'preview': '', 'query': 'sample', 'rev': False, 'selected': 'inv16_probe:alpha', 'sort': 'name', 'tab': 'sfinv:crafting', 'torches': 0, 'user': 'Options'}
+en empty after setup {'category': 1, 'count': 0, 'drop': False, 'gamma': 0, 'language': 'en', 'marker': 'luantorio_inventory_view_36', 'menu': False, 'mode': 'only', 'names': None, 'page': 1, 'pages': 1, 'preview': '', 'query': 'sample', 'rev': False, 'selected': 'inv16_probe:alpha', 'sort': 'name', 'tab': 'sfinv:crafting', 'torches': 0, 'user': 'Options'}
+click (1351, 314) LMB
+click (1184, 311) LMB
+en torch ready {'category': 1, 'count': 1, 'drop': False, 'gamma': 0, 'language': 'en', 'marker': 'luantorio_inventory_view_38', 'menu': False, 'mode': 'only', 'names': None, 'page': 1, 'pages': 1, 'preview': '', 'query': 'torch', 'rev': False, 'selected': 'inv16_probe:alpha', 'sort': 'name', 'tab': 'sfinv:crafting', 'torches': 0, 'user': 'Options'}
+click (1125, 410) LMB
+en grid counts {'category': 1, 'count': 1, 'drop': False, 'gamma': 0, 'language': 'en', 'marker': 'luantorio_inventory_view_40', 'menu': False, 'mode': 'only', 'names': None, 'page': 1, 'pages': 1, 'preview': 'default:torch 4', 'query': 'torch', 'rev': False, 'selected': 'default:torch', 'sort': 'name', 'tab': 'sfinv:crafting', 'torches': 0, 'user': 'Options'}
+click (1027, 359) LMB
+click (467, 826) LMB
+en craft consumes {'category': 1, 'count': 0, 'drop': False, 'gamma': 0, 'language': 'en', 'marker': 'luantorio_inventory_view_41', 'menu': False, 'mode': 'only', 'names': None, 'page': 1, 'pages': 1, 'preview': '', 'query': 'torch', 'rev': False, 'selected': 'default:torch', 'sort': 'name', 'tab': 'sfinv:crafting', 'torches': 4, 'user': 'Options'}
+en new supplies {'category': 1, 'count': 1, 'drop': False, 'gamma': 0, 'language': 'en', 'marker': 'luantorio_inventory_view_42', 'menu': False, 'mode': 'only', 'names': None, 'page': 1, 'pages': 1, 'preview': '', 'query': 'torch', 'rev': False, 'selected': 'default:torch', 'sort': 'name', 'tab': 'sfinv:crafting', 'torches': 0, 'user': 'Options'}
+en drop {'category': 1, 'count': 0, 'drop': False, 'gamma': 0, 'language': 'en', 'marker': 'luantorio_inventory_view_44', 'menu': False, 'mode': 'only', 'names': None, 'page': 1, 'pages': 1, 'preview': '', 'query': 'torch', 'rev': False, 'selected': 'default:torch', 'sort': 'name', 'tab': 'sfinv:crafting', 'torches': 0, 'user': 'Options'}
+click (1462, 314) LMB
+click (1236, 541) LMB
+click (1223, 716) LMB
+click (1450, 401) LMB
+en close x {'category': 1, 'count': 1, 'drop': False, 'gamma': 0, 'language': 'en', 'marker': 'luantorio_inventory_view_48', 'menu': False, 'mode': 'first', 'names': None, 'page': 1, 'pages': 1, 'preview': '', 'query': 'torch', 'rev': True, 'selected': 'default:torch', 'sort': 'name', 'tab': 'sfinv:crafting', 'torches': 0, 'user': 'Options'}
+en reopened {'category': 1, 'count': 1, 'drop': False, 'gamma': 0, 'language': 'en', 'marker': 'luantorio_inventory_view_49', 'menu': False, 'mode': 'first', 'names': None, 'page': 1, 'pages': 1, 'preview': '', 'query': 'torch', 'rev': True, 'selected': 'default:torch', 'sort': 'name', 'tab': 'sfinv:crafting', 'torches': 0, 'user': 'Options'}
+PASS en
+rejoin default {'category': 1, 'count': 616, 'drop': False, 'gamma': 0, 'language': 'en', 'marker': 'luantorio_inventory_view_51', 'menu': False, 'mode': 'all', 'names': ['blue', 'red', 'alpha', 'beta', 'delta', 'echo', 'fox', 'gamma', 'hotel'], 'page': 1, 'pages': 15, 'preview': '', 'query': '', 'rev': False, 'sort': 'name', 'tab': 'sfinv:crafting', 'torches': 0, 'user': 'Options'}
+PASS rejoin
+ru default {'category': 1, 'count': 616, 'drop': False, 'gamma': 0, 'language': 'ru', 'marker': 'luantorio_inventory_view_54', 'menu': False, 'mode': 'all', 'names': ['blue', 'red', 'delta', 'echo', 'fox', 'hotel', 'beta', 'gamma', 'alpha'], 'page': 1, 'pages': 15, 'preview': '', 'query': '', 'rev': False, 'sort': 'name', 'tab': 'sfinv:crafting', 'torches': 0, 'user': 'Russian'}
+click (1462, 314) LMB
+ru opened {'category': 1, 'count': 616, 'drop': False, 'gamma': 0, 'language': 'ru', 'marker': 'luantorio_inventory_view_55', 'menu': True, 'mode': 'all', 'names': ['blue', 'red', 'delta', 'echo', 'fox', 'hotel', 'beta', 'gamma', 'alpha'], 'page': 1, 'pages': 15, 'preview': '', 'query': '', 'rev': False, 'sort': 'name', 'tab': 'sfinv:crafting', 'torches': 0, 'user': 'Russian'}
+click (1236, 541) LMB
+ru available first {'category': 1, 'count': 616, 'drop': False, 'gamma': 0, 'language': 'ru', 'marker': 'luantorio_inventory_view_56', 'menu': True, 'mode': 'first', 'names': ['beta', 'gamma', 'alpha', 'blue', 'red', 'delta', 'echo', 'fox', 'hotel'], 'page': 1, 'pages': 15, 'preview': '', 'query': '', 'rev': False, 'sort': 'name', 'tab': 'sfinv:crafting', 'torches': 0, 'user': 'Russian'}
+click (1373, 653) LMB
+ru open sort {'category': 1, 'count': 616, 'drop': True, 'gamma': 0, 'language': 'ru', 'marker': 'luantorio_inventory_view_57', 'menu': True, 'mode': 'first', 'names': ['beta', 'gamma', 'alpha', 'blue', 'red', 'delta', 'echo', 'fox', 'hotel'], 'page': 1, 'pages': 15, 'preview': '', 'query': '', 'rev': False, 'sort': 'name', 'tab': 'sfinv:crafting', 'torches': 0, 'user': 'Russian'}
+click (1373, 691) LMB
+ru by mod {'category': 1, 'count': 616, 'drop': False, 'gamma': 0, 'language': 'ru', 'marker': 'luantorio_inventory_view_58', 'menu': True, 'mode': 'first', 'names': ['beta', 'gamma', 'alpha', 'blue', 'red', 'delta', 'echo', 'fox', 'hotel'], 'page': 1, 'pages': 15, 'preview': '', 'query': '', 'rev': False, 'sort': 'mod', 'tab': 'sfinv:crafting', 'torches': 0, 'user': 'Russian'}
+click (1223, 716) LMB
+ru reverse {'category': 1, 'count': 616, 'drop': False, 'gamma': 0, 'language': 'ru', 'marker': 'luantorio_inventory_view_59', 'menu': True, 'mode': 'first', 'names': ['alpha', 'gamma', 'beta', 'hotel', 'fox', 'echo', 'delta', 'red', 'blue'], 'page': 1, 'pages': 15, 'preview': '', 'query': '', 'rev': True, 'sort': 'mod', 'tab': 'sfinv:crafting', 'torches': 0, 'user': 'Russian'}
+click (1373, 653) LMB
+click (1373, 736) LMB
+ru category {'category': 1, 'count': 616, 'drop': False, 'gamma': 0, 'language': 'ru', 'marker': 'luantorio_inventory_view_61', 'menu': True, 'mode': 'first', 'names': ['alpha', 'gamma', 'beta', 'hotel', 'fox', 'echo', 'delta', 'red', 'blue'], 'page': 1, 'pages': 15, 'preview': '', 'query': '', 'rev': True, 'sort': 'category', 'tab': 'sfinv:crafting', 'torches': 0, 'user': 'Russian'}
+click (1197, 797) LMB
+ru reset {'category': 1, 'count': 616, 'drop': False, 'gamma': 0, 'language': 'ru', 'marker': 'luantorio_inventory_view_62', 'menu': True, 'mode': 'all', 'names': ['blue', 'red', 'delta', 'echo', 'fox', 'hotel', 'beta', 'gamma', 'alpha'], 'page': 1, 'pages': 15, 'preview': '', 'query': '', 'rev': False, 'sort': 'name', 'tab': 'sfinv:crafting', 'torches': 0, 'user': 'Russian'}
+click (1236, 587) LMB
+ru manual only {'category': 1, 'count': 17, 'drop': False, 'gamma': 0, 'language': 'ru', 'marker': 'luantorio_inventory_view_63', 'menu': True, 'mode': 'only', 'names': ['beta', 'gamma', 'alpha'], 'page': 1, 'pages': 1, 'preview': '', 'query': '', 'rev': False, 'sort': 'name', 'tab': 'sfinv:crafting', 'torches': 0, 'user': 'Russian'}
+click (1383, 797) LMB
+ru closed {'category': 1, 'count': 17, 'drop': False, 'gamma': 0, 'language': 'ru', 'marker': 'luantorio_inventory_view_64', 'menu': False, 'mode': 'only', 'names': ['beta', 'gamma', 'alpha'], 'page': 1, 'pages': 1, 'preview': '', 'query': '', 'rev': False, 'sort': 'name', 'tab': 'sfinv:crafting', 'torches': 0, 'user': 'Russian'}
+click (1351, 314) LMB
+click (1184, 311) LMB
+ru group matching {'category': 1, 'count': 3, 'drop': False, 'gamma': 0, 'language': 'ru', 'marker': 'luantorio_inventory_view_66', 'menu': False, 'mode': 'only', 'names': ['beta', 'gamma', 'alpha'], 'page': 1, 'pages': 1, 'preview': '', 'query': 'sample', 'rev': False, 'sort': 'name', 'tab': 'sfinv:crafting', 'torches': 0, 'user': 'Russian'}
+click (1192, 410) LMB
+ru creative {'category': 1, 'count': 3, 'drop': False, 'gamma': 99, 'language': 'ru', 'marker': 'luantorio_inventory_view_67', 'menu': False, 'mode': 'only', 'names': ['beta', 'gamma', 'alpha'], 'page': 1, 'pages': 1, 'preview': '', 'query': 'sample', 'rev': False, 'selected': 'inv16_probe:gamma', 'sort': 'name', 'tab': 'sfinv:crafting', 'torches': 0, 'user': 'Russian'}
+click (747, 196) LMB
+click (1125, 410) LMB
+ru book {'category': 1, 'count': 3, 'drop': False, 'gamma': 99, 'language': 'ru', 'marker': 'luantorio_inventory_view_69', 'menu': False, 'mode': 'only', 'names': ['beta', 'gamma', 'alpha'], 'page': 1, 'pages': 1, 'preview': '', 'query': 'sample', 'rev': False, 'selected': 'inv16_probe:beta', 'sort': 'name', 'tab': 'luantorio_inventory:crafting', 'torches': 0, 'user': 'Russian'}
+PASS ru
+COMPLETE

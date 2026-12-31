@@ -1,0 +1,189 @@
+PASS Escape n=10 median=36.8 ms samples [34.0, 45.0, 37.0, 33.9, 32.6, 36.6, 33.5, 43.6, 39.4, 43.7]
+PASS i n=10 median=53.2 ms samples [46.9, 53.9, 53.5, 52.9, 58.3, 54.2, 46.5, 50.6, 47.3, 53.7]
+click (1462, 314) LMB
+click (1373, 653) LMB
+click (1373, 736) LMB
+click (1223, 716) LMB
+click (1197, 797) LMB
+click (1383, 797) LMB
+click (1351, 314) LMB
+click (1184, 311) LMB
+click (1125, 410) LMB
+click (765, 340) LMB
+click (1351, 314) LMB
+click (1184, 311) LMB
+click (1449, 882) LMB
+click (1449, 882) LMB
+click (1192, 410) LMB
+click (968, 196) LMB
+click (526, 196) LMB
+click (467, 826) LMB
+click (746, 359) LMB
+PASS 1080-en 42 slots, filter menu, book click, provider directory, native placement
+PASS 1080-en
+click (1462, 314) LMB
+click (1373, 653) LMB
+click (1373, 736) LMB
+click (1223, 716) LMB
+click (1197, 797) LMB
+click (1383, 797) LMB
+click (1351, 314) LMB
+click (1184, 311) LMB
+click (1125, 410) LMB
+click (765, 340) LMB
+click (1351, 314) LMB
+click (1184, 311) LMB
+click (1449, 882) LMB
+click (1258, 476) LMB
+click (968, 196) LMB
+click (526, 196) LMB
+click (467, 826) LMB
+click (746, 359) LMB
+PASS 1080-ru 42 slots, filter menu, book click, provider directory, native placement
+PASS 1080-ru
+click (818, 154) LMB
+click (753, 403) LMB
+click (753, 463) LMB
+click (643, 449) LMB
+click (624, 508) LMB
+click (760, 508) LMB
+click (737, 154) LMB
+click (614, 152) LMB
+click (571, 224) LMB
+click (307, 173) LMB
+click (456, 68) LMB
+click (132, 68) LMB
+click (89, 530) LMB
+click (293, 187) LMB
+PASS 640-en 42 slots, filter menu, book click, provider directory, native placement
+PASS 640-en
+click (818, 154) LMB
+click (753, 403) LMB
+click (753, 463) LMB
+click (643, 449) LMB
+click (624, 508) LMB
+click (760, 508) LMB
+click (737, 154) LMB
+click (614, 152) LMB
+click (571, 224) LMB
+click (307, 173) LMB
+click (456, 68) LMB
+click (132, 68) LMB
+click (89, 530) LMB
+click (293, 187) LMB
+PASS 640-ru 42 slots, filter menu, book click, provider directory, native placement
+PASS 640-ru
+click (1094, 188) LMB
+click (1007, 521) LMB
+click (1007, 602) LMB
+click (859, 583) LMB
+click (834, 663) LMB
+click (1016, 663) LMB
+click (984, 188) LMB
+click (820, 185) LMB
+click (762, 282) LMB
+click (408, 213) LMB
+click (608, 72) LMB
+click (173, 72) LMB
+click (115, 692) LMB
+click (389, 232) LMB
+PASS 820-en 42 slots, filter menu, book click, provider directory, native placement
+PASS 820-en
+click (1094, 188) LMB
+click (1007, 521) LMB
+click (1007, 602) LMB
+click (859, 583) LMB
+click (834, 663) LMB
+click (1016, 663) LMB
+click (984, 188) LMB
+click (820, 185) LMB
+click (762, 282) LMB
+click (408, 213) LMB
+click (608, 72) LMB
+click (173, 72) LMB
+click (115, 692) LMB
+click (389, 232) LMB
+PASS 820-ru 42 slots, filter menu, book click, provider directory, native placement
+PASS 820-ru
+click (2119, 342) LMB
+click (1971, 909) LMB
+click (1971, 1047) LMB
+click (1720, 1015) LMB
+click (1677, 1149) LMB
+click (1987, 1149) LMB
+click (1933, 342) LMB
+click (1654, 338) LMB
+click (1556, 502) LMB
+click (954, 386) LMB
+click (1293, 145) LMB
+click (555, 145) LMB
+click (457, 1199) LMB
+click (922, 418) LMB
+PASS 1440-en 42 slots, filter menu, book click, provider directory, native placement
+PASS 1440-en
+click (2119, 342) LMB
+click (1971, 909) LMB
+click (1971, 1047) LMB
+click (1720, 1015) LMB
+click (1677, 1149) LMB
+click (1987, 1149) LMB
+click (1933, 342) LMB
+click (1654, 338) LMB
+click (1556, 502) LMB
+click (954, 386) LMB
+click (1293, 145) LMB
+click (555, 145) LMB
+click (457, 1199) LMB
+click (922, 418) LMB
+PASS 1440-ru 42 slots, filter menu, book click, provider directory, native placement
+PASS 1440-ru
+click (3222, 493) LMB
+click (2992, 1373) LMB
+click (2992, 1587) LMB
+click (2602, 1537) LMB
+click (2536, 1746) LMB
+click (3017, 1746) LMB
+click (2933, 493) LMB
+click (2501, 487) LMB
+click (2348, 742) LMB
+click (1414, 561) LMB
+click (1941, 188) LMB
+click (795, 188) LMB
+click (642, 1823) LMB
+click (1364, 611) LMB
+PASS 2160-en 42 slots, filter menu, book click, provider directory, native placement
+PASS 2160-en
+click (3222, 493) LMB
+click (2992, 1373) LMB
+click (2992, 1587) LMB
+click (2602, 1537) LMB
+click (2536, 1746) LMB
+click (3017, 1746) LMB
+click (2933, 493) LMB
+click (2501, 487) LMB
+click (2348, 742) LMB
+click (1414, 561) LMB
+click (1941, 188) LMB
+click (795, 188) LMB
+click (642, 1823) LMB
+click (1364, 611) LMB
+PASS 2160-ru 42 slots, filter menu, book click, provider directory, native placement
+PASS 2160-ru
+COMPLETE
+[luantorio_inventory] Indexed 789 recipes in 27865 us
+[luantorio_inventory] Catalog ready with 630 items in 15187 us
+INV15 Full catalog 630 items, 15 pages, 789 recipes
+INV15 PASS search n=40 mean=494.0 us p95=665 us
+INV15 PASS pagination n=40 mean=231.4 us p95=359 us
+INV15 PASS close n=40 mean=36.3 us p95=92 us
+INV15 PASS released Release1080en
+INV15 PASS released Release1080ru
+INV15 PASS released Release640en
+INV15 PASS released Release640ru
+INV15 PASS released Release820en
+INV15 PASS released Release820ru
+INV15 PASS released Release1440en
+INV15 PASS released Release1440ru
+INV15 PASS released Release2160en
+INV15 PASS released Release2160ru
+COMPLETE

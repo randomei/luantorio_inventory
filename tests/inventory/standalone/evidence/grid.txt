@@ -1,0 +1,68 @@
+first {'coal': 99, 'crafts': 0, 'grid': 5, 'offhand': False, 'phase': 'full', 'preview': '', 'selected': True, 'user': 'Grid'}
+first {'coal': 99, 'crafts': 0, 'grid': 5, 'offhand': False, 'phase': 'full', 'preview': '', 'selected': True, 'user': 'Grid'}
+click (630, 383) LMB
+first {'coal': 99, 'crafts': 0, 'grid': 5, 'offhand': False, 'phase': 'full', 'preview': 'dye:black 4', 'selected': False, 'user': 'Grid'}
+first {'coal': 97, 'crafts': 0, 'grid': 5, 'offhand': False, 'phase': 'partial', 'preview': '', 'selected': True, 'user': 'Grid'}
+click (630, 383) LMB
+first {'coal': 99, 'crafts': 0, 'grid': 3, 'offhand': False, 'phase': 'partial', 'preview': 'dye:black 4', 'selected': False, 'user': 'Grid'}
+first {'coal': 99, 'crafts': 0, 'grid': 3, 'offhand': False, 'phase': 'collect', 'preview': 'dye:black 4', 'selected': False, 'user': 'Grid'}
+click (656, 260) LMB
+click (259, 647) LMB
+first {'coal': 99, 'crafts': 1, 'grid': 2, 'offhand': False, 'phase': 'collect', 'preview': 'dye:black 4', 'selected': False, 'user': 'Grid'}
+first {'coal': 96, 'crafts': 1, 'grid': 2, 'offhand': False, 'phase': 'veto', 'preview': 'dye:black 4', 'selected': False, 'user': 'Grid'}
+click (630, 383) LMB
+first {'coal': 96, 'crafts': 1, 'grid': 2, 'offhand': False, 'phase': 'veto', 'preview': 'dye:black 4', 'selected': False, 'user': 'Grid'}
+first {'coal': 96, 'crafts': 1, 'grid': 2, 'offhand': False, 'phase': 'free', 'preview': 'dye:black 4', 'selected': False, 'user': 'Grid'}
+click (630, 383) LMB
+first {'coal': 98, 'crafts': 1, 'grid': 0, 'offhand': False, 'phase': 'free', 'preview': '', 'selected': False, 'user': 'Grid'}
+first {'coal': 93, 'crafts': 1, 'grid': 1, 'offhand': False, 'phase': 'rejoin', 'preview': '', 'selected': True, 'user': 'Grid'}
+PASS first
+reconnect {'coal': 93, 'crafts': 1, 'grid': 1, 'offhand': False, 'phase': 'done', 'preview': 'dye:black 4', 'selected': False, 'user': 'Grid'}
+PASS partial permission and thrown permission reject the entire batch without observers
+PASS changed metadata, retired render and permission-time edits invalidate the plan without overwriting edits
+PASS a competing native recipe cannot substitute a different result
+PASS four verified Max moves, isolated observers after commit, nested calls, replay, changed mode and recipe
+PASS second write threw before and after storing or silently skipped, exact rollback and successful retry
+PASS worn tool and two custom serials conserved, no output, same recipe retains compatible stacks
+PASS one unit short blocks replacement, preserving partial selection, then veto and successful replacement
+PASS full Clear cancelled selection, retained five coal and restored the native dye preview
+PASS partial Clear merged two, left three, no drops, no offhand routing, rejected click replay
+PASS ordinary native collection after Clear consumed one coal and delivered four dye
+PASS free-mode Clear honoured veto, retired the form and moved the whole stack on a fresh click
+PASS same-name reconnect preserved real stacks, discarded selection and rejected the previous commit and form
+PASS reconnect
+COMPLETE
+first {'coal': 99, 'crafts': 0, 'grid': 5, 'offhand': True, 'phase': 'full', 'preview': '', 'selected': True, 'user': 'Grid'}
+first {'coal': 99, 'crafts': 0, 'grid': 5, 'offhand': True, 'phase': 'full', 'preview': '', 'selected': True, 'user': 'Grid'}
+click (630, 383) LMB
+first {'coal': 99, 'crafts': 0, 'grid': 5, 'offhand': True, 'phase': 'full', 'preview': 'dye:black 4', 'selected': False, 'user': 'Grid'}
+first {'coal': 97, 'crafts': 0, 'grid': 5, 'offhand': True, 'phase': 'partial', 'preview': '', 'selected': True, 'user': 'Grid'}
+click (630, 383) LMB
+first {'coal': 99, 'crafts': 0, 'grid': 3, 'offhand': True, 'phase': 'partial', 'preview': 'dye:black 4', 'selected': False, 'user': 'Grid'}
+first {'coal': 99, 'crafts': 0, 'grid': 3, 'offhand': True, 'phase': 'collect', 'preview': 'dye:black 4', 'selected': False, 'user': 'Grid'}
+click (656, 260) LMB
+click (259, 647) LMB
+first {'coal': 99, 'crafts': 1, 'grid': 2, 'offhand': True, 'phase': 'collect', 'preview': 'dye:black 4', 'selected': False, 'user': 'Grid'}
+first {'coal': 96, 'crafts': 1, 'grid': 2, 'offhand': True, 'phase': 'veto', 'preview': 'dye:black 4', 'selected': False, 'user': 'Grid'}
+click (630, 383) LMB
+first {'coal': 96, 'crafts': 1, 'grid': 2, 'offhand': True, 'phase': 'veto', 'preview': 'dye:black 4', 'selected': False, 'user': 'Grid'}
+first {'coal': 96, 'crafts': 1, 'grid': 2, 'offhand': True, 'phase': 'free', 'preview': 'dye:black 4', 'selected': False, 'user': 'Grid'}
+click (630, 383) LMB
+first {'coal': 98, 'crafts': 1, 'grid': 0, 'offhand': True, 'phase': 'free', 'preview': '', 'selected': False, 'user': 'Grid'}
+first {'coal': 93, 'crafts': 1, 'grid': 1, 'offhand': True, 'phase': 'rejoin', 'preview': '', 'selected': True, 'user': 'Grid'}
+PASS first
+reconnect {'coal': 93, 'crafts': 1, 'grid': 1, 'offhand': True, 'phase': 'done', 'preview': 'dye:black 4', 'selected': False, 'user': 'Grid'}
+PASS partial permission and thrown permission reject the entire batch without observers
+PASS changed metadata, retired render and permission-time edits invalidate the plan without overwriting edits
+PASS a competing native recipe cannot substitute a different result
+PASS four verified Max moves, isolated observers after commit, nested calls, replay, changed mode and recipe
+PASS second write threw before and after storing or silently skipped, exact rollback and successful retry
+PASS worn tool and two custom serials conserved, no output, same recipe retains compatible stacks
+PASS one unit short blocks replacement, preserving partial selection, then veto and successful replacement
+PASS full Clear cancelled selection, retained five coal and restored the native dye preview
+PASS partial Clear merged two, left three, no drops, no offhand routing, rejected click replay
+PASS ordinary native collection after Clear consumed one coal and delivered four dye
+PASS free-mode Clear honoured veto, retired the form and moved the whole stack on a fresh click
+PASS same-name reconnect preserved real stacks, discarded selection and rejected the previous commit and form
+PASS reconnect
+COMPLETE

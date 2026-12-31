@@ -1,0 +1,43 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Luantorio INV-01 probe\n"
+"PO-Revision-Date: 2026-12-27 00:00+0000\n"
+"Last-Translator: Luantorio contributors\n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Inventory"
+msgstr "Инвентарь"
+
+msgid "Crafting grid"
+msgstr "Сетка крафта"
+
+msgid "Torch"
+msgstr "Факел"
+
+msgid "Missing 1 Stick"
+msgstr "Не хватает 1 палки"
+
+msgid "Ready to craft"
+msgstr "Можно создать"
+
+msgid "Hotbar"
+msgstr "Панель быстрого доступа"
+
+msgid "Unavailable result"
+msgstr "Результат недоступен"
+
+msgid "View recipe"
+msgstr "Посмотреть рецепт"
+
+msgid "Crafting"
+msgstr "Крафт"
+
+msgid "Stick"
+msgstr "Палка"
+
+msgid "Back"
+msgstr "Назад"

@@ -1,0 +1,36 @@
+base initial {'count': 432, 'filter': 'all', 'filters': 8, 'grid': 0, 'preview': '', 'results': '', 'tab': 'sfinv:crafting', 'torches': False, 'user': 'Standalone'}
+click (1184, 311) LMB
+base search {'count': 1, 'filter': 'all', 'filters': 8, 'grid': 0, 'preview': '', 'results': '', 'tab': 'sfinv:crafting', 'torches': False, 'user': 'Standalone'}
+click (1125, 410) LMB
+base placed {'count': 1, 'filter': 'all', 'filters': 8, 'grid': 1, 'mode': 'ordinary', 'preview': 'default:torch 4', 'results': '', 'tab': 'sfinv:crafting', 'torches': False, 'user': 'Standalone'}
+click (878, 507) LMB
+base max {'count': 1, 'filter': 'all', 'filters': 8, 'grid': 2, 'mode': 'max', 'preview': 'default:torch 4', 'results': '', 'tab': 'sfinv:crafting', 'torches': False, 'user': 'Standalone'}
+click (1027, 359) LMB
+base consumed {'count': 1, 'filter': 'all', 'filters': 8, 'grid': 0, 'preview': '', 'results': '', 'tab': 'sfinv:crafting', 'torches': True, 'user': 'Standalone'}
+PASS base
+COMPLETE
+PASS no Luantorio, families {"cooking":15,"manual":431}
+provider initial {'count': 433, 'filter': 'all', 'filters': 10, 'grid': 0, 'preview': '', 'results': '', 'tab': 'sfinv:crafting', 'torches': False, 'user': 'Standalone'}
+click (1192, 198) LMB
+provider primary filter {'count': 1, 'filter': 'all', 'filters': 10, 'grid': 0, 'preview': '', 'results': '', 'tab': 'sfinv:crafting', 'torches': False, 'user': 'Standalone'}
+click (1462, 314) LMB
+click (1236, 587) LMB
+click (1383, 797) LMB
+provider not manually craftable {'count': 0, 'filter': 'only', 'filters': 10, 'grid': 0, 'preview': '', 'results': '', 'tab': 'sfinv:crafting', 'torches': False, 'user': 'Standalone'}
+click (1462, 314) LMB
+click (1197, 797) LMB
+click (1383, 797) LMB
+click (1125, 410) LMB
+provider machine {'count': 1, 'filter': 'all', 'filters': 10, 'grid': 0, 'preview': '', 'recipe': 'inv17_demo:press', 'results': '', 'selected': 'inv17_demo:sample', 'tab': 'luantorio_inventory:crafting', 'torches': False, 'user': 'Standalone'}
+click (469, 696) LMB
+provider fluid {'count': 1, 'filter': 'all', 'filters': 10, 'grid': 0, 'preview': '', 'recipe': 'inv17_demo:wash', 'results': '', 'selected': 'inv17_demo:binder', 'tab': 'luantorio_inventory:crafting', 'torches': False, 'user': 'Standalone'}
+click (469, 696) LMB
+provider reverse {'count': 1, 'filter': 'all', 'filters': 10, 'grid': 0, 'preview': '', 'recipe': 'inv17_demo:press', 'results': '', 'selected': 'inv17_demo:sample', 'tab': 'luantorio_inventory:crafting', 'torches': False, 'user': 'Standalone'}
+click (1325, 254) LMB
+provider overlapping filter {'count': 1, 'filter': 'all', 'filters': 10, 'grid': 0, 'preview': '', 'recipe': 'inv17_demo:press', 'results': '', 'selected': 'inv17_demo:sample', 'tab': 'luantorio_inventory:crafting', 'torches': False, 'user': 'Standalone'}
+PASS provider
+COMPLETE
+PASS invalid machine, craft type, input, output and fluid identify provider and missing reference
+PASS direct and deferred providers, frozen definitions, groups, co-products, fluid-only, 9x9 links, display only
+PASS no Luantorio, families {"cooking":15,"inv17_demo:press":1,"inv17_demo:wash":1,"manual":431}
+COMPLETE

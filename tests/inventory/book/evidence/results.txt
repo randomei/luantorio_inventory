@@ -1,0 +1,151 @@
+sfinv:crafting False - page False uses 0 history 0 0
+click (385, 91) LMB
+click (1296, 236) LMB
+click (1026, 233) LMB
+click (954, 354) LMB
+luantorio_inventory:crafting inv06_probe:plate - page 1 uses 3 history 0 0
+PASS hover hover-manual
+click (145, 707) LMB
+luantorio_inventory:crafting inv06_probe:gear manual page 1 uses 0 history 1 0
+click (125, 167) LMB
+luantorio_inventory:crafting inv06_probe:plate - page 1 uses 3 history 0 1
+PASS hover hover-constructing
+click (275, 707) LMB
+luantorio_inventory:crafting inv06_probe:gear constructing page 1 uses 0 history 1 0
+click (125, 167) LMB
+luantorio_inventory:crafting inv06_probe:plate - page 1 uses 3 history 0 1
+PASS hover hover-fermenting
+click (405, 707) LMB
+luantorio_inventory:crafting ethanol fermenting page 1 uses 2 history 1 0
+click (125, 167) LMB
+luantorio_inventory:crafting inv06_probe:plate - page 1 uses 3 history 0 1
+click (787, 168) LMB
+luantorio_inventory:crafting inv06_probe:plate - page 1 uses 3 history 1 0
+click (335, 707) LMB
+luantorio_inventory:crafting inv06_probe:gear constructing page 1 uses 0 history 2 0
+click (125, 167) LMB
+luantorio_inventory:crafting inv06_probe:plate - page 1 uses 3 history 1 1
+click (145, 707) LMB
+luantorio_inventory:crafting inv06_probe:gear manual page 1 uses 0 history 2 0
+click (290, 329) LMB
+luantorio_inventory:crafting inv06_probe:plate - page 1 uses 3 history 3 0
+click (125, 167) LMB
+luantorio_inventory:crafting inv06_probe:gear manual page 1 uses 0 history 2 1
+click (345, 329) LMB
+luantorio_inventory:crafting inv06_probe:plate - page 1 uses 3 history 3 0
+click (125, 167) LMB
+click (848, 240) LMB
+luantorio_inventory:crafting inv06_probe:gear constructing page 1 uses 0 history 3 0
+click (466, 399) LMB
+luantorio_inventory:crafting luantorio:constructor manual page 1 uses 0 history 4 0
+click (125, 167) LMB
+luantorio_inventory:crafting inv06_probe:gear constructing page 1 uses 0 history 3 1
+click (186, 167) LMB
+luantorio_inventory:crafting luantorio:constructor manual page 1 uses 0 history 4 0
+click (125, 167) LMB
+click (736, 418) LMB
+luantorio_inventory:crafting inv06_probe:gear manual page 1 uses 0 history 4 0
+click (848, 240) LMB
+luantorio_inventory:crafting inv06_probe:gear constructing page 1 uses 0 history 5 0
+click (627, 240) LMB
+luantorio_inventory:crafting inv06_probe:gear manual page 1 uses 0 history 6 0
+PASS input, output, machine, Uses, history and alternatives
+click (590, 91) LMB
+luantorio_inventory:mods inv06_probe:gear manual page 1 uses 0 history 6 0
+click (1296, 236) LMB
+click (1026, 233) LMB
+click (954, 354) LMB
+luantorio_inventory:crafting default:tree - page 1 uses 3 history 7 0
+PASS hover hover-sawmill
+click (405, 707) LMB
+luantorio_inventory:crafting default:wood sawing page 1 uses 32 history 8 0
+click (848, 614) LMB
+luantorio_inventory:crafting default:wood sawing page 2 uses 32 history 8 0
+click (145, 707) LMB
+luantorio_inventory:crafting doors:door_wood manual page 1 uses 1 history 9 0
+click (125, 167) LMB
+luantorio_inventory:crafting default:wood sawing page 2 uses 32 history 8 1
+click (186, 167) LMB
+luantorio_inventory:crafting doors:door_wood manual page 1 uses 1 history 9 0
+click (125, 167) LMB
+click (180, 91) LMB
+sfinv:crafting default:wood sawing page 2 uses 0 history 8 1
+click (385, 91) LMB
+luantorio_inventory:crafting default:wood sawing page 2 uses 32 history 8 1
+click (627, 614) LMB
+luantorio_inventory:crafting default:wood sawing page 1 uses 32 history 8 1
+PASS exact recipe and usage page restored through history, tab switch and reopening
+click (795, 91) LMB
+luantorio_inventory:settings default:wood sawing page 1 uses 0 history 8 1
+click (1296, 236) LMB
+click (1026, 233) LMB
+click (1118, 354) LMB
+luantorio_inventory:crafting default:glass cooking page 1 uses 16 history 9 0
+luantorio_inventory:crafting default:glass cooking page 1 uses 16 history 9 0
+click (787, 168) LMB
+luantorio_inventory:crafting default:glass cooking page 1 uses 16 history 10 0
+click (1296, 236) LMB
+click (1026, 233) LMB
+click (954, 354) LMB
+luantorio_inventory:crafting default:apple - page 1 uses 1 history 11 0
+click (145, 707) LMB
+luantorio_inventory:crafting ethanol fermenting page 1 uses 2 history 12 0
+click (203, 470) LMB
+luantorio_inventory:crafting water draining page 1 uses 4 history 13 0
+click (125, 167) LMB
+click (737, 374) LMB
+luantorio_inventory:crafting luantorio:mulch fermenting page 1 uses 2 history 13 0
+click (1296, 236) LMB
+click (1026, 233) LMB
+click (954, 354) LMB
+luantorio_inventory:crafting luantorio_warfare:turret_ammo manual page 1 uses 0 history 14 0
+luantorio_inventory:crafting luantorio_warfare:turret_ammo manual page 1 uses 0 history 14 0
+click (180, 91) LMB
+sfinv:crafting luantorio_warfare:turret_ammo manual page 1 uses 0 history 14 0
+PASS Mods and Settings routing, furnace, liquids, byproducts and Warfare shapeless
+PASS en
+sfinv:crafting False - page False uses 0 history 0 0
+click (233, 68) LMB
+click (775, 154) LMB
+click (614, 152) LMB
+click (571, 224) LMB
+luantorio_inventory:crafting inv06_probe:plate - page 1 uses 3 history 0 0
+PASS hover hover-manual
+click (90, 434) LMB
+luantorio_inventory:crafting inv06_probe:gear manual page 1 uses 0 history 1 0
+click (78, 113) LMB
+luantorio_inventory:crafting inv06_probe:plate - page 1 uses 3 history 0 1
+PASS hover hover-constructing
+click (167, 434) LMB
+luantorio_inventory:crafting inv06_probe:gear constructing page 1 uses 0 history 1 0
+click (78, 113) LMB
+luantorio_inventory:crafting inv06_probe:plate - page 1 uses 3 history 0 1
+PASS hover hover-fermenting
+click (245, 434) LMB
+luantorio_inventory:crafting ethanol fermenting page 1 uses 2 history 1 0
+click (78, 113) LMB
+luantorio_inventory:crafting inv06_probe:plate - page 1 uses 3 history 0 1
+PASS ru
+sfinv:crafting False - page False uses 0 history 0 0
+click (1152, 188) LMB
+click (3069, 493) LMB
+click (2501, 487) LMB
+click (2348, 742) LMB
+luantorio_inventory:crafting inv06_probe:plate - page 1 uses 3 history 0 0
+PASS hover hover-manual
+click (647, 1484) LMB
+luantorio_inventory:crafting inv06_probe:gear manual page 1 uses 0 history 1 0
+click (605, 349) LMB
+luantorio_inventory:crafting inv06_probe:plate - page 1 uses 3 history 0 1
+PASS hover hover-constructing
+click (921, 1484) LMB
+luantorio_inventory:crafting inv06_probe:gear constructing page 1 uses 0 history 1 0
+click (605, 349) LMB
+luantorio_inventory:crafting inv06_probe:plate - page 1 uses 3 history 0 1
+PASS hover hover-fermenting
+click (1195, 1484) LMB
+luantorio_inventory:crafting ethanol fermenting page 1 uses 2 history 1 0
+click (605, 349) LMB
+luantorio_inventory:crafting inv06_probe:plate - page 1 uses 3 history 0 1
+PASS 4k
+COMPLETE

@@ -1,0 +1,71 @@
+click (472, 72) LMB
+luantorio_inventory:mods luantorio_inventory:mods luantorio_inventory_view_6 - False False   0 None
+directory {'3d_armor:armor': 0, 'inv13_probe:first': 2, 'inv13_probe:second': 3, 'inv13_probe:wide': 4, 'luantorio_offhand:settings': 1}
+click (487, 271) LMB
+luantorio_offhand:settings luantorio_offhand:settings luantorio_inventory_view_7 luantorio_offhand:settings False False   0 None
+luantorio_offhand:settings luantorio_offhand:settings luantorio_inventory_view_8 luantorio_offhand:settings False False  torch 0 None
+click (310, 272) LMB
+luantorio_offhand:settings luantorio_offhand:settings luantorio_inventory_view_8 luantorio_offhand:settings True False  torch 0 None
+click (137, 270) LMB
+click (113, 531) LMB
+luantorio_offhand:settings luantorio_offhand:settings luantorio_inventory_view_8 luantorio_offhand:settings False False  torch 0 None
+click (439, 385) LMB
+click (197, 457) LMB
+luantorio_offhand:settings luantorio_offhand:settings luantorio_inventory_view_9 luantorio_offhand:settings False False sneak_zoom torch 0 None
+click (1036, 186) LMB
+luantorio_offhand:settings luantorio_offhand:settings luantorio_inventory_view_10 luantorio_offhand:settings False False sneak_zoom  0 None
+click (147, 137) LMB
+luantorio_inventory:mods luantorio_inventory:mods luantorio_inventory_view_11 luantorio_offhand:settings False False sneak_zoom  0 None
+click (487, 208) LMB
+3d_armor:armor 3d_armor:armor luantorio_inventory_view_12 3d_armor:armor False False sneak_zoom  0 None
+click (192, 500) LMB
+click (113, 235) LMB
+3d_armor:armor 3d_armor:armor luantorio_inventory_view_13 3d_armor:armor False True sneak_zoom  0 None
+click (113, 235) LMB
+click (192, 500) LMB
+3d_armor:armor 3d_armor:armor luantorio_inventory_view_14 3d_armor:armor False False sneak_zoom  0 None
+click (147, 137) LMB
+luantorio_inventory:mods luantorio_inventory:mods luantorio_inventory_view_15 3d_armor:armor False False sneak_zoom  0 None
+click (487, 334) LMB
+inv13_probe:first inv13_probe:first luantorio_inventory_view_16 inv13_probe:first False False sneak_zoom  0 ['enter first']
+inv13_probe:first inv13_probe:first luantorio_inventory_view_17 inv13_probe:first False False sneak_zoom torch 0 ['enter first']
+click (216, 269) LMB
+inv13_probe:first inv13_probe:first luantorio_inventory_view_18 inv13_probe:first False False sneak_zoom torch 1 ['enter first', 'click first']
+click (672, 136) LMB
+inv13_probe:second inv13_probe:second luantorio_inventory_view_19 inv13_probe:second False False sneak_zoom torch 1 ['enter first', 'click first', 'leave first', 'enter second']
+click (216, 269) LMB
+inv13_probe:second inv13_probe:second luantorio_inventory_view_20 inv13_probe:second False False sneak_zoom torch 2 ['enter first', 'click first', 'leave first', 'enter second', 'click second']
+click (442, 136) LMB
+inv13_probe:first inv13_probe:first luantorio_inventory_view_21 inv13_probe:first False False sneak_zoom torch 2 ['enter first', 'click first', 'leave first', 'enter second', 'click second', 'leave second', 'enter first']
+click (762, 282) LMB
+luantorio_inventory:crafting luantorio_inventory:crafting luantorio_inventory_view_22 inv13_probe:first False False sneak_zoom torch 2 ['enter first', 'click first', 'leave first', 'enter second', 'click second', 'leave second', 'enter first', 'leave first']
+click (472, 72) LMB
+luantorio_inventory:mods luantorio_inventory:mods luantorio_inventory_view_23 inv13_probe:first False False sneak_zoom torch 2 ['enter first', 'click first', 'leave first', 'enter second', 'click second', 'leave second', 'enter first', 'leave first']
+click (487, 459) LMB
+inv13_probe:wide inv13_probe:wide luantorio_inventory_view_24 inv13_probe:wide False False sneak_zoom torch 2 ['enter first', 'click first', 'leave first', 'enter second', 'click second', 'leave second', 'enter first', 'leave first', 'enter wide']
+click (850, 294) LMB
+inv13_probe:wide inv13_probe:wide luantorio_inventory_view_25 inv13_probe:wide False False sneak_zoom torch 3 ['enter first', 'click first', 'leave first', 'enter second', 'click second', 'leave second', 'enter first', 'leave first', 'enter wide', 'click wide']
+click (600, 583) LMB
+luantorio_inventory:mods luantorio_inventory:mods luantorio_inventory_view_26 inv13_probe:wide False False sneak_zoom torch 3 ['enter first', 'click first', 'leave first', 'enter second', 'click second', 'leave second', 'enter first', 'leave first', 'enter wide', 'click wide', 'leave wide']
+click (147, 72) LMB
+sfinv:crafting sfinv:crafting luantorio_inventory_view_27 inv13_probe:wide False False sneak_zoom torch 3 ['enter first', 'click first', 'leave first', 'enter second', 'click second', 'leave second', 'enter first', 'leave first', 'enter wide', 'click wide', 'leave wide']
+PASS grouped pages, provider controls, isolation, refresh, lifecycle and Return
+PASS client
+COMPLETE
+click (472, 72) LMB
+luantorio_inventory:mods luantorio_inventory:mods luantorio_inventory_view_6 - False False   0 None
+directory {'3d_armor:armor': 0, 'inv13_probe:first': 2, 'inv13_probe:second': 3, 'inv13_probe:wide': 4, 'luantorio_offhand:settings': 1}
+click (487, 334) LMB
+inv13_probe:first inv13_probe:first luantorio_inventory_view_7 inv13_probe:first False False   0 ['enter first']
+click (147, 137) LMB
+luantorio_inventory:mods luantorio_inventory:mods luantorio_inventory_view_8 inv13_probe:first False False   0 ['enter first', 'leave first']
+click (487, 271) LMB
+luantorio_offhand:settings luantorio_offhand:settings luantorio_inventory_view_9 luantorio_offhand:settings False False   0 ['enter first', 'leave first']
+click (147, 137) LMB
+luantorio_inventory:mods luantorio_inventory:mods luantorio_inventory_view_10 luantorio_offhand:settings False False   0 ['enter first', 'leave first']
+click (487, 459) LMB
+inv13_probe:wide inv13_probe:wide luantorio_inventory_view_11 inv13_probe:wide False False   0 ['enter first', 'leave first', 'enter wide']
+click (600, 583) LMB
+luantorio_inventory:mods luantorio_inventory:mods luantorio_inventory_view_12 inv13_probe:wide False False   0 ['enter first', 'leave first', 'enter wide', 'leave wide']
+PASS client
+COMPLETE

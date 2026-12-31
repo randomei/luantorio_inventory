@@ -1,0 +1,91 @@
+click (747, 196) LMB
+click (1351, 314) LMB
+click (1184, 311) LMB
+click (1192, 410) LMB
+v7 default:stone_with_iron 1 None
+click (896, 378) LMB
+v7 default:stone None manual
+click (453, 258) LMB
+v7 default:stone_with_iron 1 None
+click (896, 476) LMB
+v7 default:pick_stone None manual
+click (453, 258) LMB
+v7 default:stone_with_iron 1 None
+click (896, 527) LMB
+v7 default:iron_lump None digging
+click (453, 258) LMB
+v7 default:stone_with_iron 1 None
+click (503, 258) LMB
+v7 default:iron_lump None digging
+click (515, 467) LMB
+v7 default:stone_with_iron 1 None
+click (1351, 314) LMB
+click (1184, 311) LMB
+click (1192, 410) LMB
+v7 luantorio:stone_with_lead 1 None
+click (1351, 314) LMB
+click (1184, 311) LMB
+click (1125, 410) LMB
+v7 default:mese 1 None
+click (1039, 317) LMB
+v7 default:mese 2 None
+click (1039, 317) LMB
+v7 default:mese None manual
+click (860, 317) LMB
+v7 default:mese 2 None
+PASS v7
+COMPLETE
+v7 iron -128 to -31000 / Also generates at Y 1025 to 31000.
+PASS v7 checked 16 deposits, copied provider and validation
+click (747, 196) LMB
+click (1351, 314) LMB
+click (1184, 311) LMB
+click (1125, 410) LMB
+v6 default:stone_with_iron 1 None
+click (896, 378) LMB
+v6 default:stone None manual
+click (453, 258) LMB
+v6 default:stone_with_iron 1 None
+click (896, 476) LMB
+v6 default:pick_stone None manual
+click (453, 258) LMB
+v6 default:stone_with_iron 1 None
+click (896, 527) LMB
+v6 default:iron_lump None digging
+click (453, 258) LMB
+v6 default:stone_with_iron 1 None
+click (503, 258) LMB
+v6 default:iron_lump None digging
+click (515, 467) LMB
+v6 default:stone_with_iron 1 None
+click (1351, 314) LMB
+click (1184, 311) LMB
+click (1125, 410) LMB
+v6 default:mese 1 None
+click (1039, 317) LMB
+v6 default:mese 2 None
+click (1039, 317) LMB
+v6 default:mese None manual
+click (860, 317) LMB
+v6 default:mese 2 None
+PASS v6
+COMPLETE
+v6 iron 0 to -31000 / Also generates at Y 1025 to 31000.
+PASS v6 checked 8 deposits, copied provider and validation
+click (747, 196) LMB
+click (1351, 314) LMB
+click (1184, 311) LMB
+click (1192, 410) LMB
+off default:stone_with_iron None None
+PASS off
+COMPLETE
+PASS v7 checked 0 deposits, copied provider and validation
+click (747, 196) LMB
+click (1351, 314) LMB
+click (1184, 311) LMB
+click (1125, 410) LMB
+single default:stone_with_iron None None
+PASS single
+COMPLETE
+PASS singlenode checked 0 deposits, copied provider and validation
+COMPLETE

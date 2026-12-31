@@ -1,0 +1,38 @@
+World base
+2026-12-28 16:41:37: ACTION[Server]: [luantorio_inventory] Indexed 769 recipes
+2026-12-28 16:41:38: ACTION[Server]: INV08 ready Grid
+2026-12-28 16:41:39: WARNING[Server]: [luantorio_inventory] Inventory permission failed: ...tmp.iXWywwf1zq/base/world/worldmods/inv08_probe/init.lua:146: injected permission error
+2026-12-28 16:41:39: ACTION[Server]: INV08 PASS partial permission and thrown permission reject the entire batch without observers
+2026-12-28 16:41:39: ACTION[Server]: INV08 PASS changed metadata, retired render and permission-time edits invalidate the plan without overwriting edits
+2026-12-28 16:41:39: ACTION[Server]: INV08 PASS a competing native recipe cannot substitute a different result
+2026-12-28 16:41:39: WARNING[Server]: [luantorio_inventory] Inventory observer failed: ...tmp.iXWywwf1zq/base/world/worldmods/inv08_probe/init.lua:195: injected observer error
+2026-12-28 16:41:39: ACTION[Server]: INV08 PASS four verified Max moves, isolated observers after commit, nested calls, replay, changed mode and recipe
+2026-12-28 16:41:39: ACTION[Server]: INV08 PASS second write threw before and after storing or silently skipped, exact rollback and successful retry
+2026-12-28 16:41:39: ACTION[Server]: INV08 PASS worn tool and two custom serials conserved, no output, same recipe retains compatible stacks
+2026-12-28 16:41:39: ACTION[Server]: INV08 PASS one unit short blocks replacement, preserving partial selection, then veto and successful replacement
+2026-12-28 16:41:40: ACTION[Server]: INV08 PASS full Clear cancelled selection, retained five coal and restored the native dye preview
+2026-12-28 16:41:42: ACTION[Server]: INV08 PASS partial Clear merged two, left three, no drops, no offhand routing, rejected click replay
+2026-12-28 16:41:43: ACTION[Server]: player Grid crafts dye:black 4
+2026-12-28 16:41:44: ACTION[Server]: INV08 PASS ordinary native collection after Clear consumed one coal and delivered four dye
+2026-12-28 16:41:46: ACTION[Server]: INV08 PASS free-mode Clear honoured veto, retired the form and moved the whole stack on a fresh click
+2026-12-28 16:41:48: ACTION[Server]: INV08 PASS same-name reconnect preserved real stacks, discarded selection and rejected the previous commit and form
+2026-12-28 16:41:48: ACTION[Server]: INV08 ready Grid
+World offhand
+2026-12-28 16:41:50: ACTION[Server]: [luantorio_inventory] Indexed 770 recipes
+2026-12-28 16:41:51: ACTION[Server]: INV08 ready Grid
+2026-12-28 16:41:52: WARNING[Server]: [luantorio_inventory] Inventory permission failed: ....iXWywwf1zq/offhand/world/worldmods/inv08_probe/init.lua:146: injected permission error
+2026-12-28 16:41:52: ACTION[Server]: INV08 PASS partial permission and thrown permission reject the entire batch without observers
+2026-12-28 16:41:52: ACTION[Server]: INV08 PASS changed metadata, retired render and permission-time edits invalidate the plan without overwriting edits
+2026-12-28 16:41:52: ACTION[Server]: INV08 PASS a competing native recipe cannot substitute a different result
+2026-12-28 16:41:52: WARNING[Server]: [luantorio_inventory] Inventory observer failed: ....iXWywwf1zq/offhand/world/worldmods/inv08_probe/init.lua:195: injected observer error
+2026-12-28 16:41:52: ACTION[Server]: INV08 PASS four verified Max moves, isolated observers after commit, nested calls, replay, changed mode and recipe
+2026-12-28 16:41:52: ACTION[Server]: INV08 PASS second write threw before and after storing or silently skipped, exact rollback and successful retry
+2026-12-28 16:41:52: ACTION[Server]: INV08 PASS worn tool and two custom serials conserved, no output, same recipe retains compatible stacks
+2026-12-28 16:41:52: ACTION[Server]: INV08 PASS one unit short blocks replacement, preserving partial selection, then veto and successful replacement
+2026-12-28 16:41:53: ACTION[Server]: INV08 PASS full Clear cancelled selection, retained five coal and restored the native dye preview
+2026-12-28 16:41:55: ACTION[Server]: INV08 PASS partial Clear merged two, left three, no drops, no offhand routing, rejected click replay
+2026-12-28 16:41:55: ACTION[Server]: player Grid crafts dye:black 4
+2026-12-28 16:41:56: ACTION[Server]: INV08 PASS ordinary native collection after Clear consumed one coal and delivered four dye
+2026-12-28 16:41:59: ACTION[Server]: INV08 PASS free-mode Clear honoured veto, retired the form and moved the whole stack on a fresh click
+2026-12-28 16:42:01: ACTION[Server]: INV08 PASS same-name reconnect preserved real stacks, discarded selection and rejected the previous commit and form
+2026-12-28 16:42:01: ACTION[Server]: INV08 ready Grid

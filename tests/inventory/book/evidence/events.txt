@@ -1,0 +1,9 @@
+2026-12-28 08:32:19: ACTION[Server]: [luantorio_inventory] Indexed 773 recipes
+2026-12-28 08:32:20: ACTION[Server]: INV06 rendered 773 recipes {"alloying":19,"assembling":14,"coking":1,"constructing":37,"cooking":27,"crushing":97,"draining":4,"fermenting":3,"filling":3,"forging":9,"manual":500,"refractory":6,"sawing":10,"sieving":11,"smelting":32}
+2026-12-28 08:32:20: ACTION[Server]: INV06 ready Book
+2026-12-28 08:32:22: ACTION[Server]: INV06 baseline {"craft2":"default:coal_lump 2","craft5":"default:stick 2","craftpreview1":"default:torch 4","main1":"default:pick_steel","main2":"default:wood 12","main3":"default:apple 6","main4":"default:steel_ingot 18"}
+2026-12-28 08:32:41: ACTION[Server]: INV06 stale, mixed and off-page book actions rejected
+2026-12-28 08:32:57: ACTION[Server]: INV06 ready Book
+2026-12-28 08:32:58: ACTION[Server]: INV06 baseline {"craft2":"default:coal_lump 2","craft5":"default:stick 2","craftpreview1":"default:torch 4","main1":"default:pick_steel","main2":"default:wood 12","main3":"default:apple 6","main4":"default:steel_ingot 18"}
+2026-12-28 08:33:08: ACTION[Server]: INV06 ready Book
+2026-12-28 08:33:10: ACTION[Server]: INV06 baseline {"craft2":"default:coal_lump 2","craft5":"default:stick 2","craftpreview1":"default:torch 4","main1":"default:pick_steel","main2":"default:wood 12","main3":"default:apple 6","main4":"default:steel_ingot 18"}

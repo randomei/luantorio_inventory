@@ -1,0 +1,42 @@
+click (984, 188) LMB
+click (820, 185) LMB
+click (762, 282) LMB
+ordinary torch sfinv:crafting 0 False False None  False
+privileges sfinv:crafting 1 True False None  False
+click (762, 282) LMB
+give only sfinv:crafting 1 True False {'default:torch': 99}  False
+click (984, 188) LMB
+click (820, 185) LMB
+click (762, 282) LMB
+cooking item sfinv:crafting 1 True False {'default:torch': 99, 'invgive_probe:baked': 17}  False
+click (309, 72) LMB
+click (762, 282) LMB
+give browsing luantorio_inventory:crafting 1 True False {'default:torch': 99, 'invgive_probe:baked': 17}  invgive_probe:baked
+click (147, 72) LMB
+return sfinv:crafting 1 True False {'default:torch': 99, 'invgive_probe:baked': 17}  invgive_probe:baked
+privileges sfinv:crafting 2 False False {'default:torch': 99, 'invgive_probe:baked': 17}  invgive_probe:baked
+click (762, 282) LMB
+revocation opens recipe luantorio_inventory:crafting 2 False False {'default:torch': 99, 'invgive_probe:baked': 17}  invgive_probe:baked
+click (147, 72) LMB
+privileges sfinv:crafting 3 False True {'default:torch': 99, 'invgive_probe:baked': 17}  invgive_probe:baked
+click (984, 188) LMB
+click (820, 185) LMB
+click (893, 282) LMB
+creative tool sfinv:crafting 3 False True {'default:pick_steel': 1, 'default:torch': 99, 'invgive_probe:baked': 17}  invgive_probe:baked
+click (309, 72) LMB
+click (893, 282) LMB
+creative browsing luantorio_inventory:crafting 3 False True {'default:pick_steel': 1, 'default:torch': 99, 'invgive_probe:baked': 17}  default:pick_steel
+click (147, 72) LMB
+click (984, 188) LMB
+click (820, 185) LMB
+privileges sfinv:crafting 4 True True {'default:stone': 3069, 'default:torch': 98}  default:pick_steel
+click (762, 282) LMB
+no partial grant sfinv:crafting 4 True True {'default:stone': 3069, 'default:torch': 98}  default:pick_steel
+privileges sfinv:crafting 5 True True None default:torch 11 default:pick_steel
+click (762, 282) LMB
+both privileges, matching Offhand sfinv:crafting 5 True True {'default:torch': 11} default:torch 99 default:pick_steel
+click (762, 282) LMB
+one more click sfinv:crafting 5 True True {'default:torch': 110} default:torch 99 default:pick_steel
+PASS Inventory grants only, privilege changes, capacity, exact grid and Crafting
+PASS en
+COMPLETE

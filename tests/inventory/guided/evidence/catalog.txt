@@ -1,0 +1,110 @@
+ru sfinv:crafting category 1 '' page 1 / 15 items 42 / 607 selected -
+click (669, 69) LMB
+click (614, 152) LMB
+Russian uppercase sfinv:crafting category 3 'СЛИТОК' page 1 / 1 items 16 / 16 selected -
+click (233, 68) LMB
+click (571, 273) LMB
+click (111, 68) LMB
+iron sfinv:crafting category 3 'СЛИТОК' page 1 / 1 items 16 / 16 selected default:steel_ingot
+click (775, 154) LMB
+click (614, 152) LMB
+click (817, 154) LMB
+mixed case sfinv:crafting category 3 'Железный слиток' page 1 / 1 items 1 / 1 selected default:steel_ingot
+PASS ru
+en sfinv:crafting category 1 '' page 1 / 15 items 42 / 607 selected -
+click (828, 74) LMB
+filter sfinv:crafting category 2 '' page 1 / 9 items 42 / 343 selected -
+click (893, 74) LMB
+filter sfinv:crafting category 3 '' page 1 / 3 items 42 / 85 selected -
+click (959, 74) LMB
+filter sfinv:crafting category 4 '' page 1 / 2 items 42 / 49 selected -
+click (1024, 74) LMB
+filter sfinv:crafting category 5 '' page 1 / 1 items 17 / 17 selected -
+click (1090, 74) LMB
+filter sfinv:crafting category 6 '' page 1 / 1 items 31 / 31 selected -
+click (762, 129) LMB
+filter sfinv:crafting category 7 '' page 1 / 1 items 7 / 7 selected -
+click (828, 129) LMB
+filter sfinv:crafting category 8 '' page 1 / 1 items 35 / 35 selected -
+click (893, 129) LMB
+filter sfinv:crafting category 9 '' page 1 / 1 items 2 / 2 selected -
+click (959, 129) LMB
+filter sfinv:crafting category 10 '' page 1 / 1 items 6 / 6 selected -
+click (1024, 129) LMB
+filter sfinv:crafting category 11 '' page 1 / 1 items 32 / 32 selected -
+click (309, 72) LMB
+click (762, 282) LMB
+pick on crafting luantorio_inventory:crafting category 11 '' page 1 / 1 items 32 / 32 selected dye:black
+click (473, 72) LMB
+click (828, 282) LMB
+pick on mods luantorio_inventory:crafting category 11 '' page 1 / 1 items 32 / 32 selected dye:blue
+click (636, 72) LMB
+click (893, 282) LMB
+pick on settings luantorio_inventory:crafting category 11 '' page 1 / 1 items 32 / 32 selected default:book
+click (145, 72) LMB
+click (893, 74) LMB
+click (820, 185) LMB
+English sfinv:crafting category 3 'ingot' page 1 / 1 items 16 / 16 selected default:book
+click (309, 72) LMB
+click (762, 413) LMB
+click (145, 72) LMB
+steel sfinv:crafting category 3 'ingot' page 1 / 1 items 16 / 16 selected luantorio:steel_ingot
+click (959, 74) LMB
+zero sfinv:crafting category 4 'ingot' page 1 / 1 items 0 / 0 selected luantorio:steel_ingot
+click (1036, 188) LMB
+clear sfinv:crafting category 4 '' page 1 / 2 items 42 / 49 selected luantorio:steel_ingot
+click (1090, 129) LMB
+extension sfinv:crafting category 12 '' page 1 / 4 items 42 / 148 selected luantorio:steel_ingot
+click (1081, 746) LMB
+next sfinv:crafting category 12 '' page 2 / 4 items 42 / 148 selected luantorio:steel_ingot
+click (1081, 746) LMB
+next sfinv:crafting category 12 '' page 3 / 4 items 42 / 148 selected luantorio:steel_ingot
+click (1081, 746) LMB
+next sfinv:crafting category 12 '' page 4 / 4 items 22 / 148 selected luantorio:steel_ingot
+click (820, 185) LMB
+click (1092, 188) LMB
+narrow sfinv:crafting category 12 'stair' page 1 / 3 items 42 / 111 selected luantorio:steel_ingot
+click (1081, 746) LMB
+replay sfinv:crafting category 12 'stair' page 2 / 3 items 42 / 111 selected luantorio:steel_ingot
+click (771, 746) LMB
+previous sfinv:crafting category 12 'stair' page 1 / 3 items 42 / 111 selected luantorio:steel_ingot
+click (1081, 746) LMB
+page two again sfinv:crafting category 12 'stair' page 2 / 3 items 42 / 111 selected luantorio:steel_ingot
+click (1081, 746) LMB
+last sfinv:crafting category 12 'stair' page 3 / 3 items 27 / 111 selected luantorio:steel_ingot
+click (309, 72) LMB
+click (893, 544) LMB
+click (145, 72) LMB
+select last sfinv:crafting category 12 'stair' page 3 / 3 items 27 / 111 selected stairs:stair_wood
+click (309, 72) LMB
+crafting luantorio_inventory:crafting category 12 'stair' page 3 / 3 items 27 / 111 selected stairs:stair_wood
+click (473, 72) LMB
+mods luantorio_inventory:mods category 12 'stair' page 3 / 3 items 27 / 111 selected stairs:stair_wood
+click (636, 72) LMB
+settings luantorio_inventory:settings category 12 'stair' page 3 / 3 items 27 / 111 selected stairs:stair_wood
+click (145, 72) LMB
+inventory sfinv:crafting category 12 'stair' page 3 / 3 items 27 / 111 selected stairs:stair_wood
+reopen sfinv:crafting category 12 'stair' page 3 / 3 items 27 / 111 selected stairs:stair_wood
+PASS en
+reconnect sfinv:crafting category 1 '' page 1 / 15 items 42 / 607 selected -
+click (1081, 746) LMB
+repeat next sfinv:crafting category 1 '' page 2 / 15 items 42 / 607 selected -
+click (1081, 746) LMB
+repeat next sfinv:crafting category 1 '' page 3 / 15 items 42 / 607 selected -
+click (1081, 746) LMB
+repeat next sfinv:crafting category 1 '' page 4 / 15 items 42 / 607 selected -
+click (1081, 746) LMB
+repeat next sfinv:crafting category 1 '' page 5 / 15 items 42 / 607 selected -
+click (771, 746) LMB
+repeat previous sfinv:crafting category 1 '' page 4 / 15 items 42 / 607 selected -
+click (771, 746) LMB
+repeat previous sfinv:crafting category 1 '' page 3 / 15 items 42 / 607 selected -
+click (771, 746) LMB
+repeat previous sfinv:crafting category 1 '' page 2 / 15 items 42 / 607 selected -
+click (771, 746) LMB
+repeat previous sfinv:crafting category 1 '' page 1 / 15 items 42 / 607 selected -
+click (309, 72) LMB
+click (1090, 675) LMB
+last cell after hover luantorio_inventory:crafting category 1 '' page 1 / 15 items 42 / 607 selected wool:black
+PASS reconnect
+COMPLETE

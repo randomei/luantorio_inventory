@@ -1,0 +1,64 @@
+PASS luantorio_inventory conflicts with unified_inventory. Enable only one inventory replacement.
+PASS luantorio_inventory conflicts with i3. Enable only one inventory replacement.
+Owner ready
+Owner enter inv02_pages:A 1
+Owner increment inv02_pages:A 1
+Owner invalid and hidden targets rejected
+Owner close inv02_pages:A 1
+Owner closed view rejected
+Owner increment inv02_pages:A 2
+Guest ready
+Guest enter inv02_pages:B 1
+Guest increment inv02_pages:B 1
+Guest cross-player events and context rejected
+Owner leave inv02_pages:A 1
+Owner enter inv02_pages:B 2
+Owner increment inv02_pages:B 3
+Owner armed
+Owner left
+Owner ready
+Owner previous connection rejected
+Owner old callback cancelled
+Guest increment inv02_pages:B 2
+Guest left
+PASS single dispatch, rejoin and cancellation
+Owner ready
+Owner native move with wear and metadata
+Owner enter inv02_pages:A 1
+Owner increment inv02_pages:A 1
+PASS restored SFINV and saved stacks
+COMPLETE
+2026-12-27 19:54:16: ACTION[Server]: INV02 Owner ready sfinv:crafting,mtg_craftguide:craftguide,inv02_pages:A,inv02_pages:B stacks intact
+2026-12-27 19:54:16: ACTION[Server]: INV02 Owner invalid workspace links rejected
+2026-12-27 19:54:16: ACTION[Server]: INV02 Owner live callback
+2026-12-27 19:54:17: ACTION[Server]: INV02 Owner enter inv02_pages:A 1
+2026-12-27 19:54:18: ACTION[Server]: INV02 Owner increment inv02_pages:A 1
+2026-12-27 19:54:18: ACTION[Server]: INV02 Owner invalid and hidden targets rejected
+2026-12-27 19:54:18: ACTION[Server]: INV02 Owner closed view rejected
+2026-12-27 19:54:18: ACTION[Server]: INV02 Owner close inv02_pages:A 1
+2026-12-27 19:54:19: ACTION[Server]: INV02 Owner increment inv02_pages:A 2
+2026-12-27 19:54:21: ACTION[Server]: INV02 Guest ready sfinv:crafting,mtg_craftguide:craftguide,inv02_pages:A,inv02_pages:B stacks intact
+2026-12-27 19:54:21: ACTION[Server]: INV02 Guest cross-player catalog click rejected
+2026-12-27 19:54:21: ACTION[Server]: INV02 Guest invalid workspace links rejected
+2026-12-27 19:54:21: ACTION[Server]: INV02 Guest live callback
+2026-12-27 19:54:22: ACTION[Server]: INV02 Guest enter inv02_pages:B 1
+2026-12-27 19:54:23: ACTION[Server]: INV02 Guest increment inv02_pages:B 1
+2026-12-27 19:54:23: ACTION[Server]: INV02 Guest cross-player events and context rejected
+2026-12-27 19:54:24: ACTION[Server]: INV02 Owner leave inv02_pages:A 1
+2026-12-27 19:54:24: ACTION[Server]: INV02 Owner enter inv02_pages:B 2
+2026-12-27 19:54:24: ACTION[Server]: INV02 Owner increment inv02_pages:B 3
+2026-12-27 19:54:25: ACTION[Server]: INV02 Owner armed
+2026-12-27 19:54:25: ACTION[Server]: INV02 Owner left
+2026-12-27 19:54:26: ACTION[Server]: INV02 Owner ready sfinv:crafting,mtg_craftguide:craftguide,inv02_pages:A,inv02_pages:B stacks intact
+2026-12-27 19:54:26: ACTION[Server]: INV02 Owner invalid workspace links rejected
+2026-12-27 19:54:26: ACTION[Server]: INV02 Owner previous connection rejected
+2026-12-27 19:54:26: ACTION[Server]: INV02 Owner live callback
+2026-12-27 19:54:31: ACTION[Server]: INV02 Owner old callback cancelled
+2026-12-27 19:54:31: ACTION[Server]: INV02 Guest increment inv02_pages:B 2
+2026-12-27 19:54:32: ACTION[Server]: INV02 Guest left
+2026-12-27 19:54:32: ACTION[Server]: INV02 Owner left
+2026-12-27 19:54:33: ACTION[Server]: INV02 Owner ready sfinv:crafting,mtg_craftguide:craftguide,inv02_pages:A,inv02_pages:B stacks intact
+2026-12-27 19:54:35: ACTION[Server]: INV02 Owner native move with wear and metadata
+2026-12-27 19:54:36: ACTION[Server]: INV02 Owner enter inv02_pages:A 1
+2026-12-27 19:54:36: ACTION[Server]: INV02 Owner increment inv02_pages:A 1
+2026-12-27 19:54:36: ACTION[Server]: INV02 Owner left

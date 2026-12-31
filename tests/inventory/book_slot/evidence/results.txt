@@ -1,0 +1,269 @@
+Inv900x640s100 unit 52.95 book (293, 283, 313, 303) slot (288, 309)
+before grid opens 0 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (439, 309) LMB
+unavailable grid opens 0 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (303, 293) LMB
+book center held=False default:stick opens 1 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (262, 468) LMB
+return grid opens 1 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (222, 471) LMB
+click (303, 293) LMB
+book center held=True default:stick opens 2 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (262, 468) LMB
+return grid opens 2 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (294, 293) LMB
+book left held=False default:stick opens 3 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (262, 468) LMB
+return grid opens 3 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (222, 471) LMB
+click (294, 293) LMB
+book left held=True default:stick opens 4 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (262, 468) LMB
+return grid opens 4 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (303, 302) LMB
+book bottom held=False default:stick opens 5 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (262, 468) LMB
+return grid opens 5 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (222, 471) LMB
+click (303, 302) LMB
+book bottom held=True default:stick opens 6 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (262, 468) LMB
+return grid opens 6 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (288, 309) LMB
+empty stack grid opens 6 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (222, 471) LMB
+click (288, 309) LMB
+place stack grid opens 6 moves 1 {'craft': {'2': 'default:coal_lump', '5': 'default:stick 5'}, 'craftpreview': {'1': 'default:torch 4'}}
+click (288, 309) LMB
+click (222, 471) LMB
+remove stack grid opens 6 moves 2 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (291, 293) LMB
+empty left grid opens 6 moves 2 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (222, 471) LMB
+click (291, 293) LMB
+place left grid opens 6 moves 3 {'craft': {'2': 'default:coal_lump', '5': 'default:stick 5'}, 'craftpreview': {'1': 'default:torch 4'}}
+click (288, 309) LMB
+click (222, 471) LMB
+remove left grid opens 6 moves 4 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (303, 305) LMB
+empty below grid opens 6 moves 4 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (222, 471) LMB
+click (303, 305) LMB
+place below grid opens 6 moves 5 {'craft': {'2': 'default:coal_lump', '5': 'default:stick 5'}, 'craftpreview': {'1': 'default:torch 4'}}
+click (288, 309) LMB
+click (222, 471) LMB
+remove below grid opens 6 moves 6 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (288, 309) LMB
+empty single grid opens 6 moves 6 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (222, 471) LMB
+click (288, 309) RMB
+place single grid opens 6 moves 7 {'craft': {'2': 'default:coal_lump', '5': 'default:stick'}, 'craftpreview': {'1': 'default:torch 4'}, 'main': {'1': 'default:stick 4'}}
+click (222, 471) LMB
+click (288, 309) LMB
+click (222, 471) LMB
+remove single grid opens 6 moves 8 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (439, 309) LMB
+final grid opens 6 moves 8 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+PASS Inv900x640s100
+Inv900x640s125 unit 65.9 book (255, 274, 280, 299) slot (249, 307)
+before grid opens 0 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (437, 307) LMB
+unavailable grid opens 0 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (267, 286) LMB
+book center held=False default:stick opens 1 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (216, 505) LMB
+return grid opens 1 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (167, 508) LMB
+click (267, 286) LMB
+book center held=True default:stick opens 2 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (216, 505) LMB
+return grid opens 2 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (256, 286) LMB
+book left held=False default:stick opens 3 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (216, 505) LMB
+return grid opens 3 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (167, 508) LMB
+click (256, 286) LMB
+book left held=True default:stick opens 4 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (216, 505) LMB
+return grid opens 4 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (267, 298) LMB
+book bottom held=False default:stick opens 5 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (216, 505) LMB
+return grid opens 5 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (167, 508) LMB
+click (267, 298) LMB
+book bottom held=True default:stick opens 6 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (216, 505) LMB
+return grid opens 6 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (249, 307) LMB
+empty stack grid opens 6 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (167, 508) LMB
+click (249, 307) LMB
+place stack grid opens 6 moves 1 {'craft': {'2': 'default:coal_lump', '5': 'default:stick 5'}, 'craftpreview': {'1': 'default:torch 4'}}
+click (249, 307) LMB
+click (167, 508) LMB
+remove stack grid opens 6 moves 2 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (253, 286) LMB
+empty left grid opens 6 moves 2 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (167, 508) LMB
+click (253, 286) LMB
+place left grid opens 6 moves 3 {'craft': {'2': 'default:coal_lump', '5': 'default:stick 5'}, 'craftpreview': {'1': 'default:torch 4'}}
+click (249, 307) LMB
+click (167, 508) LMB
+remove left grid opens 6 moves 4 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (267, 301) LMB
+empty below grid opens 6 moves 4 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (167, 508) LMB
+click (267, 301) LMB
+place below grid opens 6 moves 5 {'craft': {'2': 'default:coal_lump', '5': 'default:stick 5'}, 'craftpreview': {'1': 'default:torch 4'}}
+click (249, 307) LMB
+click (167, 508) LMB
+remove below grid opens 6 moves 6 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (249, 307) LMB
+empty single grid opens 6 moves 6 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (167, 508) LMB
+click (249, 307) RMB
+place single grid opens 6 moves 7 {'craft': {'2': 'default:coal_lump', '5': 'default:stick'}, 'craftpreview': {'1': 'default:torch 4'}, 'main': {'1': 'default:stick 4'}}
+click (167, 508) LMB
+click (249, 307) LMB
+click (167, 508) LMB
+remove single grid opens 6 moves 8 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (437, 307) LMB
+final grid opens 6 moves 8 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+PASS Inv900x640s125
+Inv1200x820s100 unit 52.95 book (443, 373, 463, 393) slot (438, 399)
+before grid opens 0 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (589, 399) LMB
+unavailable grid opens 0 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (453, 383) LMB
+book center held=False default:stick opens 1 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (412, 558) LMB
+return grid opens 1 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (372, 561) LMB
+click (453, 383) LMB
+book center held=True default:stick opens 2 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (412, 558) LMB
+return grid opens 2 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (444, 383) LMB
+book left held=False default:stick opens 3 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (412, 558) LMB
+return grid opens 3 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (372, 561) LMB
+click (444, 383) LMB
+book left held=True default:stick opens 4 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (412, 558) LMB
+return grid opens 4 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (453, 392) LMB
+book bottom held=False default:stick opens 5 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (412, 558) LMB
+return grid opens 5 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (372, 561) LMB
+click (453, 392) LMB
+book bottom held=True default:stick opens 6 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (412, 558) LMB
+return grid opens 6 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (438, 399) LMB
+empty stack grid opens 6 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (372, 561) LMB
+click (438, 399) LMB
+place stack grid opens 6 moves 1 {'craft': {'2': 'default:coal_lump', '5': 'default:stick 5'}, 'craftpreview': {'1': 'default:torch 4'}}
+click (438, 399) LMB
+click (372, 561) LMB
+remove stack grid opens 6 moves 2 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (441, 383) LMB
+empty left grid opens 6 moves 2 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (372, 561) LMB
+click (441, 383) LMB
+place left grid opens 6 moves 3 {'craft': {'2': 'default:coal_lump', '5': 'default:stick 5'}, 'craftpreview': {'1': 'default:torch 4'}}
+click (438, 399) LMB
+click (372, 561) LMB
+remove left grid opens 6 moves 4 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (453, 395) LMB
+empty below grid opens 6 moves 4 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (372, 561) LMB
+click (453, 395) LMB
+place below grid opens 6 moves 5 {'craft': {'2': 'default:coal_lump', '5': 'default:stick 5'}, 'craftpreview': {'1': 'default:torch 4'}}
+click (438, 399) LMB
+click (372, 561) LMB
+remove below grid opens 6 moves 6 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (438, 399) LMB
+empty single grid opens 6 moves 6 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (372, 561) LMB
+click (438, 399) RMB
+place single grid opens 6 moves 7 {'craft': {'2': 'default:coal_lump', '5': 'default:stick'}, 'craftpreview': {'1': 'default:torch 4'}, 'main': {'1': 'default:stick 4'}}
+click (372, 561) LMB
+click (438, 399) LMB
+click (372, 561) LMB
+remove single grid opens 6 moves 8 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (589, 399) LMB
+final grid opens 6 moves 8 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+PASS Inv1200x820s100
+Inv1200x820s125 unit 65.9 book (405, 364, 430, 389) slot (399, 397)
+before grid opens 0 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (587, 397) LMB
+unavailable grid opens 0 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (417, 376) LMB
+book center held=False default:stick opens 1 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (366, 595) LMB
+return grid opens 1 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (317, 598) LMB
+click (417, 376) LMB
+book center held=True default:stick opens 2 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (366, 595) LMB
+return grid opens 2 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (406, 376) LMB
+book left held=False default:stick opens 3 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (366, 595) LMB
+return grid opens 3 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (317, 598) LMB
+click (406, 376) LMB
+book left held=True default:stick opens 4 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (366, 595) LMB
+return grid opens 4 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (417, 388) LMB
+book bottom held=False default:stick opens 5 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (366, 595) LMB
+return grid opens 5 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (317, 598) LMB
+click (417, 388) LMB
+book bottom held=True default:stick opens 6 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (366, 595) LMB
+return grid opens 6 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (399, 397) LMB
+empty stack grid opens 6 moves 0 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (317, 598) LMB
+click (399, 397) LMB
+place stack grid opens 6 moves 1 {'craft': {'2': 'default:coal_lump', '5': 'default:stick 5'}, 'craftpreview': {'1': 'default:torch 4'}}
+click (399, 397) LMB
+click (317, 598) LMB
+remove stack grid opens 6 moves 2 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (403, 376) LMB
+empty left grid opens 6 moves 2 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (317, 598) LMB
+click (403, 376) LMB
+place left grid opens 6 moves 3 {'craft': {'2': 'default:coal_lump', '5': 'default:stick 5'}, 'craftpreview': {'1': 'default:torch 4'}}
+click (399, 397) LMB
+click (317, 598) LMB
+remove left grid opens 6 moves 4 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (417, 391) LMB
+empty below grid opens 6 moves 4 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (317, 598) LMB
+click (417, 391) LMB
+place below grid opens 6 moves 5 {'craft': {'2': 'default:coal_lump', '5': 'default:stick 5'}, 'craftpreview': {'1': 'default:torch 4'}}
+click (399, 397) LMB
+click (317, 598) LMB
+remove below grid opens 6 moves 6 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (399, 397) LMB
+empty single grid opens 6 moves 6 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (317, 598) LMB
+click (399, 397) RMB
+place single grid opens 6 moves 7 {'craft': {'2': 'default:coal_lump', '5': 'default:stick'}, 'craftpreview': {'1': 'default:torch 4'}, 'main': {'1': 'default:stick 4'}}
+click (317, 598) LMB
+click (399, 397) LMB
+click (317, 598) LMB
+remove single grid opens 6 moves 8 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+click (587, 397) LMB
+final grid opens 6 moves 8 {'craft': {'2': 'default:coal_lump'}, 'main': {'1': 'default:stick 5'}}
+PASS Inv1200x820s125
+COMPLETE

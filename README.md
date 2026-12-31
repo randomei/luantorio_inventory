@@ -36,6 +36,8 @@ When an item has several manual recipes, the catalog prefers one you can make wi
 
 On **Inventory**, if you have the `give` or `creative` privilege, left-click a catalog item to receive one full stack. For tools this is usually one item. If the stack won’t fit, you’ll see a message and receive nothing. Your crafting grid stays intact. To prepare a recipe, use **Place Recipe** on Crafting.
 
+See the [architecture](docs/architecture/inventory.md), [interface concept](docs/architecture/inventory-concept.md) and [verification reports](tests/inventory).
+
 ## Guided crafting and recipe book
 
 Without either privilege, click a catalog item on Inventory to prepare one craft with the ingredients you have. Pink slots show what’s missing. Click **Refresh recipe** at the top right of the grid to fill them from your inventory without switching recipes. Click the small book to look up an ingredient or place a stack anywhere else in its slot. Remove items outlined in red. Collect the result once the pink preview disappears.

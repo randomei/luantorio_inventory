@@ -1,0 +1,89 @@
+Testing sfinv
+en {'enabled': True, 'saved': '', 'tab': 'sfinv:crafting', 'user': 'Body', 'visible': False}
+click (501, 22) LMB
+en {'enabled': True, 'saved': '', 'tab': 'luantorio:character', 'user': 'Body', 'visible': False}
+click (370, 140) LMB
+en {'enabled': True, 'saved': 'on', 'tab': 'luantorio:character', 'user': 'Body', 'visible': True}
+en {'enabled': True, 'saved': 'off', 'tab': 'luantorio:character', 'user': 'Body', 'visible': False}
+en {'enabled': True, 'saved': 'on', 'tab': 'luantorio:character', 'user': 'Body', 'visible': True}
+click (370, 140) LMB
+en {'enabled': True, 'saved': 'off', 'tab': 'luantorio:character', 'user': 'Body', 'visible': False}
+click (370, 140) LMB
+en {'enabled': True, 'saved': 'on', 'tab': 'luantorio:character', 'user': 'Body', 'visible': True}
+PASS body, checkbox, /mtgbodyfp, native grid en
+PASS en
+rejoin {'enabled': True, 'saved': 'on', 'tab': 'sfinv:crafting', 'user': 'Body', 'visible': True}
+click (501, 22) LMB
+rejoin {'enabled': True, 'saved': 'on', 'tab': 'luantorio:character', 'user': 'Body', 'visible': True}
+PASS rejoin
+COMPLETE
+Testing inventory
+en {'enabled': True, 'query': '', 'saved': '', 'shortcut': '', 'tab': 'sfinv:crafting', 'user': 'Body', 'visible': False}
+click (608, 72) LMB
+en {'enabled': True, 'hand': 0, 'query': '', 'row': 1, 'saved': '', 'shortcut': '', 'tab': 'luantorio_inventory:mods', 'user': 'Body', 'visible': False}
+click (487, 208) LMB
+en {'enabled': True, 'query': '', 'saved': '', 'shortcut': 'disabled', 'tab': 'luantorio_offhand:settings', 'user': 'Body', 'visible': False}
+click (147, 137) LMB
+en {'enabled': True, 'hand': 0, 'query': '', 'row': 1, 'saved': '', 'shortcut': 'disabled', 'tab': 'luantorio_inventory:mods', 'user': 'Body', 'visible': False}
+click (487, 271) LMB
+en {'enabled': True, 'query': '', 'saved': '', 'shortcut': 'disabled', 'tab': 'luantorio:character', 'user': 'Body', 'visible': False}
+click (131, 226) LMB
+en {'enabled': True, 'query': '', 'saved': 'on', 'shortcut': 'disabled', 'tab': 'luantorio:character', 'user': 'Body', 'visible': True}
+en {'enabled': True, 'query': '', 'saved': 'off', 'shortcut': 'disabled', 'tab': 'luantorio:character', 'user': 'Body', 'visible': False}
+en {'enabled': True, 'query': '', 'saved': 'on', 'shortcut': 'disabled', 'tab': 'luantorio:character', 'user': 'Body', 'visible': True}
+click (131, 226) LMB
+en {'enabled': True, 'query': '', 'saved': 'off', 'shortcut': 'disabled', 'tab': 'luantorio:character', 'user': 'Body', 'visible': False}
+click (131, 226) LMB
+en {'enabled': True, 'query': '', 'saved': 'on', 'shortcut': 'disabled', 'tab': 'luantorio:character', 'user': 'Body', 'visible': True}
+click (820, 185) LMB
+en {'enabled': True, 'query': 'torch', 'saved': 'on', 'shortcut': 'disabled', 'tab': 'luantorio:character', 'user': 'Body', 'visible': True}
+click (147, 137) LMB
+en {'enabled': True, 'hand': 0, 'query': 'torch', 'row': 1, 'saved': 'on', 'shortcut': 'disabled', 'tab': 'luantorio_inventory:mods', 'user': 'Body', 'visible': True}
+click (174, 72) LMB
+en {'enabled': True, 'query': 'torch', 'saved': 'on', 'shortcut': 'disabled', 'tab': 'sfinv:crafting', 'user': 'Body', 'visible': True}
+PASS body, checkbox, /mtgbodyfp, native grid en
+PASS en
+rejoin {'enabled': True, 'query': '', 'saved': 'on', 'shortcut': 'disabled', 'tab': 'sfinv:crafting', 'user': 'Body', 'visible': True}
+click (608, 72) LMB
+rejoin {'enabled': True, 'hand': 0, 'query': '', 'row': 1, 'saved': 'on', 'shortcut': 'disabled', 'tab': 'luantorio_inventory:mods', 'user': 'Body', 'visible': True}
+click (487, 208) LMB
+rejoin {'enabled': True, 'query': '', 'saved': 'on', 'shortcut': 'disabled', 'tab': 'luantorio_offhand:settings', 'user': 'Body', 'visible': True}
+click (147, 137) LMB
+rejoin {'enabled': True, 'hand': 0, 'query': '', 'row': 1, 'saved': 'on', 'shortcut': 'disabled', 'tab': 'luantorio_inventory:mods', 'user': 'Body', 'visible': True}
+click (487, 271) LMB
+rejoin {'enabled': True, 'query': '', 'saved': 'on', 'shortcut': 'disabled', 'tab': 'luantorio:character', 'user': 'Body', 'visible': True}
+PASS rejoin
+ru {'enabled': True, 'query': '', 'saved': '', 'shortcut': '', 'tab': 'sfinv:crafting', 'user': 'Russian', 'visible': False}
+click (608, 72) LMB
+ru {'enabled': True, 'hand': 0, 'query': '', 'row': 1, 'saved': '', 'shortcut': '', 'tab': 'luantorio_inventory:mods', 'user': 'Russian', 'visible': False}
+click (487, 271) LMB
+ru {'enabled': True, 'query': '', 'saved': '', 'shortcut': '', 'tab': 'luantorio:character', 'user': 'Russian', 'visible': False}
+click (131, 226) LMB
+ru {'enabled': True, 'query': '', 'saved': 'on', 'shortcut': '', 'tab': 'luantorio:character', 'user': 'Russian', 'visible': True}
+ru {'enabled': True, 'query': '', 'saved': 'off', 'shortcut': '', 'tab': 'luantorio:character', 'user': 'Russian', 'visible': False}
+ru {'enabled': True, 'query': '', 'saved': 'on', 'shortcut': '', 'tab': 'luantorio:character', 'user': 'Russian', 'visible': True}
+click (131, 226) LMB
+ru {'enabled': True, 'query': '', 'saved': 'off', 'shortcut': '', 'tab': 'luantorio:character', 'user': 'Russian', 'visible': False}
+click (131, 226) LMB
+ru {'enabled': True, 'query': '', 'saved': 'on', 'shortcut': '', 'tab': 'luantorio:character', 'user': 'Russian', 'visible': True}
+click (820, 185) LMB
+ru {'enabled': True, 'query': 'torch', 'saved': 'on', 'shortcut': '', 'tab': 'luantorio:character', 'user': 'Russian', 'visible': True}
+click (147, 137) LMB
+ru {'enabled': True, 'hand': 0, 'query': 'torch', 'row': 1, 'saved': 'on', 'shortcut': '', 'tab': 'luantorio_inventory:mods', 'user': 'Russian', 'visible': True}
+click (174, 72) LMB
+ru {'enabled': True, 'query': 'torch', 'saved': 'on', 'shortcut': '', 'tab': 'sfinv:crafting', 'user': 'Russian', 'visible': True}
+PASS body, checkbox, /mtgbodyfp, native grid ru
+PASS ru
+COMPLETE
+Testing no-pack
+en {'enabled': False, 'query': '', 'saved': '', 'shortcut': '', 'tab': 'sfinv:crafting', 'user': 'Body'}
+click (608, 72) LMB
+en {'enabled': False, 'hand': 0, 'query': '', 'saved': '', 'shortcut': '', 'tab': 'luantorio_inventory:mods', 'user': 'Body'}
+PASS en
+COMPLETE
+Testing no-adapter
+en {'enabled': False, 'query': '', 'saved': '', 'shortcut': '', 'tab': 'sfinv:crafting', 'user': 'Body'}
+click (608, 72) LMB
+en {'enabled': False, 'hand': 0, 'query': '', 'saved': '', 'shortcut': '', 'tab': 'luantorio_inventory:mods', 'user': 'Body'}
+PASS en
+COMPLETE

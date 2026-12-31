@@ -1,0 +1,150 @@
+combined {'at': {'10': 'main10', '11': 'main11', '12': 'main12', '13': 'main13', '14': 'main14', '15': 'main15', '16': 'main16', '17': 'main17', '18': 'main18', '9': 'main9'}, 'children': {'body': 5, 'hand': 0, 'wield': 0}, 'indices': [1, 2, 3, 4, 5, 6], 'layers': ['character.png', 'blank.png', 'blank.png'], 'live': 'luantorio_character_3darmor_head.b3d', 'moves': 0, 'preview': '3d_armor_character.b3d', 'user': 'Gear', 'vetoes': 0}
+click (194, 456) LMB
+click (115, 154) LMB
+combined 10 to armor1 {'10': 'main10', '11': 'main11', '12': 'main12', '13': 'main13', '14': 'main14', '15': 'main15', '16': 'main16', '17': 'main17', '18': 'main18', '9': 'main9'} [1, 2, 3, 4, 5, 6] 0 0 {'body': 5, 'hand': 0, 'wield': 0}
+click (509, 456) LMB
+click (115, 154) LMB
+combined boots at first index {'10': 'main10', '11': 'main11', '12': 'main12', '13': 'main13', '14': 'armor4', '15': 'main15', '16': 'main16', '17': 'main17', '18': 'main18', '9': 'main9'} [4, 1, 2, 3, 5, 6] 1 0 {'body': 5, 'hand': 0, 'wield': 0}
+click (273, 456) LMB
+click (115, 154) LMB
+combined 11 to armor1 {'10': 'main10', '11': 'armor1', '12': 'main12', '13': 'main13', '14': 'armor4', '15': 'main15', '16': 'main16', '17': 'main17', '18': 'main18', '9': 'main9'} [4, 1, 2, 3, 5, 6] 2 0 {'body': 5, 'hand': 0, 'wield': 0}
+click (351, 456) LMB
+click (115, 225) LMB
+combined 12 to armor2 {'10': 'main10', '11': 'armor1', '12': 'armor2', '13': 'main13', '14': 'armor4', '15': 'main15', '16': 'main16', '17': 'main17', '18': 'main18', '9': 'main9'} [4, 1, 2, 3, 5, 6] 3 0 {'body': 5, 'hand': 0, 'wield': 0}
+click (430, 456) LMB
+click (115, 296) LMB
+combined 13 to armor3 {'10': 'main10', '11': 'armor1', '12': 'armor2', '13': 'armor3', '14': 'armor4', '15': 'main15', '16': 'main16', '17': 'main17', '18': 'main18', '9': 'main9'} [4, 1, 2, 3, 5, 6] 4 0 {'body': 5, 'hand': 0, 'wield': 0}
+click (587, 456) LMB
+click (300, 225) LMB
+combined shield at sixth index {'10': 'main10', '11': 'armor1', '12': 'armor2', '13': 'armor3', '14': 'armor4', '15': 'armor5', '16': 'main16', '17': 'main17', '18': 'main18', '9': 'main9'} [4, 1, 2, 3, 6, 5] 5 0 {'body': 5, 'hand': 0, 'wield': 0}
+click (666, 456) LMB
+click (300, 225) LMB
+combined 16 to armor6 {'10': 'main10', '11': 'armor1', '12': 'armor2', '13': 'armor3', '14': 'armor4', '15': 'armor5', '16': 'main16', '17': 'main17', '18': 'main18', '9': 'main9'} [4, 1, 2, 3, 6, 5] 5 0 {'body': 5, 'hand': 0, 'wield': 0}
+click (666, 456) LMB
+click (115, 154) LMB
+combined 16 to armor1 {'10': 'main10', '11': 'main16', '12': 'armor2', '13': 'armor3', '14': 'armor4', '15': 'armor5', '16': 'armor1', '17': 'main17', '18': 'main18', '9': 'main9'} [4, 1, 2, 3, 6, 5] 7 0 {'body': 5, 'hand': 0, 'wield': 0}
+click (194, 456) LMB
+click (300, 368) LMB
+combined 10 to hand {'10': 'main10', '11': 'main16', '12': 'armor2', '13': 'armor3', '14': 'armor4', '15': 'armor5', '16': 'armor1', '17': 'main17', '18': 'main18', '9': 'main9'} [4, 1, 2, 3, 6, 5] 7 1 {'body': 5, 'hand': 0, 'wield': 0}
+click (194, 534) LMB
+click (300, 368) LMB
+combined 18 to hand {'10': 'main10', '11': 'main16', '12': 'armor2', '13': 'armor3', '14': 'armor4', '15': 'armor5', '16': 'armor1', '17': 'main17', '18': 'main18', '9': 'main9'} [4, 1, 2, 3, 6, 5] 7 1 {'body': 5, 'hand': 0, 'wield': 0}
+click (115, 456) LMB
+click (300, 368) LMB
+combined 9 to hand {'10': 'main10', '11': 'main16', '12': 'armor2', '13': 'armor3', '14': 'armor4', '15': 'armor5', '16': 'armor1', '17': 'main17', '18': 'main18', '9': 'hand'} [4, 1, 2, 3, 6, 5] 8 1 {'body': 5, 'hand': 1, 'wield': 0}
+click (115, 534) LMB
+click (300, 368) LMB
+combined 17 to hand {'10': 'main10', '11': 'main16', '12': 'armor2', '13': 'armor3', '14': 'armor4', '15': 'armor5', '16': 'armor1', '17': 'hand', '18': 'main18', '9': 'main17'} [4, 1, 2, 3, 6, 5] 10 1 {'body': 5, 'hand': 1, 'wield': 0}
+click (300, 368) LMB
+combined Shift return 17 {'10': 'main10', '11': 'main16', '12': 'armor2', '13': 'armor3', '14': 'armor4', '15': 'armor5', '16': 'armor1', '17': 'main1', '18': 'main18', '9': 'main17'} [4, 1, 2, 3, 6, 5] 11 1 {'body': 5, 'hand': 0, 'wield': 1}
+click (115, 154) LMB
+click (273, 456) LMB
+combined 16 to main11 {'10': 'main10', '11': 'main16', '12': 'armor2', '13': 'armor3', '14': 'armor4', '15': 'armor5', '16': 'main11', '17': 'main1', '18': 'main18', '9': 'main17'} [4, 1, 2, 3, 6, 5] 12 1 {'body': 5, 'hand': 0, 'wield': 1}
+click (115, 225) LMB
+combined Shift return 12 {'10': 'main10', '11': 'main16', '12': 'main2', '13': 'armor3', '14': 'armor4', '15': 'armor5', '16': 'main11', '17': 'main1', '18': 'main18', '9': 'main17'} [4, 1, 2, 3, 6, 5] 13 1 {'body': 5, 'hand': 0, 'wield': 1}
+click (115, 296) LMB
+click (430, 456) LMB
+combined 13 to main13 {'10': 'main10', '11': 'main16', '12': 'main2', '13': 'main13', '14': 'armor4', '15': 'armor5', '16': 'main11', '17': 'main1', '18': 'main18', '9': 'main17'} [4, 1, 2, 3, 6, 5] 14 1 {'body': 5, 'hand': 0, 'wield': 1}
+click (115, 367) LMB
+click (509, 456) LMB
+combined 14 to main14 {'10': 'main10', '11': 'main16', '12': 'main2', '13': 'main13', '14': 'main14', '15': 'armor5', '16': 'main11', '17': 'main1', '18': 'main18', '9': 'main17'} [1, 2, 3, 4, 6, 5] 15 1 {'body': 5, 'hand': 0, 'wield': 1}
+click (300, 154) LMB
+click (587, 456) LMB
+combined 15 to main15 {'10': 'main10', '11': 'main16', '12': 'main2', '13': 'main13', '14': 'main14', '15': 'main15', '16': 'main11', '17': 'main1', '18': 'main18', '9': 'main17'} [1, 2, 3, 4, 5, 6] 16 1 {'body': 5, 'hand': 0, 'wield': 1}
+combined removed {'10': 'main10', '11': 'main16', '12': 'main2', '13': 'main13', '14': 'main14', '15': 'main15', '16': 'main11', '17': 'main1', '18': 'main18', '9': 'main17'} [1, 2, 3, 4, 5, 6] 16 1 {'body': 5, 'hand': 0, 'wield': 1}
+click (194, 456) LMB
+combined shift main to craft {'10': 'craft1', '11': 'main16', '12': 'main2', '13': 'main13', '14': 'main14', '15': 'main15', '16': 'main11', '17': 'main1', '18': 'main18', '9': 'main17'} [1, 2, 3, 4, 5, 6] 17 1 {'body': 5, 'hand': 0, 'wield': 1}
+click (389, 154) LMB
+combined shift craft to main {'10': 'main3', '11': 'main16', '12': 'main2', '13': 'main13', '14': 'main14', '15': 'main15', '16': 'main11', '17': 'main1', '18': 'main18', '9': 'main17'} [1, 2, 3, 4, 5, 6] 18 1 {'body': 5, 'hand': 0, 'wield': 1}
+PASS exact wear, metadata, counts and live preview combined
+PASS combined
+COMPLETE
+armor {'at': {'10': 'main10', '11': 'main11', '12': 'main12', '13': 'main13', '14': 'main14', '15': 'main15', '16': 'main16', '17': 'main17', '18': 'main18', '9': 'main9'}, 'children': {'body': 0, 'hand': 0, 'wield': 0}, 'indices': [1, 2, 3, 4, 5, 6], 'layers': ['character.png', 'blank.png', 'blank.png'], 'live': '3d_armor_character.b3d', 'moves': 0, 'preview': '3d_armor_character.b3d', 'user': 'Gear', 'vetoes': 0}
+click (115, 456) LMB
+click (300, 368) LMB
+armor 9 to hand {'10': 'main10', '11': 'main11', '12': 'main12', '13': 'main13', '14': 'main14', '15': 'main15', '16': 'main16', '17': 'main17', '18': 'main18', '9': 'main9'} [1, 2, 3, 4, 5, 6] 0 0 {'body': 0, 'hand': 0, 'wield': 0}
+click (194, 456) LMB
+click (115, 154) LMB
+armor 10 to armor1 {'10': 'main10', '11': 'main11', '12': 'main12', '13': 'main13', '14': 'main14', '15': 'main15', '16': 'main16', '17': 'main17', '18': 'main18', '9': 'main9'} [1, 2, 3, 4, 5, 6] 0 0 {'body': 0, 'hand': 0, 'wield': 0}
+click (509, 456) LMB
+click (115, 154) LMB
+armor boots at first index {'10': 'main10', '11': 'main11', '12': 'main12', '13': 'main13', '14': 'armor4', '15': 'main15', '16': 'main16', '17': 'main17', '18': 'main18', '9': 'main9'} [4, 1, 2, 3, 5, 6] 1 0 {'body': 0, 'hand': 0, 'wield': 0}
+click (273, 456) LMB
+click (115, 154) LMB
+armor 11 to armor1 {'10': 'main10', '11': 'armor1', '12': 'main12', '13': 'main13', '14': 'armor4', '15': 'main15', '16': 'main16', '17': 'main17', '18': 'main18', '9': 'main9'} [4, 1, 2, 3, 5, 6] 2 0 {'body': 0, 'hand': 0, 'wield': 0}
+click (351, 456) LMB
+click (115, 225) LMB
+armor 12 to armor2 {'10': 'main10', '11': 'armor1', '12': 'armor2', '13': 'main13', '14': 'armor4', '15': 'main15', '16': 'main16', '17': 'main17', '18': 'main18', '9': 'main9'} [4, 1, 2, 3, 5, 6] 3 0 {'body': 0, 'hand': 0, 'wield': 0}
+click (430, 456) LMB
+click (115, 296) LMB
+armor 13 to armor3 {'10': 'main10', '11': 'armor1', '12': 'armor2', '13': 'armor3', '14': 'armor4', '15': 'main15', '16': 'main16', '17': 'main17', '18': 'main18', '9': 'main9'} [4, 1, 2, 3, 5, 6] 4 0 {'body': 0, 'hand': 0, 'wield': 0}
+click (587, 456) LMB
+click (300, 225) LMB
+armor shield at sixth index {'10': 'main10', '11': 'armor1', '12': 'armor2', '13': 'armor3', '14': 'armor4', '15': 'armor5', '16': 'main16', '17': 'main17', '18': 'main18', '9': 'main9'} [4, 1, 2, 3, 6, 5] 5 0 {'body': 0, 'hand': 0, 'wield': 0}
+click (666, 456) LMB
+click (300, 225) LMB
+armor 16 to armor6 {'10': 'main10', '11': 'armor1', '12': 'armor2', '13': 'armor3', '14': 'armor4', '15': 'armor5', '16': 'main16', '17': 'main17', '18': 'main18', '9': 'main9'} [4, 1, 2, 3, 6, 5] 5 0 {'body': 0, 'hand': 0, 'wield': 0}
+click (666, 456) LMB
+click (115, 154) LMB
+armor 16 to armor1 {'10': 'main10', '11': 'main16', '12': 'armor2', '13': 'armor3', '14': 'armor4', '15': 'armor5', '16': 'armor1', '17': 'main17', '18': 'main18', '9': 'main9'} [4, 1, 2, 3, 6, 5] 7 0 {'body': 0, 'hand': 0, 'wield': 0}
+click (115, 154) LMB
+click (273, 456) LMB
+armor 16 to main11 {'10': 'main10', '11': 'main16', '12': 'armor2', '13': 'armor3', '14': 'armor4', '15': 'armor5', '16': 'main11', '17': 'main17', '18': 'main18', '9': 'main9'} [4, 1, 2, 3, 6, 5] 8 0 {'body': 0, 'hand': 0, 'wield': 0}
+click (115, 225) LMB
+armor Shift return 12 {'10': 'main10', '11': 'main16', '12': 'main1', '13': 'armor3', '14': 'armor4', '15': 'armor5', '16': 'main11', '17': 'main17', '18': 'main18', '9': 'main9'} [4, 1, 2, 3, 6, 5] 9 0 {'body': 0, 'hand': 0, 'wield': 0}
+click (115, 296) LMB
+click (430, 456) LMB
+armor 13 to main13 {'10': 'main10', '11': 'main16', '12': 'main1', '13': 'main13', '14': 'armor4', '15': 'armor5', '16': 'main11', '17': 'main17', '18': 'main18', '9': 'main9'} [4, 1, 2, 3, 6, 5] 10 0 {'body': 0, 'hand': 0, 'wield': 0}
+click (115, 367) LMB
+click (509, 456) LMB
+armor 14 to main14 {'10': 'main10', '11': 'main16', '12': 'main1', '13': 'main13', '14': 'main14', '15': 'armor5', '16': 'main11', '17': 'main17', '18': 'main18', '9': 'main9'} [1, 2, 3, 4, 6, 5] 11 0 {'body': 0, 'hand': 0, 'wield': 0}
+click (300, 154) LMB
+click (587, 456) LMB
+armor 15 to main15 {'10': 'main10', '11': 'main16', '12': 'main1', '13': 'main13', '14': 'main14', '15': 'main15', '16': 'main11', '17': 'main17', '18': 'main18', '9': 'main9'} [1, 2, 3, 4, 5, 6] 12 0 {'body': 0, 'hand': 0, 'wield': 0}
+armor removed {'10': 'main10', '11': 'main16', '12': 'main1', '13': 'main13', '14': 'main14', '15': 'main15', '16': 'main11', '17': 'main17', '18': 'main18', '9': 'main9'} [1, 2, 3, 4, 5, 6] 12 0 {'body': 0, 'hand': 0, 'wield': 0}
+PASS exact wear, metadata, counts and live preview armor
+PASS armor
+COMPLETE
+hand {'at': {'10': 'main10', '17': 'main17', '9': 'main9'}, 'children': {'body': 0, 'hand': 0, 'wield': 0}, 'indices': None, 'layers': ['character.png'], 'live': 'character.b3d', 'moves': 0, 'preview': 'character.b3d', 'user': 'Gear', 'vetoes': 0}
+click (115, 456) LMB
+click (115, 154) LMB
+hand 9 to armor1 {'10': 'main10', '17': 'main17', '9': 'main9'} None 0 0 {'body': 0, 'hand': 0, 'wield': 0}
+hand skin {'10': 'main10', '17': 'main17', '9': 'main9'} None 0 0 {'body': 0, 'hand': 0, 'wield': 0}
+click (194, 456) LMB
+click (300, 368) LMB
+hand 10 to hand {'10': 'main10', '17': 'main17', '9': 'main9'} None 0 1 {'body': 0, 'hand': 0, 'wield': 0}
+click (115, 456) LMB
+click (300, 368) LMB
+hand 9 to hand {'10': 'main10', '17': 'main17', '9': 'hand'} None 1 1 {'body': 0, 'hand': 1, 'wield': 0}
+click (115, 534) LMB
+click (300, 368) LMB
+hand 17 to hand {'10': 'main10', '17': 'hand', '9': 'main17'} None 3 1 {'body': 0, 'hand': 1, 'wield': 0}
+click (300, 368) LMB
+hand Shift return 17 {'10': 'main10', '17': 'main1', '9': 'main17'} None 4 1 {'body': 0, 'hand': 0, 'wield': 0}
+hand removed {'10': 'main10', '17': 'main1', '9': 'main17'} None 4 1 {'body': 0, 'hand': 0, 'wield': 0}
+PASS exact wear, metadata, counts and live preview hand
+PASS hand
+COMPLETE
+pack {'at': {'10': 'main10', '17': 'main17', '9': 'main9'}, 'children': {'body': 5, 'hand': 0, 'wield': 0}, 'indices': None, 'layers': ['character.png'], 'live': 'luantorio_character_mtg_head.b3d', 'moves': 0, 'preview': 'character.b3d', 'user': 'Gear', 'vetoes': 0}
+click (115, 456) LMB
+click (115, 154) LMB
+pack 9 to armor1 {'10': 'main10', '17': 'main17', '9': 'main9'} None 0 0 {'body': 5, 'hand': 0, 'wield': 0}
+click (115, 456) LMB
+click (300, 368) LMB
+pack 9 to hand {'10': 'main10', '17': 'main17', '9': 'main9'} None 0 0 {'body': 5, 'hand': 0, 'wield': 0}
+pack removed {'10': 'main10', '17': 'main17', '9': 'main9'} None 0 0 {'body': 5, 'hand': 0, 'wield': 0}
+PASS exact wear, metadata, counts and live preview pack
+PASS pack
+COMPLETE
+base {'at': {'10': 'main10', '17': 'main17', '9': 'main9'}, 'children': {'body': 0, 'hand': 0, 'wield': 0}, 'indices': None, 'layers': ['character.png'], 'live': 'character.b3d', 'moves': 0, 'preview': 'character.b3d', 'user': 'Gear', 'vetoes': 0}
+click (115, 456) LMB
+click (115, 154) LMB
+base 9 to armor1 {'10': 'main10', '17': 'main17', '9': 'main9'} None 0 0 {'body': 0, 'hand': 0, 'wield': 0}
+click (115, 456) LMB
+click (300, 368) LMB
+base 9 to hand {'10': 'main10', '17': 'main17', '9': 'main9'} None 0 0 {'body': 0, 'hand': 0, 'wield': 0}
+base skin {'10': 'main10', '17': 'main17', '9': 'main9'} None 0 0 {'body': 0, 'hand': 0, 'wield': 0}
+base removed {'10': 'main10', '17': 'main17', '9': 'main9'} None 0 0 {'body': 0, 'hand': 0, 'wield': 0}
+PASS exact wear, metadata, counts and live preview base
+PASS base
+COMPLETE

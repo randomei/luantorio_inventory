@@ -1,0 +1,22 @@
+2026-12-29 08:41:35: ACTION[Server]: INV03 ready InvRU
+2026-12-29 08:41:41: ACTION[Server]: INV03 discarded default:torch 20 from main
+2026-12-29 08:41:43: ACTION[Server]: INV03 ready Inv900x640s100
+2026-12-29 08:41:56: ACTION[Server]: INV03 discarded default:cobble 36 from main
+2026-12-29 08:41:57: ACTION[Server]: INV03 discarded default:apple 2 from main
+2026-12-29 08:41:58: ACTION[Server]: INV03 discarded bucket:bucket_empty from craft
+2026-12-29 08:41:59: ACTION[Server]: INV03 sample {"crafts":2,"discarded":39,"item":"default:apple 3","lists":{"main":{"1":"default:pick_steel","10":"default:copper_ingot 32","11":"default:gold_ingot 9","12":"luantorio:iron_gear 4","13":"luantorio:copper_wire 24","14":"luantorio:induction_coil 3","15":"luantorio:iron_rod 10","16":"luantorio:brass_tube 6","17":"default:coal_lump 14","18":"default:diamond 3","19":"default:mese_crystal 5","2":"default:axe_steel","26":"default:apple","3":"default:shovel_steel","31":"default:clay","32":"default:pick_diamond","4":"default:torch 20","6":"default:wood 12","8":"default:apple 3","9":"default:steel_ingot 18"}},"moves":9,"user":"Inv900x640s100","vetoes":1,"view":"sfinv:crafting","wield":8}
+2026-12-29 08:42:00: ACTION[Server]: INV03 ready Inv900x640s125
+2026-12-29 08:42:13: ACTION[Server]: INV03 discarded default:cobble 36 from main
+2026-12-29 08:42:14: ACTION[Server]: INV03 discarded default:apple 2 from main
+2026-12-29 08:42:15: ACTION[Server]: INV03 discarded bucket:bucket_empty from craft
+2026-12-29 08:42:16: ACTION[Server]: INV03 sample {"crafts":2,"discarded":39,"item":"default:apple 3","lists":{"main":{"1":"default:pick_steel","10":"default:copper_ingot 32","11":"default:gold_ingot 9","12":"luantorio:iron_gear 4","13":"luantorio:copper_wire 24","14":"luantorio:induction_coil 3","15":"luantorio:iron_rod 10","16":"luantorio:brass_tube 6","17":"default:coal_lump 14","18":"default:diamond 3","19":"default:mese_crystal 5","2":"default:axe_steel","26":"default:apple","3":"default:shovel_steel","31":"default:clay","32":"default:pick_diamond","4":"default:torch 20","6":"default:wood 12","8":"default:apple 3","9":"default:steel_ingot 18"}},"moves":9,"user":"Inv900x640s125","vetoes":1,"view":"sfinv:crafting","wield":8}
+2026-12-29 08:42:17: ACTION[Server]: INV03 ready Inv1200x820s100
+2026-12-29 08:42:31: ACTION[Server]: INV03 discarded default:cobble 36 from main
+2026-12-29 08:42:32: ACTION[Server]: INV03 discarded default:apple 2 from main
+2026-12-29 08:42:32: ACTION[Server]: INV03 discarded bucket:bucket_empty from craft
+2026-12-29 08:42:33: ACTION[Server]: INV03 sample {"crafts":2,"discarded":39,"item":"default:apple 3","lists":{"main":{"1":"default:pick_steel","10":"default:copper_ingot 32","11":"default:gold_ingot 9","12":"luantorio:iron_gear 4","13":"luantorio:copper_wire 24","14":"luantorio:induction_coil 3","15":"luantorio:iron_rod 10","16":"luantorio:brass_tube 6","17":"default:coal_lump 14","18":"default:diamond 3","19":"default:mese_crystal 5","2":"default:axe_steel","26":"default:apple","3":"default:shovel_steel","31":"default:clay","32":"default:pick_diamond","4":"default:torch 20","6":"default:wood 12","8":"default:apple 3","9":"default:steel_ingot 18"}},"moves":9,"user":"Inv1200x820s100","vetoes":1,"view":"sfinv:crafting","wield":8}
+2026-12-29 08:42:34: ACTION[Server]: INV03 ready Inv1200x820s125
+2026-12-29 08:42:48: ACTION[Server]: INV03 discarded default:cobble 36 from main
+2026-12-29 08:42:49: ACTION[Server]: INV03 discarded default:apple 2 from main
+2026-12-29 08:42:50: ACTION[Server]: INV03 discarded bucket:bucket_empty from craft
+2026-12-29 08:42:50: ACTION[Server]: INV03 sample {"crafts":2,"discarded":39,"item":"default:apple 3","lists":{"main":{"1":"default:pick_steel","10":"default:copper_ingot 32","11":"default:gold_ingot 9","12":"luantorio:iron_gear 4","13":"luantorio:copper_wire 24","14":"luantorio:induction_coil 3","15":"luantorio:iron_rod 10","16":"luantorio:brass_tube 6","17":"default:coal_lump 14","18":"default:diamond 3","19":"default:mese_crystal 5","2":"default:axe_steel","26":"default:apple","3":"default:shovel_steel","31":"default:clay","32":"default:pick_diamond","4":"default:torch 20","6":"default:wood 12","8":"default:apple 3","9":"default:steel_ingot 18"}},"moves":9,"user":"Inv1200x820s125","vetoes":1,"view":"sfinv:crafting","wield":8}

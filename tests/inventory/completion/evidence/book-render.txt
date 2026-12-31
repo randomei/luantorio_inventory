@@ -1,0 +1,1 @@
+2026-12-28 21:51:35: ACTION[Server]: INV06 rendered 773 recipes {"alloying":19,"assembling":14,"coking":1,"constructing":37,"cooking":27,"crushing":97,"draining":4,"fermenting":3,"filling":3,"forging":9,"manual":500,"refractory":6,"sawing":10,"sieving":11,"smelting":32}

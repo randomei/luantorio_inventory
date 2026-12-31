@@ -1,0 +1,43 @@
+first sfinv:crafting page 1 verified 819 recipes and unchanged sources
+click (1004, 693) LMB
+first sfinv:crafting page 2 verified 819 recipes and unchanged sources
+click (355, 125) LMB
+first luantorio_inventory:crafting page 2 verified 819 recipes and unchanged sources
+click (1004, 693) LMB
+first luantorio_inventory:crafting page 3 verified 819 recipes and unchanged sources
+first luantorio_inventory:crafting page 3 verified 819 recipes and unchanged sources
+PASS first
+reconnect sfinv:crafting page 1 verified 819 recipes and unchanged sources
+click (1004, 693) LMB
+reconnect sfinv:crafting page 2 verified 819 recipes and unchanged sources
+click (355, 125) LMB
+reconnect luantorio_inventory:crafting page 2 verified 819 recipes and unchanged sources
+click (1004, 693) LMB
+reconnect luantorio_inventory:crafting page 3 verified 819 recipes and unchanged sources
+reconnect luantorio_inventory:crafting page 3 verified 819 recipes and unchanged sources
+PASS reconnect
+COMPLETE
+PASS three alternatives, sparse slots, late shapeless, group intersection, alias, replacement, empty paths, copies
+PASS furnace API 4 s from 4.5 s registration, Electric Smelter fallback 160 FE, output count 3
+PASS live sawmill outputs, Warfare casing, fluid-only fermentation, container directions and work signatures
+PASS ore lumps, four clay lumps and flint chance
+PASS 819 records and both directions, counts match sources {"alloying":19,"assembling":14,"coking":1,"constructing":36,"cooking":28,"crushing":97,"digging":43,"draining":4,"fermenting":3,"filling":3,"forging":9,"manual":502,"refractory":6,"sawing":10,"sieving":11,"smelting":33}
+PASS ordered recipe and item/fluid link digest e7841074c57a6673fad3f9a1761a3d980e47c4118cb10a2e7c2408f35b832191
+cold sfinv:crafting page 1 verified 819 recipes and unchanged sources
+click (1004, 693) LMB
+cold sfinv:crafting page 2 verified 819 recipes and unchanged sources
+click (355, 125) LMB
+cold luantorio_inventory:crafting page 2 verified 819 recipes and unchanged sources
+click (1004, 693) LMB
+cold luantorio_inventory:crafting page 3 verified 819 recipes and unchanged sources
+cold luantorio_inventory:crafting page 3 verified 819 recipes and unchanged sources
+PASS cold
+COMPLETE
+PASS three alternatives, sparse slots, late shapeless, group intersection, alias, replacement, empty paths, copies
+PASS furnace API 4 s from 4.5 s registration, Electric Smelter fallback 160 FE, output count 3
+PASS live sawmill outputs, Warfare casing, fluid-only fermentation, container directions and work signatures
+PASS ore lumps, four clay lumps and flint chance
+PASS 819 records and both directions, counts match sources {"alloying":19,"assembling":14,"coking":1,"constructing":36,"cooking":28,"crushing":97,"digging":43,"draining":4,"fermenting":3,"filling":3,"forging":9,"manual":502,"refractory":6,"sawing":10,"sieving":11,"smelting":33}
+PASS ordered recipe and item/fluid link digest e7841074c57a6673fad3f9a1761a3d980e47c4118cb10a2e7c2408f35b832191
+PASS stable recipe IDs across cold starts 54186da8cb6cf0f2a518f6802415b8236968cbcfc4a63db8ddc68f95fe73765f
+COMPLETE

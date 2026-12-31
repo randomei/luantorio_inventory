@@ -1,0 +1,57 @@
+en {'calls': 0, 'demo': False, 'gift': False, 'give': False, 'last': False, 'more': False, 'sun': False, 'time': 12000, 'user': 'Quicken'}
+en {'calls': 0, 'demo': False, 'gift': True, 'give': False, 'last': False, 'more': False, 'sun': False, 'time': 12000, 'user': 'Quicken'}
+en {'calls': 0, 'demo': False, 'gift': False, 'give': False, 'last': False, 'more': False, 'sun': True, 'time': 12000, 'user': 'Quicken'}
+en {'calls': 0, 'demo': False, 'gift': True, 'give': False, 'last': False, 'more': False, 'sun': True, 'time': 12000, 'user': 'Quicken'}
+click (459, 890) LMB
+en {'calls': 0, 'demo': False, 'gift': True, 'give': True, 'last': False, 'more': False, 'sun': True, 'time': 12000, 'user': 'Quicken'}
+click (459, 890) LMB
+en {'calls': 0, 'demo': False, 'gift': True, 'give': False, 'last': False, 'more': False, 'sun': True, 'time': 12000, 'user': 'Quicken'}
+click (511, 890) LMB
+en {'calls': 0, 'demo': False, 'gift': True, 'give': False, 'last': False, 'more': False, 'sun': True, 'time': 6000, 'user': 'Quicken'}
+click (747, 196) LMB
+en {'calls': 0, 'demo': False, 'gift': False, 'give': False, 'last': False, 'more': False, 'sun': False, 'time': 6000, 'user': 'Quicken'}
+click (526, 196) LMB
+en {'calls': 0, 'demo': False, 'gift': True, 'give': False, 'last': False, 'more': False, 'sun': True, 'time': 6000, 'user': 'Quicken'}
+en {'calls': 0, 'demo': True, 'gift': True, 'give': False, 'last': False, 'more': False, 'sun': False, 'time': 12000, 'user': 'Quicken'}
+click (511, 890) LMB
+en {'calls': 1, 'demo': True, 'gift': True, 'give': False, 'last': False, 'more': False, 'sun': False, 'time': 12000, 'user': 'Quicken'}
+en {'calls': 1, 'demo': False, 'gift': False, 'give': False, 'last': False, 'more': False, 'sun': False, 'time': 12000, 'user': 'Quicken'}
+en {'calls': 1, 'demo': False, 'gift': False, 'give': False, 'last': False, 'more': True, 'sun': False, 'time': 12000, 'user': 'Quicken'}
+click (1036, 890) LMB
+en {'calls': 1, 'demo': False, 'gift': False, 'give': False, 'last': True, 'more': True, 'sun': False, 'time': 12000, 'user': 'Quicken'}
+click (511, 890) LMB
+en {'calls': 14, 'demo': False, 'gift': False, 'give': False, 'last': True, 'more': True, 'sun': False, 'time': 12000, 'user': 'Quicken'}
+click (1036, 890) LMB
+en {'calls': 14, 'demo': False, 'gift': False, 'give': False, 'last': False, 'more': True, 'sun': False, 'time': 12000, 'user': 'Quicken'}
+en {'calls': 14, 'demo': False, 'gift': True, 'give': False, 'last': False, 'more': False, 'sun': False, 'time': 12000, 'user': 'Quicken'}
+en {'calls': 14, 'demo': False, 'gift': False, 'give': False, 'last': False, 'more': False, 'sun': False, 'time': 12000, 'user': 'Quicken'}
+PASS en
+ru {'calls': 0, 'demo': False, 'gift': False, 'give': False, 'last': False, 'more': False, 'sun': False, 'time': 12000, 'user': 'Quickru'}
+ru {'calls': 0, 'demo': False, 'gift': True, 'give': False, 'last': False, 'more': False, 'sun': False, 'time': 12000, 'user': 'Quickru'}
+ru {'calls': 0, 'demo': False, 'gift': False, 'give': False, 'last': False, 'more': False, 'sun': True, 'time': 12000, 'user': 'Quickru'}
+ru {'calls': 0, 'demo': False, 'gift': True, 'give': False, 'last': False, 'more': False, 'sun': True, 'time': 12000, 'user': 'Quickru'}
+click (459, 890) LMB
+ru {'calls': 0, 'demo': False, 'gift': True, 'give': True, 'last': False, 'more': False, 'sun': True, 'time': 12000, 'user': 'Quickru'}
+click (459, 890) LMB
+ru {'calls': 0, 'demo': False, 'gift': True, 'give': False, 'last': False, 'more': False, 'sun': True, 'time': 12000, 'user': 'Quickru'}
+click (511, 890) LMB
+ru {'calls': 0, 'demo': False, 'gift': True, 'give': False, 'last': False, 'more': False, 'sun': True, 'time': 6000, 'user': 'Quickru'}
+click (747, 196) LMB
+ru {'calls': 0, 'demo': False, 'gift': False, 'give': False, 'last': False, 'more': False, 'sun': False, 'time': 6000, 'user': 'Quickru'}
+click (526, 196) LMB
+ru {'calls': 0, 'demo': False, 'gift': True, 'give': False, 'last': False, 'more': False, 'sun': True, 'time': 6000, 'user': 'Quickru'}
+ru {'calls': 0, 'demo': True, 'gift': True, 'give': False, 'last': False, 'more': False, 'sun': False, 'time': 12000, 'user': 'Quickru'}
+click (511, 890) LMB
+ru {'calls': 1, 'demo': True, 'gift': True, 'give': False, 'last': False, 'more': False, 'sun': False, 'time': 12000, 'user': 'Quickru'}
+ru {'calls': 1, 'demo': False, 'gift': False, 'give': False, 'last': False, 'more': False, 'sun': False, 'time': 12000, 'user': 'Quickru'}
+ru {'calls': 1, 'demo': False, 'gift': False, 'give': False, 'last': False, 'more': True, 'sun': False, 'time': 12000, 'user': 'Quickru'}
+click (1036, 890) LMB
+ru {'calls': 1, 'demo': False, 'gift': False, 'give': False, 'last': True, 'more': True, 'sun': False, 'time': 12000, 'user': 'Quickru'}
+click (511, 890) LMB
+ru {'calls': 14, 'demo': False, 'gift': False, 'give': False, 'last': True, 'more': True, 'sun': False, 'time': 12000, 'user': 'Quickru'}
+click (1036, 890) LMB
+ru {'calls': 14, 'demo': False, 'gift': False, 'give': False, 'last': False, 'more': True, 'sun': False, 'time': 12000, 'user': 'Quickru'}
+ru {'calls': 14, 'demo': False, 'gift': True, 'give': False, 'last': False, 'more': False, 'sun': False, 'time': 12000, 'user': 'Quickru'}
+ru {'calls': 14, 'demo': False, 'gift': False, 'give': False, 'last': False, 'more': False, 'sun': False, 'time': 12000, 'user': 'Quickru'}
+PASS ru
+COMPLETE
