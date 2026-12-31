@@ -38,7 +38,7 @@ On **Inventory**, if you have the `give` or `creative` privilege, left-click a c
 
 ## Guided crafting and recipe book
 
-Without either privilege, click a catalog item on Inventory to prepare one craft with the ingredients you have. Pink slots show what’s missing. Click the small book to look up an ingredient or place a stack anywhere else in its slot. Remove items outlined in red. Collect the result once the pink preview disappears.
+Without either privilege, click a catalog item on Inventory to prepare one craft with the ingredients you have. Pink slots show what’s missing. Click **Refresh recipe** at the top right of the grid to fill them from your inventory without switching recipes. Click the small book to look up an ingredient or place a stack anywhere else in its slot. Remove items outlined in red. Collect the result once the pink preview disappears.
 
 Use the arrows below the grid to change recipes. Digging, cooking and machine recipes open in Crafting. If your inventory cannot hold all the ingredients from the previous recipe, the new recipe opens in Crafting and your grid stays intact. Ordinary recipes automatically replenish one craft after collection. If you run short, the grid shows the missing ingredients.
 

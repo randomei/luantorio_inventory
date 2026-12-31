@@ -98,6 +98,14 @@ image[8.34,2.74;0.52,0.52;luantorio_inventory_arrow.png]
     end
     t[#t + 1] = "list[current_player;craftpreview;9.05,2.5;1,1;]"
     if state then
+        if next(state.missing) then
+            local key = prefix .. "refresh"
+            view.actions[key] = {refresh = true, recipe = working.recipe}
+            t[#t + 1] = ("image[8.23,1.25;.74,.60;%s]image[8.37,1.32;.46,.46;%s]" ..
+                "button[8.23,1.25;.74,.60;%s;]tooltip[%s;%s]"):format(
+                glyph("bg_category"), F(glyph("refresh") .. "^[multiply:#b7c8d8"),
+                key, key, F(S("Refresh recipe")))
+        end
         for i, input in pairs(state.missing) do
             local x, y = position(i)
             local item = display.ingredient(input)
@@ -234,7 +242,18 @@ return function(book, catalog)
         local action = guide and guide.actions[key]
         local context = view.context
         if not action or guide.working ~= context.luantorio_inventory_working then return end
-        if action.slot then
+        if action.refresh then
+            -- Native moves can change the grid between rendering and clicking.
+            local state = inspect(guide.working, player:get_inventory():get_list("craft"))
+            if not state or not next(state.missing) or action.recipe ~= guide.working.recipe
+                    or guide.working.pending then return end
+            local commit = luantorio_inventory.stage(player, "select", action.recipe)
+            context.luantorio_inventory_notice = nil
+            if not commit or not commit() then
+                context.luantorio_inventory_notice = S("Cannot prepare this recipe")
+            end
+            sfinv.set_player_inventory_formspec(player, context)
+        elseif action.slot then
             local state = inspect(guide.working, player:get_inventory():get_list("craft"))
             local input = state and state.missing[action.slot]
             if input and input.name == action.selector then book.pick(player, context, action.name) end

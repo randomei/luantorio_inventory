@@ -267,3 +267,6 @@ msgstr "Set world time to 06:00 (6000)"
 
 msgid "More shortcuts"
 msgstr "More shortcuts"
+
+msgid "Refresh recipe"
+msgstr "Refresh recipe"

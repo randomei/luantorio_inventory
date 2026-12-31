@@ -267,3 +267,6 @@ msgstr "Установить время в мире на 06:00 (6000)"
 
 msgid "More shortcuts"
 msgstr "Другие действия"
+
+msgid "Refresh recipe"
+msgstr "Обновить рецепт"
