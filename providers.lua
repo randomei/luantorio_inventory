@@ -16,7 +16,7 @@ local function groups(context)
     local ordered, by_id = {}, {}
     for i, name in ipairs(context.nav) do
         local id = name:match("^([^:]+):") or name
-        if id ~= "luantorio_inventory" and not replaced[name] then
+        if name == "luantorio_inventory:home" or (id ~= "luantorio_inventory" and not replaced[name]) then
             local group = by_id[id]
             if not group then
                 local label = id:gsub("_", " "):gsub("%f[%a]%a", string.upper)

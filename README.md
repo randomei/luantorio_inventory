@@ -26,7 +26,7 @@ With `settime`, click the sun to set the world clock to 06:00 (6000) for everyon
 
 ## Catalog and search
 
-The catalog is shared across all three tabs. Hover a category icon for its name. Search for part of an English or Russian item name and press Enter or click the magnifier. The × button clears the search. Use the arrows to change pages. Left-click an item to highlight it. Your category, submitted search, page and selection last until disconnect.
+The catalog is shared across all three tabs. Hover a category icon for its name. Search for part of an English or Russian item name or an item ID (such as `steel_ingot` or `default:steel_ingot`) and press Enter or click the magnifier. The × button clears the search. Use the arrows to change pages. Left-click an item to highlight it. Your category, submitted search, page and selection last until disconnect.
 
 Click the **sliders** beside the magnifier to open **Filter & Sort**. Choose **Craftable first** to keep every match and put ready items at the top, or **Craftable only** to hide everything else. **All items** turns off the availability check. The filter counts ingredients in your main inventory and crafting grid for one manual craft. It ignores cooking, machines and intermediate items you could make later. A full inventory or a blocked grid can still prevent placement.
 

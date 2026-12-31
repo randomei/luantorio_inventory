@@ -270,3 +270,18 @@ msgstr "More shortcuts"
 
 msgid "Refresh recipe"
 msgstr "Refresh recipe"
+
+msgid "Home"
+msgstr "Home"
+
+msgid "Set Home"
+msgstr "Set Home"
+
+msgid "Home set!"
+msgstr "Home set!"
+
+msgid "Teleported home!"
+msgstr "Teleported home!"
+
+msgid "Home is unavailable."
+msgstr "Home is unavailable."

@@ -270,3 +270,18 @@ msgstr "Другие действия"
 
 msgid "Refresh recipe"
 msgstr "Обновить рецепт"
+
+msgid "Home"
+msgstr "Домой"
+
+msgid "Set Home"
+msgstr "Установить точку дома"
+
+msgid "Home set!"
+msgstr "Точка дома установлена!"
+
+msgid "Teleported home!"
+msgstr "Вы переместились домой!"
+
+msgid "Home is unavailable."
+msgstr "Точка дома недоступна."

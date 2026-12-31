@@ -23,10 +23,9 @@ end
 -- when partitioning, including in reverse mode.
 local function results(state)
     local needle = categories.fold(state.query)
-    local by_id = needle:find(":", 1, true)
     local items = {}
     for _, item in ipairs(categories.list[state.category].items) do
-        if needle == "" or item.search:find(needle, 1, true) or (by_id and item.name:find(needle, 1, true)) then
+        if needle == "" or item.search:find(needle, 1, true) then
             items[#items + 1] = item
         end
     end

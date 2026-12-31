@@ -64,7 +64,7 @@ The existing Inventory refresh checks the rendered model, slot bindings and empt
 
 All includes every indexed item. Each has one primary category. The inventory supplies Blocks, Resources, Logistics, Tools, Equipment, Food and Other. The Luantorio adapter supplies Components, Machines and Energy together with their icons, translations and classification rules. Filters can also overlap primary categories. Hide a filter when it has no members across the full catalog. Search and Craftable options only affect the current results.
 
-[The catalog renderer](../../catalog.lua) shows six columns and seven rows. Search uses literal substrings of the first description line in English and Russian, folding ASCII and Russian uppercase including Ё. A query containing a colon also matches item IDs. Enter and the magnifier apply the query. Reject control characters and input beyond 256 bytes. Changing category or submitting a search resets the page to one. Empty results show 1 / 1 with no item or page actions. Filtering out a selection hides its highlight until it is visible again.
+[The catalog renderer](../../catalog.lua) shows six columns and seven rows. Search uses literal substrings of the first description line in English and Russian, folding ASCII and Russian uppercase including Ё. Every query also matches any part of an item ID, including the mod name. Enter and the magnifier apply the query. Reject control characters and input beyond 256 bytes. Changing category or submitting a search resets the page to one. Empty results show 1 / 1 with no item or page actions. Filtering out a selection hides its highlight until it is visible again.
 
 The connection's SFINV context keeps the current category, submitted query, filtered list, page and selected item name. The published view holds the same state until an action replaces it. Each visible item has one native `item_image_button` with its standard tooltip and an index-specific key. After session and render validation, accept only a single action and resolve picks within the displayed slice. An old page's first cell cannot select a new occupant. The catalog highlight is independent of the working recipe.
 
@@ -74,7 +74,9 @@ Other Inventory picks use [guided crafting](#guided-crafting). On Crafting and S
 
 ### Quick access
 
-The [toolbar](../../quick_access.lua) uses the [public registration API](../../API.md#quick-access) for both built-in actions. The gift requires `privs` and uses `core.change_player_privs` to toggle the caller’s own `give` privilege. Highlight the gift for `give` alone. The independent `creative` privilege also permits catalog grants. The sun requires `settime` and calls `core.set_timeofday(6000 / 24000)`.
+The [toolbar](../../quick_access.lua) uses the [public registration API](../../API.md#quick-access) for built-in actions. The gift requires `privs` and uses `core.change_player_privs` to toggle the caller’s own `give` privilege. Highlight the gift for `give` alone. The independent `creative` privilege also permits catalog grants. The sun requires `settime` and calls `core.set_timeofday(6000 / 24000)`.
+
+With MTG `sethome`, players with the `home` privilege see a house shortcut and a Luantorio Inventory → Home page in Settings. Both Home actions save the current position when no home exists and teleport otherwise. Set Home explicitly replaces the saved position. [Home controls](../../home.lua) recheck privileges and use the same storage as /home and /sethome.
 
 The published Inventory view binds each visible action to its rendered toggle state. Check the current form, page, single action, permissions, visibility and toggle state before dispatch. Refresh on relevant privilege changes after callbacks finish, deferring while a native result is on the cursor. The footer fits twelve buttons or four alongside a notice. Overflow uses the final slot for More. See [client and server verification](../../tests/inventory/quick/README.md).
 

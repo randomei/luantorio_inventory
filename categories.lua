@@ -90,7 +90,7 @@ local function index()
             items[#items + 1] = {
                 name = name, key = sort_key(english), ru = sort_key(russian),
                 mod = def.mod_origin or name:match("^[^:]+") or name,
-                search = fold(english .. "\n" .. russian),
+                search = fold(english .. "\n" .. russian .. "\n" .. name),
             }
         end
     end

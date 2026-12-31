@@ -117,4 +117,8 @@ quick.register("luantorio_inventory:morning", {
     on_click = function() core.set_timeofday(6000 / 24000) end,
 })
 
+if core.get_modpath("sethome") then
+    quick.register("luantorio_inventory:home", dofile(core.get_modpath("luantorio_inventory") .. "/home.lua"))
+end
+
 return quick
